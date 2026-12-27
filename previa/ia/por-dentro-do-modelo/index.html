@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#0b0d14">
+	<link rel="icon" type="image/png" href="/efrem-io-guia-audio/previa/assets/images/favicon.png">
+	<link rel="apple-touch-icon" href="/efrem-io-guia-audio/previa/assets/images/apple-touch-icon.png">
+	
+	
+
+
+
+
+  
+  
+  
+  
+  
+  
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+  
+
+
+<title>Por que uma explicação tão boa pode estar errada? — IA sem mágica</title>
+<meta name="description" content="Do texto ao número, do número à próxima palavra. O que acontece entre a sua pergunta e a resposta — e por que plausível não é o mesmo que verdadeiro?">
+<meta name="author" content="Éfrem Maranhão Filho">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://efrem.io/ia/por-dentro-do-modelo/">
+
+<link rel="alternate" hreflang="pt-BR" href="https://efrem.io/ia/por-dentro-do-modelo/">
+<link rel="alternate" hreflang="en" href="https://efrem.io/ai/inside-a-language-model/">
+
+
+<!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
+<meta property="og:site_name" content="efrem.io">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://efrem.io/ia/por-dentro-do-modelo/">
+<meta property="og:title" content="Por que uma explicação tão boa pode estar errada? — IA sem mágica">
+<meta property="og:description" content="Do texto ao número, do número à próxima palavra. O que acontece entre a sua pergunta e a resposta — e por que plausível não é o mesmo que verdadeiro?">
+<meta property="og:locale" content="pt_BR">
+
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:secure_url" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@efremfilho">
+<meta name="twitter:creator" content="@efremfilho">
+<meta name="twitter:title" content="Por que uma explicação tão boa pode estar errada? — IA sem mágica">
+<meta name="twitter:description" content="Do texto ao número, do número à próxima palavra. O que acontece entre a sua pergunta e a resposta — e por que plausível não é o mesmo que verdadeiro?">
+<meta name="twitter:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta name="twitter:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+<!-- Schema.org JSON-LD Structured Data -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Article", "LearningResource"],
+  "name": "Por que uma explicação tão boa pode estar errada?",
+  "headline": "Por que uma explicação tão boa pode estar errada?",
+  "description": "Do texto ao número, do número à próxima palavra. O que acontece entre a sua pergunta e a resposta — e por que plausível não é o mesmo que verdadeiro?",
+  "url": "https://efrem.io/ia/por-dentro-do-modelo/",
+  "mainEntityOfPage": "https://efrem.io/ia/por-dentro-do-modelo/",
+  "image": "https://efrem.io/assets/images/og-card.jpg?v=2",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": "chapter",
+  
+  "position": 5,
+  
+  "datePublished": "2026-12-25T00:00:00+00:00",
+  "dateModified": "2026-12-25T00:00:00+00:00",
+  
+  "isPartOf": {
+    "@type": "LearningResource",
+    "name": "IA sem mágica",
+    "url": "https://efrem.io/ia/"
+  },
+  
+  "creditText": "Conteúdo gerado automaticamente e editado manualmente por Éfrem Maranhão Filho (@efremfilho) e baseado no treinamento para estudantes da FGV EPPG — Brasília.",
+  "author": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "alternateName": "efremfilho",
+    "url": "https://efrem.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/efremfilho/",
+      "https://github.com/efremfilho"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "url": "https://efrem.io"
+  },
+  "isBasedOn": {
+    "@type": "Course",
+    "name": "Treinamento para estudantes da FGV EPPG — Brasília",
+    "provider": {
+      "@type": "CollegeOrUniversity",
+      "name": "FGV EPPG — Escola de Políticas Públicas e Governo",
+      "url": "https://eppg.fgv.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "addressCountry": "BR"
+      }
+    }
+  }
+}
+</script>
+
+
+	
+	<!-- Fonts & CSS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;750;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/style.css">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/guia.css">
+	
+	<!-- RSS Feed -->
+	<link rel="alternate" type="application/atom+xml" title="Feed — efrem.io" href="https://efrem.io/feed.xml">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p style="margin:0;padding:.5rem 1rem;text-align:center;font-size:.85rem;background:#ffd666;color:#161a26">Prévia para teste da rodada 14. A página oficial é <a style="color:#161a26" href="https://efrem.io/ia/">efrem.io/ia</a>.</p>
+	<main>
+		
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+		
+		
+		
+		
+		
+
+
+
+
+<nav class="site-nav" aria-label="IA sem mágica">
+	<a href="/efrem-io-guia-audio/previa/ia/" class="nav-back">
+		<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+		IA sem mágica
+	</a>
+	<div class="nav-right">
+		<a href="/efrem-io-guia-audio/previa/ai/inside-a-language-model/" class="chip" hreflang="en">🇺🇸 Read in English</a>
+		
+<details class="g-feedback" data-feedback data-email="efrem+livro@tedulabs.com" data-subject="Feedback · IA sem mágica · Por que uma explicação tão boa pode estar errada?" data-page-label="Página" data-text-label="Feedback" data-copied="Copiado" data-copy-label="Copiar" data-selection-label="Ações para o trecho selecionado" data-title="Por que uma explicação tão boa pode estar errada?" data-guide="IA sem mágica">
+	<summary class="chip">Feedback</summary>
+	<div class="g-feedback-panel">
+		<p>O que ajudou, o que ficou confuso, o que está errado? A mensagem vai com o endereço desta página.</p>
+		<p class="g-feedback-tip">Dica: selecione um trecho da página para comentar direto sobre ele.</p>
+		<textarea rows="4" aria-label="Feedback" placeholder="Escreva aqui ou direto no e-mail."></textarea>
+		<a class="g-feedback-send" href="mailto:efrem+livro@tedulabs.com?subject=Feedback%20%C2%B7%20IA%20sem%20m%C3%A1gica%20%C2%B7%20Por%20que%20uma%20explica%C3%A7%C3%A3o%20t%C3%A3o%20boa%20pode%20estar%20errada%3F&amp;body=P%C3%A1gina%3A%20https%3A%2F%2Fefrem.io%2Fia%2Fpor-dentro-do-modelo%2F%0A%0AFeedback%3A%0A">Abrir no e-mail</a>
+		<p class="g-feedback-alt">Se o e-mail não abrir, escreva para <span class="g-feedback-mail">efrem+livro@tedulabs.com</span> <button type="button" data-feedback-copy>Copiar</button></p>
+	</div>
+</details>
+
+	</div>
+</nav>
+
+<div class="g-progressbar" aria-hidden="true"><span id="gReadBar"></span></div>
+
+<header class="post-header">
+	<div class="post-meta-row">
+		<span class="post-meta-item g-kicker">Ato 1 &middot; Será que isso ajuda?</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">Capítulo 5 / 17</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">22 min de leitura</span>
+	</div>
+	<h1 class="post-title">Por que uma explicação tão boa pode estar errada?</h1>
+	<p class="g-concept-subtitle">Modelos de linguagem, atenção e geração.</p>
+	<p class="page-subtitle">Do texto ao número, do número à próxima palavra. O que acontece entre a sua pergunta e a resposta — e por que plausível não é o mesmo que verdadeiro?</p>
+	<p class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: as perguntas que nunca vão sem a fonte junto</p>
+
+	
+	<div class="g-media">
+		
+		
+<section class="g-audio" data-audio data-title="Por que uma explicação tão boa pode estar errada?" data-seconds="1262" aria-label="Ouvir o capítulo: Por que uma explicação tão boa pode estar errada?">
+	<div class="g-audio-head">
+		<strong>🎧 Ouvir o capítulo</strong>
+		<span class="g-audio-note">Leitura em voz sintética.</span>
+	</div>
+	<audio controls preload="none" src="https://tests.efrem.io/efrem-io-guia-audio/pt/ia-sem-magica-05.mp3"></audio>
+	<div class="g-audio-foot">
+		<a class="chip" href="https://tests.efrem.io/efrem-io-guia-audio/pt/ia-sem-magica-05.mp3" download>⬇ Baixar MP3 <small>10,1 MB</small></a>
+	</div>
+	<script type="application/json">[[0.0,"Capítulo 5. Por que uma explicação tão boa pode estar errada?"],[136.8,"O que o modelo recebe quando eu escrevo?"],[179.7,"Como um número carrega significado?"],[232.2,"Como a frase muda o significado de “banco”?"],[335.7,"Atenção faz o trabalho inteiro?"],[383.0,"Então ele responde?"],[635.2,"Se é a próxima palavra, por que parece que entende?"],[711.5,"Por que aquele artigo mudou tanta coisa?"],[800.8,"E quem escreveu isso foi fazer o quê?"],[854.9,"E quando fui eu que aceitei a resposta?"],[885.4,"O que eu faço com isso?"],[1057.3,"O que vale guardar desta volta?"],[1093.5,"E no seu projeto?"],[1132.7,"Para levar para a aula"]]</script>
+</section>
+
+		
+	</div>
+	
+</header>
+
+<article class="post-content g-content" data-guia-ref="inside-llm">
+	<div class="g-lia">
+  <p><strong>A jornada da Lia</strong> · cena 5</p>
+
+  <p>Iara pede uma página: “me explica por que vocês olham para um estudante que não está na lista”. É para segunda. Lia descreve o caso a um assistente autorizado, sem nome: dezesseis anos, noturno, falta às sextas. Voltam três parágrafos seguros. O segundo diz: “o estudante demonstra desinteresse pela escola, agravado pela falta de acompanhamento familiar”.</p>
+
+  <p>“É bem isso que a gente vê”, diz Bia.</p>
+
+  <p>Caio pede para grifar de onde vem cada pedaço. Dezesseis anos: do pedido. Noturno: do pedido. Sextas: do pedido. Desinteresse: de lugar nenhum. Falta de acompanhamento: de lugar nenhum. Ninguém ali tinha conversado com Ian nem com a avó, com quem ele mora. O texto passou de “pode acontecer” para “aconteceu com ele” sem avisar.</p>
+
+  <p>Lia já tinha colado o parágrafo no relatório. Bia não quer jogar fora as perguntas que ele sugere. Se uma explicação combina com o que o time já acreditava, fica mais fácil ou mais difícil perceber que ninguém a conferiu?</p>
+</div>
+
+<p>O <a href="/efrem-io-guia-audio/previa/ia/como-a-maquina-aprende/">capítulo anterior</a> mostrou uma rede como uma combinação de operações ajustadas pelo treino. Um <em>Transformer</em> é uma maneira de organizar uma rede dessas para relacionar partes de uma sequência. O nome parece peça de filme. A pergunta continua simples: <em>o que entra, o que muda pelo caminho e o que sai?</em></p>
+
+<p>O <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs">resumo visual de modelos de linguagem</a> propõe uma imagem útil: um roteiro de conversa cuja resposta ainda precisa ser completada. O modelo vai produzindo a continuação. Vamos abrir essa máquina sem fazer as contas. <strong>Este é o mecanismo de geração de texto; o assistente inteiro pode também buscar documentos, executar código e usar outras ferramentas.</strong></p>
+
+<h2 id="o-que-o-modelo-recebe-quando-eu-escrevo">O que o modelo recebe quando eu escrevo?</h2>
+
+<p>O texto é cortado em pedaços chamados <strong>tokens</strong> — uma palavra, parte dela, pontuação — e cada pedaço recebe um identificador numérico. Pense no número de um item num catálogo: ele identifica, mas não explica o que o item significa.</p>
+
+<div data-widget="tokens"></div>
+
+<p>Se o modelo conta pedaços, contar palavras não basta para saber quanto cabe numa conversa. O experimento ilustra a divisão; o corte exato depende do modelo.</p>
+
+<h2 id="como-um-número-carrega-significado">Como um número carrega significado?</h2>
+
+<p>O identificador dá acesso a uma lista de números ajustada no treino: o <strong><em>embedding</em></strong>. A <a href="https://www.youtube.com/watch?v=wjZofJX0v4M">explicação visual do Transformer</a> ajuda a imaginar essas listas como posições num mapa de relações. Nesse mapa, “escola” e “colégio” podem ter relações próximas. A distância representa semelhanças aprendidas, não quilômetros nem uma definição de dicionário.</p>
+
+<p>Não precisa visualizar milhares de direções. Guarde a ideia: <strong>representar uma palavra é colocá-la em relação com outras coisas</strong>. Mas “banco” ainda pode ser lugar de sentar ou instituição financeira. A representação inicial é só o começo. Falta a frase.</p>
+
+<h2 id="como-a-frase-muda-o-significado-de-banco">Como a frase muda o significado de “banco”?</h2>
+
+<p>Troque o trecho nas abas e repare nas pistas que vêm antes da palavra:</p>
+
+<div data-widget="tabs" data-title="Qual banco?" data-sub="Uma ilustração de contexto; não é uma leitura de um modelo por dentro.">
+
+  <h4 id="sentar">Sentar?</h4>
+
+  <p><em>Lia sentou no banco.</em></p>
+
+  <p>“Sentou” favorece o sentido de assento. A palavra “banco” continua igual, mas a relação com o verbo ajuda a escolher a interpretação.</p>
+
+  <h4 id="pedir-um-emprstimo">Pedir um empréstimo?</h4>
+
+  <p><em>Lia pediu um empréstimo no banco.</em></p>
+
+  <p>“Empréstimo” favorece a instituição financeira. Não foi preciso trocar a palavra “banco”; mudou o contexto com que ela se relaciona.</p>
+
+  <h4 id="s-esperar">Só esperar?</h4>
+
+  <p><em>Lia esperou no banco.</em></p>
+
+  <p>Pode ser um assento ou uma agência. Mais cálculo não cria a informação que a frase deixou de fora. Perguntar pode ser melhor do que completar com segurança.</p>
+
+</div>
+
+<p>Na <a href="https://www.3blue1brown.com/lessons/attention/">atenção</a>, as representações dos tokens recebem informação de outros tokens disponíveis, com influências diferentes. É como acrescentar anotações ao significado inicial: <em>neste trecho, esta pista pesa mais</em>. Várias relações podem ser calculadas em paralelo. A ordem das palavras também entra: “a estudante chamou a diretora” não é “a diretora chamou a estudante”.</p>
+
+<p>O efeito que interessa é este: o pedaço vai deixando de representar apenas uma palavra isolada e passa a carregar informação daquele contexto. “Atenção” é o nome do mecanismo, não uma pessoa escolhendo conscientemente o que ler.</p>
+
+<h2 id="atenção-faz-o-trabalho-inteiro">Atenção faz o trabalho inteiro?</h2>
+
+<p>Não. Entre as etapas de atenção, <a href="https://www.3blue1brown.com/lessons/mlp/">outras camadas transformam cada representação usando padrões ajustados no treino</a>. O ciclo se repete: relacionar as partes do texto, transformar o resultado, relacionar de novo. O próximo pedaço sai dessa combinação entre <strong>o contexto disponível e o que o treino deixou nos parâmetros</strong>.</p>
+
+<p>Pense em ler uma mensagem trazendo tanto as pistas daquela mensagem quanto o que você já aprendeu sobre linguagem. A analogia ajuda a separar as duas contribuições. Não significa que a máquina tenha a sua experiência de vida, nem que cada fato esteja guardado numa gaveta com etiqueta.</p>
+
+<h2 id="então-ele-responde">Então ele responde?</h2>
+
+<p>Ao fim dessas etapas, sai uma distribuição: chances atribuídas às possíveis continuações. Um token é escolhido, entra no texto, e a conta recomeça com ele incluído. A escolha pode usar sorteio ou favorecer sempre a opção mais provável, conforme a configuração. O modelo não sorteia palavras soltas de um saco: as chances dependem do que veio antes.</p>
+
+<p>Escrito como receita, é um loop curto:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ENQUANTO a resposta não acabou:
+    calcular as chances do próximo pedaço, com tudo o que já foi escrito
+    escolher um pedaço
+    juntar ao texto
+</code></pre></div></div>
+
+<p>Procure aí a linha “conferir se é verdade”. Não existe. Quem quiser essa linha precisa escrevê-la do lado de fora.</p>
+
+<figure class="g-board">
+	<div class="g-board-title">Quadro de conceito · Do pedido ao próximo token <span>A linha de montagem dentro de um Transformer</span></div>
+	<div class="g-board-flow cols-5">
+		<div class="g-board-step"><strong>1. Tokens</strong>Quebra o texto em pedaços catalogados (números)</div>
+		<div class="g-board-step"><strong>2. Embeddings</strong>Posiciona cada pedaço num mapa de relações aprendido</div>
+		<div class="g-board-step"><strong>3. Atenção + Camadas</strong>Cruza pistas da frase inteira e transforma o sentido</div>
+		<div class="g-board-step"><strong>4. Distribuição</strong>Calcula a chance de cada próximo token (temperatura)</div>
+		<div class="g-board-step"><strong>5. Sorteio ↺</strong>Anexa o token escolhido e repete a conta</div>
+	</div>
+	<div class="g-board-note">
+		<strong>Onde mora o perigo:</strong> o mecanismo combina o <em>contexto disponível na janela</em> com os <em>padrões deixados nos pesos pelo treino</em>. Ele calcula a continuação plausível — não consulta se o fato aconteceu, a menos que você dê a fonte ou uma ferramenta de busca.
+	</div>
+	<figcaption><strong>Fontes do quadro:</strong> arquitetura Transformer de Vaswani et al. (<em>Attention Is All You Need</em>, 2017) e síntese visual de embeddings, atenção e camadas de Grant Sanderson (3Blue1Brown, 2024).</figcaption>
+</figure>
+
+<div class="g-lia g-lia-missao">
+  <p><strong>Provocação:</strong> escolha a frase sobre a estudante. Antes de sortear, tente você: que palavra viria depois? O que você precisaria saber para acertar — e essa informação está disponível?</p>
+</div>
+
+<div data-widget="proxima"></div>
+
+<p>O controle que você mexeu chama-se <strong>temperatura</strong>. No experimento, baixá-la concentra as chances; aumentá-la dá mais espaço a alternativas. É um controle de variedade. Não é um botão de verdade. Repetir a mesma resposta errada com mais consistência continua sendo errar.</p>
+
+<p>Volte à cena da Lia. O assistente recebeu três informações: a idade, o turno e o dia da falta. Não recebeu nem buscou registros que sustentassem as causas que acrescentou. Podia produzir uma explicação que combinasse com o assunto; não tinha evidência para atribuí-la àquela pessoa.</p>
+
+<p>Há um escorregão de lógica aí, e ele é nosso antes de ser da máquina. Quem perde o interesse pela escola costuma faltar. O estudante falta. Logo, perdeu o interesse? O <code class="language-plaintext highlighter-rouge">SE</code> não anda de ré. Muita coisa faz alguém faltar às sextas: um ônibus, um emprego, uma criança para cuidar. O <a href="/efrem-io-guia-audio/previa/ia/pensamento-computacional/">capítulo 7</a> volta a isso com calma.</p>
+
+<p>E a explicação combinava até demais. Uma <a href="https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf">avaliação da Busca Ativa Escolar</a>, estratégia de verdade usada em todo o Brasil, achou “desinteresse pela escola ou estudo” em 45,2% dos registros de motivo. Ali quem escreveu foi gente, e a própria avaliação desconfia: o número foge das tendências nacionais e pode indicar limites na coleta. “Desinteresse” é a palavra que sai fácil, para o modelo e para nós.</p>
+
+<p>Escrever a linha que falta pode ser mais simples do que parece. Ponha cada frase do relatório numa coluna e a origem dela na coluna ao lado: <code class="language-plaintext highlighter-rouge">=SE(B2="";"perguntar na visita";"pode usar")</code>. Em software, isso se chama <strong>validação</strong>: conferir uma coisa antes de deixá-la seguir. A fórmula não sabe se a origem é boa. Sabe se existe, e isso já teria segurado o parágrafo da Lia.</p>
+
+<p>Eu costumo dizer que ele não fala a verdade: fala a próxima palavra que você quer ouvir. É uma provocação. O mecanismo não é ler seu desejo, e uma resposta pode estar correta. O problema é que fluência, sozinha, não mostra de onde veio a afirmação.</p>
+
+<p>Um erro que me custou trabalho foi menos espetacular do que inventar uma biografia. <a href="https://efrem.io/blog/pt/migrating-to-gpt-5-has-been-painful/">Ao migrar uma aplicação</a>, os agentes não reconheciam o serviço novo que eu queria usar. Tratavam a mudança como erro, desfaziam a implementação e voltavam ao padrão conhecido. Quebraram a aplicação tentando “corrigir” o que não conheciam. Precisei levar a documentação atual para o projeto. Em mudanças seguintes, o problema podia voltar. Uma resposta familiar para o modelo pode estar velha para o meu trabalho.</p>
+
+<h2 id="se-é-a-próxima-palavra-por-que-parece-que-entende">Se é a próxima palavra, por que parece que entende?</h2>
+
+<p>Porque o nome da tarefa não diz quanto trabalho ela exige. Complete <em>“Lia guardou o formulário na pasta azul. Bia levou a pasta à secretaria. O formulário agora está…”</em>. Para continuar de modo coerente, ajuda acompanhar objetos, lugares e ações. Uma tarefa descrita em poucas palavras pode exigir relações complicadas.</p>
+
+<p>O <a href="https://openai.com/index/chatgpt/">treino para completar textos também não é toda a formação de um assistente</a>. Há etapas posteriores voltadas a seguir instruções e melhorar as respostas. O sistema pode aprender a dizer “não sei”, pedir esclarecimentos ou usar ferramentas. Nada disso garante que vá escolher bem em todos os casos.</p>
+
+<p>Se isso merece o nome de “entendimento” é uma discussão que eu não vou encerrar aqui. Para quem constrói, há perguntas que já dão trabalho suficiente: <em>o que ele consegue fazer, em que condições e como eu confiro?</em> Nem tratar como pessoa, nem diminuir uma capacidade porque ela é feita de contas.</p>
+
+<h2 id="por-que-aquele-artigo-mudou-tanta-coisa">Por que aquele artigo mudou tanta coisa?</h2>
+
+<p>Imagine uma mensagem passando de pessoa em pessoa numa fila. Para uma ponta receber algo da outra, a informação atravessa o caminho inteiro. Agora imagine que cada pessoa possa consultar diretamente as partes relevantes da mensagem. É uma analogia para a diferença entre passar informação em sequência e calcular relações por atenção; não quer dizer que o modelo lê ou pensa como uma turma.</p>
+
+<p>O <a href="https://arxiv.org/abs/1706.03762">artigo original</a> apresentou o Transformer em tarefas de tradução. Sua contribuição não foi inventar atenção do nada: foi fazer dela a peça central de uma arquitetura que não precisava passar a informação pela sequência inteira, passo a passo, como nas redes recorrentes comparadas. Isso permitia <strong>mais trabalho em paralelo no treino</strong>, com bons resultados e menos tempo de processamento. A <a href="https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/">explicação de um dos autores</a> mostra esse caminho. Ele escrevia no blog da empresa que fez a pesquisa, uma parte interessada no resultado.</p>
+
+<p>Não confunda esse paralelismo com a resposta inteira saindo de uma vez. No modelo que estamos acompanhando aqui, a geração continua acrescentando um token por vez. Treinar e usar o que foi treinado são operações diferentes.</p>
+
+<h2 id="e-quem-escreveu-isso-foi-fazer-o-quê">E quem escreveu isso foi fazer o quê?</h2>
+
+<p>O artigo tem oito assinaturas. As trajetórias documentadas nas notas passam por novos laboratórios, empresas de modelos para organizações, agentes que operam software, pesquisa com moléculas e infraestrutura distribuída. Houve também volta à empresa de origem e nova saída. Deixei os nomes, os destinos e as fontes juntos nas notas, porque essa parte muda.</p>
+
+<p>O que interessa para quem quer construir é perceber a abertura de caminhos. Uma descoberta sobre relações entre partes de uma sequência não precisa terminar no mesmo produto para todo mundo. A pergunta que fica é bem de produto: <em>com essa capacidade na mão, que problema você escolheria resolver?</em></p>
+
+<h2 id="e-quando-fui-eu-que-aceitei-a-resposta">E quando fui eu que aceitei a resposta?</h2>
+
+<p>Para sentir na pele, eu me obriguei a escrever um texto inteiro com IA. <a href="https://efrem.io/blog/pt/15-minutes-of-prompting-5-hours-of-editing/">Quinze minutos pedindo, cinco horas revisando</a>. Várias fontes citadas não existiam; eu procurava, não achava e cortava o trecho. O trabalho não diminuiu. Destravou uma coisa em que eu sempre fui ruim, que é escrever. E, no fim, não foi a IA que gerou: fui eu que entreguei.</p>
+
+<h2 id="o-que-eu-faço-com-isso">O que eu faço com isso?</h2>
+
+<p>Quatro perguntas passam a acompanhar qualquer uso:</p>
+
+<ol>
+  <li><strong>De onde veio essa afirmação?</strong> Se depende de um fato da sua organização, ele foi fornecido, encontrado numa fonte ou apenas inferido? Uma hipótese não vira fato porque ficou bem escrita.</li>
+  <li><strong>A informação está atualizada?</strong> O treino não se atualiza sozinho a cada acontecimento. O assistente pode buscar dados recentes, mas preciso conferir se buscou e em qual fonte.</li>
+  <li><strong>Preciso aplicar uma regra exata?</strong> Então vale separar geração de texto de cálculo verificável, como no <a href="/efrem-io-guia-audio/previa/ia/pedir-o-script/">capítulo 8</a>.</li>
+  <li><strong>Cabe?</strong> Tudo é contado em tokens: o que você escreve, o que anexa, o que ele responde.</li>
+</ol>
+
+<p>É o que eu repito em todo treinamento: <a href="https://efrem.io/blog/pt/before-rag-and-mcp-learn-the-basics/">antes de qualquer técnica sofisticada, o básico</a>. Entender como o modelo funciona, saber escolher e saber o que colocar na entrada resolve a maior parte dos problemas.</p>
+
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>O parágrafo grifado pelo Caio</span></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Trecho do texto</th><th>De onde veio</th><th>O que o time fez</th></tr></thead><tbody>
+<tr><td>"dezesseis anos, noturno"</td><td class="g">pedido da Lia</td><td>fica</td></tr>
+<tr><td>"faltas às sextas-feiras"</td><td class="g">pedido da Lia</td><td>fica</td></tr>
+<tr><td>"demonstra desinteresse"</td><td class="x">sem origem</td><td>vira pergunta: o que acontece às sextas?</td></tr>
+<tr><td>"falta de acompanhamento familiar"</td><td class="x">sem origem</td><td>vira pergunta: com quem ele mora, e alguém já falou com essa pessoa?</td></tr>
+<tr class="new"><td></td><td></td><td>pergunta a mais: o que mais poderia explicar?</td></tr>
+</tbody></table></div>
+<figcaption>O que era verdade no texto já estava no pedido. O que era novo ninguém tinha contado ao modelo.</figcaption>
+</figure>
+
+<div class="g-lia g-lia-diario">
+  <p><strong>Diário de bordo da Lia</strong></p>
+
+  <ul>
+    <li><strong>Onde estávamos:</strong> o modelo de previsão foi para a gaveta: acertava 95% porque quase ninguém sai, e dava nota baixa ao Ian. Bia começou a fazer três perguntas em algumas visitas, e nove famílias deixaram de abrir a porta depois do aviso do vazamento.</li>
+    <li><strong>Em disputa:</strong> uma hipótese útil pode virar fato na próxima cópia. Como guardar a pergunta sem transformar uma pessoa em personagem da resposta?</li>
+    <li><strong>Caminhos na mesa:</strong>
+      <ul>
+        <li><em>Lia:</em> tirar a IA da redação do relatório por enquanto. Fecha esse caminho para o erro, mas devolve toda a escrita ao time.</li>
+        <li><em>Bia:</em> levar as hipóteses como perguntas para as visitas. Ajuda a ouvir, mas pode fazer a dupla procurar só o que confirma.</li>
+        <li><em>Caio:</em> só entra no relatório frase com origem. Mantém o apoio à escrita, mas alguém precisa conferir, e a origem também pode estar errada.</li>
+      </ul>
+    </li>
+    <li><strong>O que o time fez, por enquanto:</strong> ficou com a regra do Caio. O parágrafo saiu do relatório e virou uma folha de perguntas, com uma a mais no fim: “o que mais poderia explicar?”. Iara recebeu meia página, com o que se sabia e o que faltava saber.</li>
+    <li><strong>Saldo da volta:</strong> ficou pronta a regra “frase sem origem vira pergunta”. Custou 1 visita.</li>
+  </ul>
+</div>
+
+<div class="g-box g-key g-concepts">
+
+  <h2 id="o-que-vale-guardar-desta-volta">O que vale guardar desta volta?</h2>
+
+  <ul>
+    <li><strong>Tokens e representações:</strong> o texto vira unidades e números que o modelo transforma conforme o contexto.</li>
+    <li><strong>Atenção:</strong> ajuda a relacionar partes da entrada; outras operações da rede também transformam essas representações.</li>
+    <li><strong>Geração:</strong> as probabilidades da continuação não são uma medida de verdade. O assistente pode usar ferramentas e fontes, mas é preciso conferir o que fez.</li>
+  </ul>
+
+  <p>Por que uma explicação coerente pode continuar sem fundamento?</p>
+
+</div>
+
+<div class="g-project">
+
+  <h2 id="e-no-seu-projeto">E no seu projeto?</h2>
+
+  <p><strong>A virada desta semana:</strong> uma frase do seu projeto, bem escrita e convincente, vai ser lida por quem decide. Ninguém lembra de onde ela veio.</p>
+
+  <p>Grife o que você já escreveu: o que tem fonte, o que alguém contou, o que o modelo acrescentou. Escolha a frase mais convincente entre as que ficaram sem origem e tente conferir fora da conversa.</p>
+
+  <p>Não deu? Escreva como ela ficaria em forma de pergunta. A entrega aguenta sem ela? Se a decisão dependia dessa frase, o que você faz amanhã cedo?</p>
+
+</div>
+
+<details class="g-aula">
+  <summary>Para levar para a aula</summary>
+
+  <h4 id="para-aquecer-10-min-a-turma-como-modelo">Para aquecer (10 min): a turma como modelo</h4>
+
+  <p>Escrevam no quadro o começo de uma frase (“O maior problema da nossa cidade é…”). Cada pessoa anota a palavra seguinte, sem mostrar. Contem, sorteiem uma, acrescentem, repitam. Depois refaçam escolhendo sempre a mais votada e comparem os dois textos.</p>
+
+  <h4 id="com-ia-35-min-a-fonte-existe-e-diz-isso">Com IA (35 min): a fonte existe e diz isso?</h4>
+
+  <p>Peçam a dois assistentes a mesma página sobre o problema do projeto, com fontes. Abram <em>todas</em>. Classifiquem cada afirmação: a fonte existe e sustenta; existe e diz outra coisa; não existe; não há fonte. Façam a conta para cada assistente. Onde os dois erraram igual?</p>
+
+  <h4 id="parar-10-min-em-que-momento-vocs-quase-aceitaram">Parar (10 min): em que momento vocês quase aceitaram?</h4>
+
+  <p>Escolham a afirmação errada mais convincente. O que nela parecia conferido: um número, um nome, o tom? Quanto tempo levaria para achar esse erro com o prazo apertado?</p>
+
+  <h4 id="defender-25-min-vai-ou-no-vai">Defender (25 min): vai ou não vai?</h4>
+
+  <p>Quem decide chega e tem três minutos. Cada grupo diz o que manda, o que corta e o que vira pergunta, sem abrir a tela. <strong>A virada:</strong> a frase que vocês cortaram era justamente a que garantia a verba.</p>
+
+  <h4 id="perguntas-de-discusso">Perguntas de discussão</h4>
+
+  <ul>
+    <li>A frase produzida pela turma é “verdadeira”? De quem é a opinião que ela expressa?</li>
+    <li>Em que tarefas do seu trabalho você quer o sorteio? Em quais ele seria inaceitável?</li>
+    <li>Como você conferiria uma resposta sobre um assunto que não domina?</li>
+    <li>Um relatório com uma frase errada ajuda a conseguir verba para uma coisa boa. Quem deveria reclamar?</li>
+  </ul>
+
+</details>
+
+<div class="g-fontes">
+
+  <h4 id="notas">Notas</h4>
+
+  <p>As explicações de Sanderson sobre LLMs, Transformer, atenção e MLPs são referências para a intuição do mecanismo. O roteiro por completar vem do vídeo curto; o mapa de relações adapta a explicação de embeddings; os exemplos com “banco” e a pasta da Lia são adaptações didáticas do guia. As abas não executam um modelo nem exibem pesos medidos. Na versão em inglês, o sentido de assento dá lugar à margem de rio, preservando a ambiguidade de <em>bank</em>. Atenção troca informação entre posições permitidas; no modelo de geração causal, cada posição não pode consultar tokens futuros. Esse limite não impede cálculos em paralelo durante o treino. As camadas intermediárias também transformam as representações; atenção não é a rede inteira. O anúncio original do ChatGPT documenta etapas posteriores ao pré-treino; Anthropic (2025), parte interessada, descreve o uso de ferramentas e informações recuperadas no contexto de agentes.</p>
+
+  <p>Para ver o mecanismo, a ordem sugerida é: <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs">visão breve</a>, <a href="https://www.youtube.com/watch?v=wjZofJX0v4M">Transformer e embeddings</a>, <a href="https://www.3blue1brown.com/lessons/attention/">atenção</a> e <a href="https://www.3blue1brown.com/lessons/mlp/">camadas intermediárias</a>. O <a href="https://poloclub.github.io/transformer-explainer/">Transformer Explainer</a> permite explorar um modelo pequeno por dentro. São aprofundamentos opcionais: nenhuma fórmula é pré-requisito para continuar o guia.</p>
+
+  <p>O artigo de Vaswani <em>et al.</em> foi apresentado no arXiv em 12 de junho de 2017. A explicação de Uszkoreit (2017) complementa o artigo; a analogia da fila é uma simplificação didática.</p>
+
+  <h4 id="para-onde-foram-as-oito-pessoas-do-artigo">Para onde foram as oito pessoas do artigo?</h4>
+
+  <p>Recorte das trajetórias documentadas nas fontes consultadas em 15 de novembro de 2026. As datas dos comunicados e das notícias importam: uma biografia antiga não garante um vínculo atual. Páginas institucionais e perfis pessoais são fontes de partes interessadas; aqui sustentam vínculos e propostas declaradas, não atestados de qualidade das empresas.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Pessoa</th>
+        <th>Trajetória depois do trabalho no Google</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Ashish Vaswani</td>
+        <td>Cofundou a <a href="https://www.adept.ai/blog/introducing-adept/">Adept</a> e a <a href="https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc">Essential AI</a>. Sua contratação pela <a href="https://www.groundlevel-ai.com/p/nvidia-quietly-acquihires-essential">Nvidia foi noticiada em junho de 2026</a> por Sharon Goldman.</td>
+      </tr>
+      <tr>
+        <td>Noam Shazeer</td>
+        <td>Cofundou a Character.AI e <a href="https://www.investing.com/news/economy-news/google-inks-licensing-deal-with-characterai-hires-its-cofounders-3552866">voltou ao Google DeepMind em 2024</a>. Depois: <a href="https://www.axios.com/2026/06/18/noam-shazeer-google-openai-characterai">OpenAI, em junho de 2026</a>.</td>
+      </tr>
+      <tr>
+        <td>Niki Parmar</td>
+        <td>Cofundou a <a href="https://www.adept.ai/blog/introducing-adept/">Adept</a> e a <a href="https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc">Essential AI</a>. Seu <a href="https://www.linkedin.com/in/nikiparmar">perfil profissional público</a> registra a Anthropic.</td>
+      </tr>
+      <tr>
+        <td>Jakob Uszkoreit</td>
+        <td>Cofundou a <a href="https://inceptive.com/blog/alnylam-ai-rnai-therapeutics-partnership">Inceptive</a>, que aplica modelos à pesquisa de moléculas e medicamentos; o comunicado de 2026 o apresenta como CEO.</td>
+      </tr>
+      <tr>
+        <td>Llion Jones</td>
+        <td>Cofundou a <a href="https://sakana.ai/company-info/">Sakana AI</a>, laboratório de pesquisa em IA sediado em Tóquio.</td>
+      </tr>
+      <tr>
+        <td>Aidan N. Gomez</td>
+        <td>Cofundou a <a href="https://cohere.com/about">Cohere</a>, voltada a IA para organizações; a página institucional o apresenta como CEO.</td>
+      </tr>
+      <tr>
+        <td>Łukasz Kaiser</td>
+        <td>Foi para a <a href="https://forum.openai.com/public/events/virtual-event-learning-powerful-models-from-transformers-to-reasoners-and-beyond-dxm2qrm1au">OpenAI</a>, onde a biografia do evento de 2025 o apresenta como pesquisador de aprendizado profundo.</td>
+      </tr>
+      <tr>
+        <td>Illia Polosukhin</td>
+        <td>Cofundou o projeto de blockchain NEAR e a <a href="https://near.ai/company">NEAR AI</a>, cuja proposta é uma IA controlada por quem usa.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>O número da avaliação da Busca Ativa Escolar: “desinteresse pela escola ou estudo” responde por 45,2% dos motivos registrados na plataforma. O relatório chama isso de sobrerrepresentação, diz que diverge das tendências nacionais e levanta dúvidas sobre como os motivos são categorizados (UNICEF; Undime, 2025). O estudante da cena é inventado.</p>
+
+  <h4 id="referncias">Referências</h4>
+
+  <ul>
+    <li>3BLUE1BROWN. <strong>Neural networks</strong>. [<em>S. l.</em>], [2017-]. Série de vídeos. Disponível em: <a href="https://www.3blue1brown.com/topics/neural-networks">https://www.3blue1brown.com/topics/neural-networks</a>. Acesso em: 13 nov. 2026.</li>
+    <li>ALNYLAM PHARMACEUTICALS; INCEPTIVE. <strong>Alnylam and Inceptive form strategic AI collaboration to accelerate the discovery of RNAi therapeutics</strong>. [<em>S. l.</em>]: Inceptive, 3 jun. 2026. Comunicado conjunto. Disponível em: <a href="https://inceptive.com/blog/alnylam-ai-rnai-therapeutics-partnership">https://inceptive.com/blog/alnylam-ai-rnai-therapeutics-partnership</a>. Acesso em: 15 nov. 2026.</li>
+    <li>ANTHROPIC. <strong>Effective context engineering for AI agents</strong>. [<em>S. l.</em>], 29 set. 2025. Disponível em: <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents">https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents</a>. Acesso em: 13 nov. 2026.</li>
+    <li>CAI, Kenrick. <strong>Google hires top talent from startup Character.AI, signs licensing deal</strong>. [<em>S. l.</em>]: Reuters, 2 ago. 2024. Republicado por Investing.com. Disponível em: <a href="https://www.investing.com/news/economy-news/google-inks-licensing-deal-with-characterai-hires-its-cofounders-3552866">https://www.investing.com/news/economy-news/google-inks-licensing-deal-with-characterai-hires-its-cofounders-3552866</a>. Acesso em: 15 nov. 2026.</li>
+    <li>COHERE. <strong>About Cohere</strong>. [<em>S. l.</em>], [s. d.]. Disponível em: <a href="https://cohere.com/about">https://cohere.com/about</a>. Acesso em: 15 nov. 2026.</li>
+    <li>ESSENTIAL AI. <strong>We are excited to announce Essential AI</strong>. [<em>S. l.</em>]: LinkedIn, [2023]. Disponível em: <a href="https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc">https://www.linkedin.com/posts/essentialai_essential-ai-linkedin-activity-7140477733100281856-m5Mc</a>. Acesso em: 15 nov. 2026.</li>
+    <li>GOLDMAN, Sharon. <strong>Nvidia quietly acquihires Essential AI team, including Transformer coauthor Ashish Vaswani</strong>. [<em>S. l.</em>]: Ground Level AI, 20 jun. 2026. Disponível em: <a href="https://www.groundlevel-ai.com/p/nvidia-quietly-acquihires-essential">https://www.groundlevel-ai.com/p/nvidia-quietly-acquihires-essential</a>. Acesso em: 15 nov. 2026.</li>
+    <li>LUAN, David. <strong>Introducing Adept</strong>. [<em>S. l.</em>]: Adept, 26 abr. 2022. Disponível em: <a href="https://www.adept.ai/blog/introducing-adept/">https://www.adept.ai/blog/introducing-adept/</a>. Acesso em: 15 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>15 minutos de prompt, 5 horas editando</strong>. [<em>S. l.</em>]: efrem.io, 23 set. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/15-minutes-of-prompting-5-hours-of-editing/">https://efrem.io/blog/pt/15-minutes-of-prompting-5-hours-of-editing/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Antes de RAG e MCP, aprenda o básico</strong>. [<em>S. l.</em>]: efrem.io, 30 jun. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/before-rag-and-mcp-learn-the-basics/">https://efrem.io/blog/pt/before-rag-and-mcp-learn-the-basics/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Migrar para o GPT-5 está sendo um parto</strong>. [<em>S. l.</em>]: efrem.io, 8 ago. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/migrating-to-gpt-5-has-been-painful/">https://efrem.io/blog/pt/migrating-to-gpt-5-has-been-painful/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>NEAR AI. <strong>Company</strong>. [<em>S. l.</em>], [s. d.]. Disponível em: <a href="https://near.ai/company">https://near.ai/company</a>. Acesso em: 15 nov. 2026.</li>
+    <li>OPENAI FORUM. <strong>Learning powerful models: from Transformers to reasoners and beyond</strong>. [<em>S. l.</em>], 8 out. 2025. Página de evento e biografia de Łukasz Kaiser. Disponível em: <a href="https://forum.openai.com/public/events/virtual-event-learning-powerful-models-from-transformers-to-reasoners-and-beyond-dxm2qrm1au">https://forum.openai.com/public/events/virtual-event-learning-powerful-models-from-transformers-to-reasoners-and-beyond-dxm2qrm1au</a>. Acesso em: 15 nov. 2026.</li>
+    <li>OPENAI. <strong>Introducing ChatGPT</strong>. [<em>S. l.</em>], 30 nov. 2022. Disponível em: <a href="https://openai.com/index/chatgpt/">https://openai.com/index/chatgpt/</a>. Acesso em: 15 nov. 2026.</li>
+    <li>PARMAR, Niki. <strong>Niki Parmar</strong>. [<em>S. l.</em>]: LinkedIn, [s. d.]. Perfil profissional público. Disponível em: <a href="https://www.linkedin.com/in/nikiparmar">https://www.linkedin.com/in/nikiparmar</a>. Acesso em: 15 nov. 2026.</li>
+    <li>POLO CLUB OF DATA SCIENCE. <strong>Transformer Explainer</strong>: LLM transformer model visually explained. Atlanta: Georgia Institute of Technology, [2024?]. Disponível em: <a href="https://poloclub.github.io/transformer-explainer/">https://poloclub.github.io/transformer-explainer/</a>. Acesso em: 13 nov. 2026.</li>
+    <li>PRIMACK, Dan. <strong>Top AI researcher leaves Google for OpenAI</strong>. [<em>S. l.</em>]: Axios, 18 jun. 2026. Disponível em: <a href="https://www.axios.com/2026/06/18/noam-shazeer-google-openai-characterai">https://www.axios.com/2026/06/18/noam-shazeer-google-openai-characterai</a>. Acesso em: 15 nov. 2026.</li>
+    <li>SAKANA AI. <strong>Company information</strong>. [<em>S. l.</em>], [s. d.]. Disponível em: <a href="https://sakana.ai/company-info/">https://sakana.ai/company-info/</a>. Acesso em: 15 nov. 2026.</li>
+    <li>SANDERSON, Grant. <strong>Attention in transformers, step-by-step</strong>. Adaptação textual de Justin Sun. [<em>S. l.</em>]: 3Blue1Brown, 7 abr. 2024. Lição ilustrada. Disponível em: <a href="https://www.3blue1brown.com/lessons/attention/">https://www.3blue1brown.com/lessons/attention/</a>. Acesso em: 15 nov. 2026.</li>
+    <li>SANDERSON, Grant. <strong>How might LLMs store facts</strong>. Adaptação textual de Justin Sun. [<em>S. l.</em>]: 3Blue1Brown, 31 ago. 2024. Lição ilustrada. Disponível em: <a href="https://www.3blue1brown.com/lessons/mlp/">https://www.3blue1brown.com/lessons/mlp/</a>. Acesso em: 15 nov. 2026.</li>
+    <li>SANDERSON, Grant. <strong>Large language models explained briefly</strong>. Adaptação textual de Justin Sun. [<em>S. l.</em>]: 3Blue1Brown, 20 nov. 2024. Lição ilustrada. Disponível em: <a href="https://www.3blue1brown.com/lessons/mini-llm/">https://www.3blue1brown.com/lessons/mini-llm/</a>. Vídeo correspondente: <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs">https://www.youtube.com/watch?v=LPZh9BOjkQs</a>. Acesso em: 15 nov. 2026.</li>
+    <li>SANDERSON, Grant. <strong>Transformers, the tech behind LLMs</strong>. Adaptação textual de Justin Sun. [<em>S. l.</em>]: 3Blue1Brown, 1 abr. 2024. Lição ilustrada. Disponível em: <a href="https://www.3blue1brown.com/lessons/gpt/">https://www.3blue1brown.com/lessons/gpt/</a>. Vídeo correspondente: <a href="https://www.youtube.com/watch?v=wjZofJX0v4M">https://www.youtube.com/watch?v=wjZofJX0v4M</a>. Acesso em: 15 nov. 2026.</li>
+    <li>UNICEF; UNDIME. <strong>Avaliação consolidada Busca Ativa Escolar</strong>: relatório final. [Brasília, DF], out. 2025. Disponível em: <a href="https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf">https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf</a>. Acesso em: 24 dez. 2026.</li>
+    <li>USZKOREIT, Jakob. <strong>Transformer: a novel neural network architecture for language understanding</strong>. [<em>S. l.</em>]: Google Research, 31 ago. 2017. Disponível em: <a href="https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/">https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/</a>. Acesso em: 15 nov. 2026.</li>
+    <li>VASWANI, Ashish <em>et al.</em> <strong>Attention is all you need</strong>. [<em>S. l.</em>]: arXiv, 2017. DOI: <a href="https://doi.org/10.48550/arXiv.1706.03762">https://doi.org/10.48550/arXiv.1706.03762</a>. Acesso em: 13 nov. 2026.</li>
+  </ul>
+
+</div>
+
+	
+</article>
+
+<footer class="post-footer">
+	<div class="post-nav-links">
+		
+		<a href="/efrem-io-guia-audio/previa/ia/como-a-maquina-aprende/" class="post-nav-card">
+			<div class="post-nav-label">&larr; Capítulo anterior</div>
+			<div class="post-nav-title">4. Como aprendeu isso — e o que ficou de fora?</div>
+		</a>
+		
+		
+		<a href="/efrem-io-guia-audio/previa/ia/vies/" class="post-nav-card" style="text-align: right;">
+			<div class="post-nav-label">Próximo capítulo &rarr;</div>
+			<div class="post-nav-title">6. Quem fica esperando na nossa fila?</div>
+		</a>
+		
+	</div>
+	
+	<p class="muted small g-updated">Atualizado em 
+
+
+
+  25 de dezembro
+   de 2026
+</p>
+	
+	
+<p class="g-credit">
+	
+	Conte&uacute;do gerado automaticamente e editado manualmente por
+	<a href="https://www.linkedin.com/in/efremfilho/" rel="author me noopener" target="_blank">@efremfilho</a>
+	e baseado no treinamento para estudantes da
+	<a href="https://eppg.fgv.br/?ref=efremio" rel="noopener" target="_blank">FGV EPPG</a> &mdash; Bras&iacute;lia.
+	
+</p>
+
+</footer>
+
+<script src="/efrem-io-guia-audio/previa/assets/js/guia.js" defer></script>
+
+		
+		<footer>
+			<span>&copy; 2026 &Eacute;frem Maranh&atilde;o Filho &middot; Brazil</span>
+			<span><a href="https://efrem.io/feed.xml" title="Atom/RSS Feed">RSS</a> &middot; <a href="https://github.com/efremfilho" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://www.linkedin.com/in/efremfilho/" target="_blank" rel="noopener">LinkedIn</a></span>
+		</footer>
+	</main>
+</body>
+</html>

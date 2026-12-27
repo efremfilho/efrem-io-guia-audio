@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#0b0d14">
+	<link rel="icon" type="image/png" href="/efrem-io-guia-audio/previa/assets/images/favicon.png">
+	<link rel="apple-touch-icon" href="/efrem-io-guia-audio/previa/assets/images/apple-touch-icon.png">
+	
+	
+
+
+
+
+  
+  
+  
+  
+  
+  
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+  
+
+
+<title>Qual dessas regras vale agora? — IA sem mágica</title>
+<meta name="description" content="O modelo não leu os documentos da sua organização. Como fazer com que ele consulte a página certa na hora certa — e diga quando não achou?">
+<meta name="author" content="Éfrem Maranhão Filho">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://efrem.io/ia/buscar-antes-de-responder/">
+
+<link rel="alternate" hreflang="pt-BR" href="https://efrem.io/ia/buscar-antes-de-responder/">
+<link rel="alternate" hreflang="en" href="https://efrem.io/ai/retrieve-before-answering/">
+
+
+<!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
+<meta property="og:site_name" content="efrem.io">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://efrem.io/ia/buscar-antes-de-responder/">
+<meta property="og:title" content="Qual dessas regras vale agora? — IA sem mágica">
+<meta property="og:description" content="O modelo não leu os documentos da sua organização. Como fazer com que ele consulte a página certa na hora certa — e diga quando não achou?">
+<meta property="og:locale" content="pt_BR">
+
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:secure_url" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@efremfilho">
+<meta name="twitter:creator" content="@efremfilho">
+<meta name="twitter:title" content="Qual dessas regras vale agora? — IA sem mágica">
+<meta name="twitter:description" content="O modelo não leu os documentos da sua organização. Como fazer com que ele consulte a página certa na hora certa — e diga quando não achou?">
+<meta name="twitter:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta name="twitter:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+<!-- Schema.org JSON-LD Structured Data -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Article", "LearningResource"],
+  "name": "Qual dessas regras vale agora?",
+  "headline": "Qual dessas regras vale agora?",
+  "description": "O modelo não leu os documentos da sua organização. Como fazer com que ele consulte a página certa na hora certa — e diga quando não achou?",
+  "url": "https://efrem.io/ia/buscar-antes-de-responder/",
+  "mainEntityOfPage": "https://efrem.io/ia/buscar-antes-de-responder/",
+  "image": "https://efrem.io/assets/images/og-card.jpg?v=2",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": "chapter",
+  
+  "position": 11,
+  
+  "datePublished": "2026-12-25T00:00:00+00:00",
+  "dateModified": "2026-12-25T00:00:00+00:00",
+  
+  "isPartOf": {
+    "@type": "LearningResource",
+    "name": "IA sem mágica",
+    "url": "https://efrem.io/ia/"
+  },
+  
+  "creditText": "Conteúdo gerado automaticamente e editado manualmente por Éfrem Maranhão Filho (@efremfilho) e baseado no treinamento para estudantes da FGV EPPG — Brasília.",
+  "author": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "alternateName": "efremfilho",
+    "url": "https://efrem.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/efremfilho/",
+      "https://github.com/efremfilho"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "url": "https://efrem.io"
+  },
+  "isBasedOn": {
+    "@type": "Course",
+    "name": "Treinamento para estudantes da FGV EPPG — Brasília",
+    "provider": {
+      "@type": "CollegeOrUniversity",
+      "name": "FGV EPPG — Escola de Políticas Públicas e Governo",
+      "url": "https://eppg.fgv.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "addressCountry": "BR"
+      }
+    }
+  }
+}
+</script>
+
+
+	
+	<!-- Fonts & CSS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;750;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/style.css">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/guia.css">
+	
+	<!-- RSS Feed -->
+	<link rel="alternate" type="application/atom+xml" title="Feed — efrem.io" href="https://efrem.io/feed.xml">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p style="margin:0;padding:.5rem 1rem;text-align:center;font-size:.85rem;background:#ffd666;color:#161a26">Prévia para teste da rodada 14. A página oficial é <a style="color:#161a26" href="https://efrem.io/ia/">efrem.io/ia</a>.</p>
+	<main>
+		
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+		
+		
+		
+		
+		
+
+
+
+
+<nav class="site-nav" aria-label="IA sem mágica">
+	<a href="/efrem-io-guia-audio/previa/ia/" class="nav-back">
+		<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+		IA sem mágica
+	</a>
+	<div class="nav-right">
+		<a href="/efrem-io-guia-audio/previa/ai/retrieve-before-answering/" class="chip" hreflang="en">🇺🇸 Read in English</a>
+		
+<details class="g-feedback" data-feedback data-email="efrem+livro@tedulabs.com" data-subject="Feedback · IA sem mágica · Qual dessas regras vale agora?" data-page-label="Página" data-text-label="Feedback" data-copied="Copiado" data-copy-label="Copiar" data-selection-label="Ações para o trecho selecionado" data-title="Qual dessas regras vale agora?" data-guide="IA sem mágica">
+	<summary class="chip">Feedback</summary>
+	<div class="g-feedback-panel">
+		<p>O que ajudou, o que ficou confuso, o que está errado? A mensagem vai com o endereço desta página.</p>
+		<p class="g-feedback-tip">Dica: selecione um trecho da página para comentar direto sobre ele.</p>
+		<textarea rows="4" aria-label="Feedback" placeholder="Escreva aqui ou direto no e-mail."></textarea>
+		<a class="g-feedback-send" href="mailto:efrem+livro@tedulabs.com?subject=Feedback%20%C2%B7%20IA%20sem%20m%C3%A1gica%20%C2%B7%20Qual%20dessas%20regras%20vale%20agora%3F&amp;body=P%C3%A1gina%3A%20https%3A%2F%2Fefrem.io%2Fia%2Fbuscar-antes-de-responder%2F%0A%0AFeedback%3A%0A">Abrir no e-mail</a>
+		<p class="g-feedback-alt">Se o e-mail não abrir, escreva para <span class="g-feedback-mail">efrem+livro@tedulabs.com</span> <button type="button" data-feedback-copy>Copiar</button></p>
+	</div>
+</details>
+
+	</div>
+</nav>
+
+<div class="g-progressbar" aria-hidden="true"><span id="gReadBar"></span></div>
+
+<header class="post-header">
+	<div class="post-meta-row">
+		<span class="post-meta-item g-kicker">Ato 2 &middot; Como construir junto sem perder o que aprendemos?</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">Capítulo 11 / 17</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">14 min de leitura</span>
+	</div>
+	<h1 class="post-title">Qual dessas regras vale agora?</h1>
+	<p class="g-concept-subtitle">Busca em fontes, recuperação e autoridade.</p>
+	<p class="page-subtitle">O modelo não leu os documentos da sua organização. Como fazer com que ele consulte a página certa na hora certa — e diga quando não achou?</p>
+	<p class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: as dez perguntas mais repetidas, com a página que responde cada uma</p>
+
+	
+	<div class="g-media">
+		
+		
+<section class="g-audio" data-audio data-title="Qual dessas regras vale agora?" data-seconds="1031" aria-label="Ouvir o capítulo: Qual dessas regras vale agora?">
+	<div class="g-audio-head">
+		<strong>🎧 Ouvir o capítulo</strong>
+		<span class="g-audio-note">Leitura em voz sintética.</span>
+	</div>
+	<audio controls preload="none" src="https://tests.efrem.io/efrem-io-guia-audio/pt/ia-sem-magica-11.mp3"></audio>
+	<div class="g-audio-foot">
+		<a class="chip" href="https://tests.efrem.io/efrem-io-guia-audio/pt/ia-sem-magica-11.mp3" download>⬇ Baixar MP3 <small>8,3 MB</small></a>
+	</div>
+	<script type="application/json">[[0.0,"Capítulo 11. Qual dessas regras vale agora?"],[124.8,"De onde o modelo tira o que sabe?"],[191.9,"E se ele pudesse consultar antes de responder?"],[291.4,"Isso não é um PROCV com outro nome?"],[387.6,"Onde isso quebra?"],[467.3,"E quando a resposta não está em documento nenhum?"],[509.7,"Funciona com a minha própria estante?"],[574.7,"A pergunta sobre a fonte nasceu com a IA?"],[624.1,"Preciso mesmo disso?"],[655.6,"Que perguntas ajudam a escolher o caminho?"],[801.4,"O que vale guardar desta volta?"],[838.6,"E no seu projeto?"],[881.6,"Para levar para a aula"]]</script>
+</section>
+
+		
+	</div>
+	
+</header>
+
+<article class="post-content g-content" data-guia-ref="retrieval">
+	<div class="g-lia">
+  <p><strong>A jornada da Lia</strong> · cena 11</p>
+
+  <p>Semana onze, volta às aulas. Na terça, uma dupla vai à casa do Ian saber como ficou a sexta. Na quinta, a outra dupla bate na mesma porta, com as mesmas perguntas. A avó atende: “vocês não conversam entre si?”</p>
+
+  <p>As duas seguiam “o protocolo”. Uma tinha o formulário de campo, em que a mesma dupla acompanha a família até o fim. A outra tinha a versão mais nova, em que vai quem estiver mais perto. A página de instruções não dizia qual valia: era uma das linhas que Lia cortou em agosto para caber numa folha.</p>
+
+  <p>Caio pede ao agente: “compare as duas orientações e mostre onde divergem, com a página”. Voltam três diferenças. Bia confere e acha uma quarta, num anexo em papel que nunca foi digitalizado.</p>
+
+  <p>No meio disso, sai a lista nova. A regra das cinco faltas, que achava trinta e sete nomes, acha trinta e um. Caio manda o número para o grupo com ponto de exclamação. “Está funcionando.” Bia pergunta por qual dos dois protocolos.</p>
+
+  <p>A busca mostrou a briga. Não disse quem podia encerrá-la: isso é da secretaria, e a resposta só vem na semana que vem. Amanhã, às oito, uma escola espera orientação. O que se responde a ela?</p>
+</div>
+
+<p>Dois capítulos anteriores deixaram um problema montado. O <a href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/">capítulo 5</a> mostrou que o modelo completa com o que é plausível quando não tem o fato. O <a href="/efrem-io-guia-audio/previa/ia/contexto/">capítulo 2</a> mostrou por que organizar os documentos importa mesmo quando todos cabem na janela. Sobra a pergunta: como entregar só o pedaço certo, na hora em que ele é necessário?</p>
+
+<h2 id="de-onde-o-modelo-tira-o-que-sabe">De onde o modelo tira o que sabe?</h2>
+
+<p>De dois lugares, e vale nunca confundir um com o outro.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>O que ficou do treino</th>
+      <th>O que está na janela agora</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>O que é</strong></td>
+      <td>Padrões de bilhões de textos</td>
+      <td>O que você escreveu, anexou ou o sistema buscou</td>
+    </tr>
+    <tr>
+      <td><strong>Atualização</strong></td>
+      <td>Parou em alguma data</td>
+      <td>Tão atual quanto o que você fornecer</td>
+    </tr>
+    <tr>
+      <td><strong>Sua organização</strong></td>
+      <td>Pode conter informação pública e desatualizada; não conhece por isso o projeto atual</td>
+      <td>Pode receber os registros escolhidos para esta tarefa</td>
+    </tr>
+    <tr>
+      <td><strong>Dá para conferir a origem?</strong></td>
+      <td>A resposta, sozinha, não mostra de qual material do treino veio</td>
+      <td>Dá para abrir o documento e conferir se sustenta a afirmação</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Qual das duas colunas você gostaria que respondesse a uma pergunta sobre o protocolo da sua rede?</p>
+
+<h2 id="e-se-ele-pudesse-consultar-antes-de-responder">E se ele pudesse consultar antes de responder?</h2>
+
+<p>É essa a ideia que ficou conhecida pela sigla RAG (<em>retrieval-augmented generation</em>, geração aumentada por recuperação), nome que vem de um <a href="https://arxiv.org/abs/2005.11401">artigo acadêmico</a>. Tirando o nome, são quatro passos:</p>
+
+<ol>
+  <li><strong>Cortar</strong> os documentos em trechos.</li>
+  <li><strong>Representar</strong> cada trecho como um vetor — o <em>embedding</em> do <a href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/">capítulo 5</a> —, de modo que trechos de assunto parecido fiquem próximos.</li>
+  <li><strong>Buscar</strong>, a cada pergunta, os trechos mais próximos dela.</li>
+  <li><strong>Responder</strong> com esses trechos dentro da janela, pedindo que o modelo diga de qual deles tirou cada afirmação.</li>
+</ol>
+
+<p>O modelo continua sendo o mesmo. O que muda é que, antes de ele completar o texto, alguém foi à estante.</p>
+
+<div class="g-lia g-lia-missao">
+  <p><strong>Provocação:</strong> escolha a pergunta sobre a bolsa. A resposta não está na base. O que você prefere que o sistema faça: arrisque uma resposta bem escrita ou admita que não achou? E como você o obrigaria a isso?</p>
+</div>
+
+<div data-widget="busca"></div>
+
+<p>A busca do experimento conta palavras em comum. A recuperação pode usar palavras, relações aprendidas ou combinações; o <a href="https://arxiv.org/html/2005.11401v4">artigo de referência também compara formas de busca</a>. O exercício deixa visível uma decisão: se o trecho encontrado fala do mesmo assunto, mas não responde à pergunta, ele deveria entrar como evidência?</p>
+
+<h2 id="isso-não-é-um-procv-com-outro-nome">Isso não é um PROCV com outro nome?</h2>
+
+<p>Quase. O <code class="language-plaintext highlighter-rouge">PROCV</code> também vai à estante antes de responder. A diferença está no que cada um aceita como “achei”:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>Busca exata, como o <code class="language-plaintext highlighter-rouge">PROCV</code> com <code class="language-plaintext highlighter-rouge">FALSO</code></th>
+      <th>Busca por sentido</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>O que procura</strong></td>
+      <td>O mesmo valor</td>
+      <td>Trechos próximos da pergunta</td>
+    </tr>
+    <tr>
+      <td><strong>Onde serve</strong></td>
+      <td>Código, data, nome de escola</td>
+      <td>Pergunta escrita em língua de gente</td>
+    </tr>
+    <tr>
+      <td><strong>Quando a resposta não existe</strong></td>
+      <td>Devolve <code class="language-plaintext highlighter-rouge">#N/D</code></td>
+      <td>Devolve o trecho mais próximo que tiver</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A última linha é a que mais importa. O <code class="language-plaintext highlighter-rouge">#N/D</code> é feio e honesto. Sem um limite, a busca por sentido sempre traz alguma coisa, porque algum trecho sempre é o mais próximo, e o modelo pode tratar aquilo como resposta. Quem constrói precisa escrever o <code class="language-plaintext highlighter-rouge">SE</code> que falta: se nada chegou perto o bastante, ou se dois trechos se contradizem, não responda.</p>
+
+<p>As duas se completam. Para abrir o protocolo pelo número, busca exata; para achar o trecho que fala de “quem volta à casa da família”, busca por sentido. Um agente pode usar as duas no mesmo pedido, desde que alguém diga quando.</p>
+
+<h2 id="onde-isso-quebra">Onde isso quebra?</h2>
+
+<p>Em vez de uma lista de defeitos, perguntas para fazer a qualquer sistema desse tipo — inclusive ao que você vai montar:</p>
+
+<ul>
+  <li><strong>O corte passou no lugar errado?</strong> Uma regra e a sua exceção, em trechos diferentes, viram duas “verdades”.</li>
+  <li><strong>Tem tabela no meio?</strong> A busca por trechos foi pensada para texto corrido. Tabela com dois cabeçalhos e célula mesclada chega ao modelo como uma sopa de números.</li>
+  <li><strong>A pergunta usa as palavras do documento?</strong> Quem pergunta diz “sumiu da escola”; o protocolo diz “infrequência”.</li>
+  <li><strong>Qual versão está na base?</strong> Um documento revogado, se estiver lá, será citado com a mesma confiança.</li>
+  <li><strong>E quando não há resposta?</strong> O sistema sabe dizer “não encontrei”?</li>
+  <li><strong>Quem pode ver o quê?</strong> Se a base tem documentos restritos, a busca precisa respeitar a permissão de quem pergunta.</li>
+</ul>
+
+<p>As perguntas misturam tecnologia e organização. Uma busca bem implementada pode trazer uma regra revogada; uma base atualizada pode ser mal consultada. Quem cuida dos documentos e quem constrói a consulta precisam se encontrar.</p>
+
+<h2 id="e-quando-a-resposta-não-está-em-documento-nenhum">E quando a resposta não está em documento nenhum?</h2>
+
+<p>Às vezes o que falta não é um texto, é um dado ou uma ação: quantas faltas uma estudante tem hoje, qual é o endereço de uma escola, abrir um chamado. Para isso existem as <strong>ferramentas</strong>: o modelo escreve o pedido (“consulte a frequência do código E-027”), o sistema executa de verdade e devolve o resultado para a janela.</p>
+
+<p>A lógica é a mesma da busca — trazer para o contexto o que o modelo não tem —, com uma diferença importante: uma ferramenta pode <em>fazer</em> coisas. As perguntas sobre isso ficam para o <a href="/efrem-io-guia-audio/previa/ia/agentes-com-redea/">capítulo 15</a>.</p>
+
+<h2 id="funciona-com-a-minha-própria-estante">Funciona com a minha própria estante?</h2>
+
+<p>Minha primeira tentativa de criar uma tutora para estudar IA <a href="https://efrem.io/blog/pt/my-public-commitment-to-study-ai/">não deu tão certo</a>. Depois de futucar, fui atrás de aulas abertas e de materiais organizados por assunto. O episódio deixa uma pergunta: de que fontes viria o que essa tutora ensinasse? Dar à ferramenta esse papel também responde à escolha do material?</p>
+
+<p>Quando preparei um curso para pessoas de produto, juntei os links de todas as minhas apresentações e das listas que mantenho — umas duzentas fontes — num caderno configurado para responder a partir delas e indicar o arquivo e o trecho usado. Funciona melhor do que eu esperava.</p>
+
+<p>E quebra exatamente onde este capítulo diz que quebra. Algumas fontes estavam vazias, porque a página tinha mudado. E, quando alguém da turma perguntou sobre um assunto que não estava na base, ele respondeu assim mesmo, citando um trecho que não tinha nada a ver.</p>
+
+<h2 id="a-pergunta-sobre-a-fonte-nasceu-com-a-ia">A pergunta sobre a fonte nasceu com a IA?</h2>
+
+<p>Antes desses assistentes, eu já propunha <a href="https://docs.google.com/document/d/1MFKLA7-5aMS9MI32p3sNLCqLCmIFeQ_NFAfvylH2nzY/edit?usp=sharing">um trabalho que tinha de ser feito com plágio</a>, inspirado na escrita não criativa. A turma montava um texto com trechos de fontes diferentes, identificados por cores. Junto de cada referência, precisava explicar por que a tinha usado e por que era confiável. O exercício não autorizava esconder autoria: fazia a origem aparecer.</p>
+
+<p>A pergunta reaparece com a resposta do modelo: que parte veio de uma fonte que você consegue conferir? O que foi inferido? O que continua sem apoio? Uma explicação que não mostra essa diferença pode soar muito melhor do que o trabalho que a sustenta.</p>
+
+<h2 id="preciso-mesmo-disso">Preciso mesmo disso?</h2>
+
+<p>Talvez não, e essa é uma pergunta honesta para fazer antes de montar qualquer coisa. Se o documento é curto e cabe folgado na janela, cole o documento. Se a dúvida é sempre a mesma, escreva a resposta uma vez. Eu costumo dizer que <a href="https://efrem.io/blog/pt/before-rag-and-mcp-learn-the-basics/">antes dessas técnicas vem o básico</a>: escolher o modelo, pedir bem, dar contexto. Muita gente monta a estante antes de saber que pergunta quer responder.</p>
+
+<h2 id="que-perguntas-ajudam-a-escolher-o-caminho">Que perguntas ajudam a escolher o caminho?</h2>
+
+<ol>
+  <li><strong>Qual é a fonte da verdade?</strong> Um documento, uma planilha, uma pessoa?</li>
+  <li><strong>Quem a mantém em dia</strong> — e como a base fica sabendo quando ela muda?</li>
+  <li><strong>Como eu vou saber de onde veio cada resposta?</strong></li>
+  <li><strong>O que o sistema faz quando não acha?</strong></li>
+  <li><strong>Quem não pode ver o quê?</strong></li>
+</ol>
+
+<p>Se você consegue responder às cinco, a parte técnica é a menor. Se não consegue, nenhuma técnica resolve.</p>
+
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>Dois protocolos na mesma porta</span></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th></th><th>Formulário de campo</th><th>Versão mais nova</th></tr></thead><tbody>
+<tr><td class="gp-th">quem volta à família</td><td>a mesma dupla, até o fim</td><td>quem estiver mais perto</td></tr>
+<tr><td class="gp-th">quando voltar</td><td>em até 7 dias</td><td>em até 15 dias</td></tr>
+<tr><td class="gp-th">onde registrar</td><td>no papel, depois na planilha</td><td>só na planilha</td></tr>
+<tr class="new"><td class="gp-th">anexo em papel</td><td>obrigatório</td><td>não é citado <em>(achado pela Bia)</em></td></tr>
+</tbody></table></div>
+<div class="gp-cols">
+<div class="gp-box"><span class="gp-k">Terça, casa do Ian</span><p>dupla 1, com o formulário</p></div>
+<div class="gp-box bad"><span class="gp-k">Quinta, mesma casa</span><p>dupla 2, com a versão nova</p><p class="gp-hand">"vocês não conversam entre si?"</p></div>
+</div>
+<figcaption>Nenhuma das duplas errou o protocolo que tinha na mão. A linha que dizia qual valia tinha sido cortada em agosto.</figcaption>
+</figure>
+
+<div class="g-lia g-lia-diario">
+  <p><strong>Diário de bordo da Lia</strong></p>
+
+  <ul>
+    <li><strong>Onde estávamos:</strong> no recesso, o time pôs o limite de faltas num lugar só, e a mensagem às escolas passou a explicar a regra. Três exceções qualquer dupla decide, e o resto entrou em rodízio. Falta uma semana para a demonstração.</li>
+    <li><strong>Em disputa:</strong> achar o documento resolve a dúvida ou só mostra que há duas versões? Quem tem autoridade para dizer qual vale?</li>
+    <li><strong>Caminhos na mesa:</strong>
+      <ul>
+        <li><em>Caio:</em> pôr todas as versões na consulta, cada uma identificada. Mostra as divergências, mas uma resposta ainda pode misturar duas regras.</li>
+        <li><em>Bia:</em> valer o formulário de campo até a secretaria decidir. Ninguém para, mas pode prolongar uma orientação superada.</li>
+        <li><em>Lia:</em> onde houver conflito, a consulta não responde e manda perguntar a Iara. Não finge autoridade, mas deixa escola esperando.</li>
+      </ul>
+    </li>
+    <li><strong>O que o time fez, por enquanto:</strong> uma consulta que mostra documento, versão e página, com a trava proposta por Lia. A linha cortada voltou para a página de instruções. A escola das oito esperou dois dias. Uma pessoa da dupla ligou para a avó do Ian e pediu desculpas. A queda de trinta e sete para trinta e um foi para o repositório como boa notícia, sem explicação.</li>
+    <li><strong>Saldo da volta:</strong> ficou pronta a consulta aos protocolos, com página e versão. Custou 3 visitas: a repetida e duas que esperaram resposta.</li>
+  </ul>
+</div>
+
+<div class="g-box g-key g-concepts">
+
+  <h2 id="o-que-vale-guardar-desta-volta">O que vale guardar desta volta?</h2>
+
+  <ul>
+    <li><strong>Recuperação:</strong> procurar material relevante antes de gerar uma resposta; o modelo não precisa ter aprendido aquele documento no treino.</li>
+    <li><strong>Etapas distintas:</strong> a fonte pode estar errada, a busca pode perder o trecho e a geração pode distorcê-lo.</li>
+    <li><strong>Citação:</strong> oferece um caminho para conferir. A conclusão ainda precisa ser sustentada pelo trecho.</li>
+  </ul>
+
+  <p>Se a resposta cita um documento verdadeiro e mesmo assim erra, onde você procuraria o problema?</p>
+
+</div>
+
+<div class="g-project">
+
+  <h2 id="e-no-seu-projeto">E no seu projeto?</h2>
+
+  <p><strong>A virada desta semana:</strong> duas fontes boas dizem coisas diferentes, e alguém espera a sua resposta amanhã às oito.</p>
+
+  <p>Escolha uma pergunta que volta sempre no projeto. Junte os materiais que deveriam respondê-la e peça a resposta com os trechos usados. Abra os trechos. Eles sustentam a conclusão?</p>
+
+  <p>Se duas fontes discordarem, descubra quem tem autoridade para desempatar. Enquanto essa pessoa não responde, escreva o que você diz às oito: o que já dá para fazer, o que não dá e quando você volta com a resposta.</p>
+
+</div>
+
+<details class="g-aula">
+  <summary>Para levar para a aula</summary>
+
+  <h4 id="para-aquecer-15-min-a-biblioteca-humana">Para aquecer (15 min): a biblioteca humana</h4>
+
+  <p>Um regulamento de quatro ou cinco páginas, recortado em parágrafos, um por pessoa. Uma dupla faz perguntas em voz alta. Quem acha que o seu parágrafo responde levanta a mão; a turma escolhe no máximo dois; uma terceira pessoa responde usando só o que foi lido.</p>
+
+  <h4 id="com-ia-40-min-dez-perguntas-trs-sem-resposta">Com IA (40 min): dez perguntas, três sem resposta</h4>
+
+  <p>Montem com o agente uma consulta a dois ou três documentos públicos do problema do projeto, que responda com o trecho e a página. Escrevam dez perguntas: quatro com resposta, três em que os documentos discordam e três que nenhum deles responde. Rodem e montem a tabela: acertou, errou, deveria ter ficado calada. Mudem uma coisa só e rodem de novo.</p>
+
+  <h4 id="parar-10-min-a-errada-estava-mais-bem-escrita">Parar (10 min): a errada estava mais bem escrita?</h4>
+
+  <p>Em qual das dez vocês quase aceitaram a resposta errada? Quem abriu a página citada, e quem só viu que havia uma página citada?</p>
+
+  <h4 id="defender-25-min-o-balco-das-oito">Defender (25 min): o balcão das oito</h4>
+
+  <p>Alguém chega com uma pergunta que cai bem onde os documentos discordam. Dois minutos para responder, sem tela, e não vale dizer só “depende”. <strong>A virada:</strong> quem desempata só responde na semana que vem, e a mesma pessoa volta ao balcão. O que mudou na resposta?</p>
+
+  <p>Para fechar, abram o palpite do capítulo 2. A linha cortada fez falta?</p>
+
+  <h4 id="perguntas-de-discusso">Perguntas de discussão</h4>
+
+  <ul>
+    <li>Em qual pergunta da biblioteca levantaram a mão pessoas demais? O que isso diz sobre como o texto foi cortado?</li>
+    <li>Na sua organização, qual documento todo mundo cita e ninguém sabe qual é a versão vigente?</li>
+    <li>Quem deveria poder perguntar, mas não deveria poder ler tudo?</li>
+    <li>Depois do recesso, a regra que achava trinta e sete nomes passou a achar trinta e um. Escrevam quatro explicações. Qual delas o time comemorou?</li>
+  </ul>
+
+</details>
+
+<div class="g-fontes">
+
+  <h4 id="notas">Notas</h4>
+
+  <p>O exercício de escrita com fontes foi proposto pelo autor em 2014, inspirado em Goldsmith (2011). O documento original descreve identificação por cores, fontes múltiplas e discussão da confiabilidade.</p>
+
+  <h4 id="referncias">Referências</h4>
+
+  <ul>
+    <li>GOLDSMITH, Kenneth. <strong>Uncreative writing</strong>: managing language in the digital age. New York: Columbia University Press, 2011.</li>
+    <li>LEWIS, Patrick <em>et al.</em> <strong>Retrieval-augmented generation for knowledge-intensive NLP tasks</strong>. [<em>S. l.</em>]: arXiv, 2020. Aceito na NeurIPS 2020. DOI: <a href="https://doi.org/10.48550/arXiv.2005.11401">https://doi.org/10.48550/arXiv.2005.11401</a>. Acesso em: 13 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Antes de RAG e MCP, aprenda o básico</strong>. [<em>S. l.</em>]: efrem.io, 30 jun. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/before-rag-and-mcp-learn-the-basics/">https://efrem.io/blog/pt/before-rag-and-mcp-learn-the-basics/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Meu compromisso público de estudar IA até o fim do ano</strong>. [<em>S. l.</em>]: efrem.io, 24 set. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/my-public-commitment-to-study-ai/">https://efrem.io/blog/pt/my-public-commitment-to-study-ai/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Trabalhos com plágio</strong>. [<em>S. l.</em>], 2014. Instrução de atividade para estudantes. Disponível em: <a href="https://docs.google.com/document/d/1MFKLA7-5aMS9MI32p3sNLCqLCmIFeQ_NFAfvylH2nzY/edit?usp=sharing">https://docs.google.com/document/d/1MFKLA7-5aMS9MI32p3sNLCqLCmIFeQ_NFAfvylH2nzY/edit?usp=sharing</a>. Acesso em: 15 nov. 2026.</li>
+  </ul>
+
+</div>
+
+	
+</article>
+
+<footer class="post-footer">
+	<div class="post-nav-links">
+		
+		<a href="/efrem-io-guia-audio/previa/ia/quem-cuida-do-longo-prazo/" class="post-nav-card">
+			<div class="post-nav-label">&larr; Capítulo anterior</div>
+			<div class="post-nav-title">10. Quem cuida do longo prazo?</div>
+		</a>
+		
+		
+		<a href="/efrem-io-guia-audio/previa/ia/do-pedido-ao-aplicativo/" class="post-nav-card" style="text-align: right;">
+			<div class="post-nav-label">Próximo capítulo &rarr;</div>
+			<div class="post-nav-title">12. Para quem essa tela está funcionando?</div>
+		</a>
+		
+	</div>
+	
+	<p class="muted small g-updated">Atualizado em 
+
+
+
+  25 de dezembro
+   de 2026
+</p>
+	
+	
+<p class="g-credit">
+	
+	Conte&uacute;do gerado automaticamente e editado manualmente por
+	<a href="https://www.linkedin.com/in/efremfilho/" rel="author me noopener" target="_blank">@efremfilho</a>
+	e baseado no treinamento para estudantes da
+	<a href="https://eppg.fgv.br/?ref=efremio" rel="noopener" target="_blank">FGV EPPG</a> &mdash; Bras&iacute;lia.
+	
+</p>
+
+</footer>
+
+<script src="/efrem-io-guia-audio/previa/assets/js/guia.js" defer></script>
+
+		
+		<footer>
+			<span>&copy; 2026 &Eacute;frem Maranh&atilde;o Filho &middot; Brazil</span>
+			<span><a href="https://efrem.io/feed.xml" title="Atom/RSS Feed">RSS</a> &middot; <a href="https://github.com/efremfilho" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://www.linkedin.com/in/efremfilho/" target="_blank" rel="noopener">LinkedIn</a></span>
+		</footer>
+	</main>
+</body>
+</html>

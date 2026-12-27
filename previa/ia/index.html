@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#0b0d14">
+	<link rel="icon" type="image/png" href="/efrem-io-guia-audio/previa/assets/images/favicon.png">
+	<link rel="apple-touch-icon" href="/efrem-io-guia-audio/previa/assets/images/apple-touch-icon.png">
+	
+	
+
+
+
+
+  
+  
+  
+  
+  
+  
+    
+  
+
+
+<title>IA sem mágica — Éfrem Maranhão Filho</title>
+<meta name="description" content="Um guia vivo para aprender construindo: tentar, analisar e refazer um projeto, aprofundando IA e pensamento computacional a cada volta.">
+<meta name="author" content="Éfrem Maranhão Filho">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://efrem.io/ia/">
+
+<link rel="alternate" hreflang="pt-BR" href="https://efrem.io/ia/">
+<link rel="alternate" hreflang="en" href="https://efrem.io/ai/">
+
+
+<!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
+<meta property="og:site_name" content="efrem.io">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://efrem.io/ia/">
+<meta property="og:title" content="IA sem mágica — Éfrem Maranhão Filho">
+<meta property="og:description" content="Um guia vivo para aprender construindo: tentar, analisar e refazer um projeto, aprofundando IA e pensamento computacional a cada volta.">
+<meta property="og:locale" content="pt_BR">
+
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:secure_url" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@efremfilho">
+<meta name="twitter:creator" content="@efremfilho">
+<meta name="twitter:title" content="IA sem mágica — Éfrem Maranhão Filho">
+<meta name="twitter:description" content="Um guia vivo para aprender construindo: tentar, analisar e refazer um projeto, aprofundando IA e pensamento computacional a cada volta.">
+<meta name="twitter:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta name="twitter:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+<!-- Schema.org JSON-LD Structured Data -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "IA sem mágica",
+  "headline": "IA sem mágica",
+  "description": "Um guia vivo para aprender construindo: tentar, analisar e refazer um projeto, aprofundando IA e pensamento computacional a cada volta.",
+  "url": "https://efrem.io/ia/",
+  "mainEntityOfPage": "https://efrem.io/ia/",
+  "image": "https://efrem.io/assets/images/og-card.jpg?v=2",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": "guide",
+  
+  "hasPart": [
+    
+    
+    { "@type": "Article", "position": 1, "name": "O que estamos chamando de IA?", "url": "https://efrem.io/ia/o-que-e-ia/" },
+    
+    { "@type": "Article", "position": 2, "name": "Por que cada agente entendeu uma coisa?", "url": "https://efrem.io/ia/contexto/" },
+    
+    { "@type": "Article", "position": 3, "name": "Podíamos ter enviado esses dados?", "url": "https://efrem.io/ia/dados-e-privacidade/" },
+    
+    { "@type": "Article", "position": 4, "name": "Como aprendeu isso — e o que ficou de fora?", "url": "https://efrem.io/ia/como-a-maquina-aprende/" },
+    
+    { "@type": "Article", "position": 5, "name": "Por que uma explicação tão boa pode estar errada?", "url": "https://efrem.io/ia/por-dentro-do-modelo/" },
+    
+    { "@type": "Article", "position": 6, "name": "Quem fica esperando na nossa fila?", "url": "https://efrem.io/ia/vies/" },
+    
+    { "@type": "Article", "position": 7, "name": "Estamos construindo a mesma coisa?", "url": "https://efrem.io/ia/pensamento-computacional/" },
+    
+    { "@type": "Article", "position": 8, "name": "Por que a mesma lista deu dois números?", "url": "https://efrem.io/ia/pedir-o-script/" },
+    
+    { "@type": "Article", "position": 9, "name": "Como uma correção desapareceu?", "url": "https://efrem.io/ia/repositorio-e-memoria/" },
+    
+    { "@type": "Article", "position": 10, "name": "Quem cuida do longo prazo?", "url": "https://efrem.io/ia/quem-cuida-do-longo-prazo/" },
+    
+    { "@type": "Article", "position": 11, "name": "Qual dessas regras vale agora?", "url": "https://efrem.io/ia/buscar-antes-de-responder/" },
+    
+    { "@type": "Article", "position": 12, "name": "Para quem essa tela está funcionando?", "url": "https://efrem.io/ia/do-pedido-ao-aplicativo/" },
+    
+    { "@type": "Article", "position": 13, "name": "Quanto custa fazer isso funcionar?", "url": "https://efrem.io/ia/custo-fisico/" },
+    
+    { "@type": "Article", "position": 14, "name": "Foi isso mesmo que a pessoa disse?", "url": "https://efrem.io/ia/alem-do-texto/" },
+    
+    { "@type": "Article", "position": 15, "name": "O que pode seguir sem esperar por mim?", "url": "https://efrem.io/ia/agentes-com-redea/" },
+    
+    { "@type": "Article", "position": 16, "name": "O serviço funcionou — para quem?", "url": "https://efrem.io/ia/casos-reais/" },
+    
+    { "@type": "Article", "position": 17, "name": "O que muda na próxima volta?", "url": "https://efrem.io/ia/generalista-responsavel/" }
+    
+  ],
+  
+  "creditText": "Conteúdo gerado automaticamente e editado manualmente por Éfrem Maranhão Filho (@efremfilho) e baseado no treinamento para estudantes da FGV EPPG — Brasília.",
+  "author": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "alternateName": "efremfilho",
+    "url": "https://efrem.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/efremfilho/",
+      "https://github.com/efremfilho"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "url": "https://efrem.io"
+  },
+  "isBasedOn": {
+    "@type": "Course",
+    "name": "Treinamento para estudantes da FGV EPPG — Brasília",
+    "provider": {
+      "@type": "CollegeOrUniversity",
+      "name": "FGV EPPG — Escola de Políticas Públicas e Governo",
+      "url": "https://eppg.fgv.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "addressCountry": "BR"
+      }
+    }
+  }
+}
+</script>
+
+
+	
+	<!-- Fonts & CSS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;750;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/style.css">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/guia.css">
+	
+	<!-- RSS Feed -->
+	<link rel="alternate" type="application/atom+xml" title="Feed — efrem.io" href="https://efrem.io/feed.xml">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p style="margin:0;padding:.5rem 1rem;text-align:center;font-size:.85rem;background:#ffd666;color:#161a26">Prévia para teste da rodada 14. A página oficial é <a style="color:#161a26" href="https://efrem.io/ia/">efrem.io/ia</a>.</p>
+	<main>
+		
+
+
+<nav class="site-nav" aria-label="IA sem mágica">
+	<a href="https://efrem.io/" class="nav-back">
+		<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+		efrem.io
+	</a>
+	<div class="nav-right">
+		<a href="/efrem-io-guia-audio/previa/ai/" class="chip">🇺🇸 Read in English</a>
+		
+<details class="g-feedback" data-feedback data-email="efrem+livro@tedulabs.com" data-subject="Feedback · IA sem mágica" data-page-label="Página" data-text-label="Feedback" data-copied="Copiado" data-copy-label="Copiar" data-selection-label="Ações para o trecho selecionado" data-title="IA sem mágica" data-guide="IA sem mágica">
+	<summary class="chip">Feedback</summary>
+	<div class="g-feedback-panel">
+		<p>O que ajudou, o que ficou confuso, o que está errado? A mensagem vai com o endereço desta página.</p>
+		<p class="g-feedback-tip">Dica: selecione um trecho da página para comentar direto sobre ele.</p>
+		<textarea rows="4" aria-label="Feedback" placeholder="Escreva aqui ou direto no e-mail."></textarea>
+		<a class="g-feedback-send" href="mailto:efrem+livro@tedulabs.com?subject=Feedback%20%C2%B7%20IA%20sem%20m%C3%A1gica&amp;body=P%C3%A1gina%3A%20https%3A%2F%2Fefrem.io%2Fia%2F%0A%0AFeedback%3A%0A">Abrir no e-mail</a>
+		<p class="g-feedback-alt">Se o e-mail não abrir, escreva para <span class="g-feedback-mail">efrem+livro@tedulabs.com</span> <button type="button" data-feedback-copy>Copiar</button></p>
+	</div>
+</details>
+
+	</div>
+</nav>
+
+<header class="page-header">
+	<h1 class="page-title">IA sem mágica</h1>
+	<p class="page-subtitle">Um guia vivo para aprender fazendo e construir com autonomia.</p>
+</header>
+
+<div class="post-content g-intro">
+	
+
+<div class="g-box g-key g-tldr">
+
+  <h2 id="tldr--o-que-preciso-para-comear">TL;DR — o que preciso para começar?</h2>
+
+  <p><strong>Uma vontade, uma tentativa e disposição para ler o que aconteceu.</strong> Eu não gosto de aprender um monte antes de aplicar. Estes conceitos são um mapa para começar; vão ganhar profundidade quando fizerem falta no projeto.</p>
+
+  <ul>
+    <li><strong>IA generativa:</strong> gera texto, imagem e outras saídas a partir de padrões aprendidos e do contexto disponível. Uma resposta convincente pode estar errada. Saber pedir inclui saber ler e conferir o que voltou.</li>
+    <li><strong>IA ajudando:</strong> você conversa, explora hipóteses, pede uma análise ou constrói com agentes. Ela amplia o que você consegue fazer; você conduz o trabalho.</li>
+    <li><strong>IA participando da operação:</strong> uma parte da entrega passa a executar com IA — por exemplo, interpretar um relato e preparar o próximo atendimento. É preciso combinar quando pode agir, quando para e quem responde. Assistência e automação podem coexistir na mesma tarefa.</li>
+    <li><strong>Pensamento computacional:</strong> tornar o problema tratável: entradas, regras, etapas, saídas e conexões. Pedir um script pode deixar uma regra explícita e replicável. Repetir o resultado não prova que a regra é boa; é preciso conferir também se a entrega é usável.</li>
+    <li><strong>Produto ou serviço:</strong> resolver um problema para que pessoas possam resolver outros. A entrega pode começar com uma lista e trabalho manual. A cabeça de <a href="/efrem-io-guia-audio/previa/ia/casos-reais/"><em>serviço como software</em></a> pergunta qual trabalho estamos entregando, além da ferramenta que o permite.</li>
+  </ul>
+
+  <p>Peça, construa, use, analise. O que aconteceu muda a pergunta seguinte. <strong>Não precisa decorar isso antes de tentar.</strong> E uma automação construída com IA pode rodar depois sem consultar modelo nenhum.</p>
+
+</div>
+
+<!-- guia-fim-tldr -->
+
+<p>Eu faço uma piada que dói um pouco: antes eu culpava o time por atraso, implementação ruim, experiência ruim. Agora, construindo com agentes, ficou mais difícil escapar da minha parte: <a href="https://efrem.io/blog/pt/the-cost-of-expertise-and-the-will-to-build/">eu também sou ruim de definir o produto</a>. Não parei de construir por causa disso. Ganhei autonomia para fazer — e para encontrar os meus erros no que fiz.</p>
+
+<p>Eu aprendo fazendo. Nunca gostei de aprender um monte de coisa antes de tentar aplicar; é o que defendo também nas minhas disciplinas. Já saí de um pedido curto para um texto grande e passei <a href="https://efrem.io/blog/pt/15-minutes-of-prompting-5-hours-of-editing/">muito mais tempo editando do que pedindo</a>. Fazer revelou o que eu ainda precisava entender. É por aí que quero começar este guia.</p>
+
+<p>IA não é mágica: é matemática aplicada, guiada por escolhas humanas. Entender um pouco disso ajuda a perder o medo e a enxergar a responsabilidade.</p>
+
+<p><strong>Para que serve este guia.</strong> Para dar autonomia a quem quer mudar alguma coisa construindo com tecnologia. Você não precisa ser da área; precisa ter alguma coisa que queira tentar. Isso pede duas coisas: <strong>letramento em IA generativa</strong> — saber o que a máquina faz, onde ela erra e como pedir — e <strong>pensamento computacional</strong> — saber transformar um problema em fluxo, em passo a passo, em camadas. A IA generativa democratizou a construção de produtos, e saber usá-la <a href="https://efrem.io/blog/pt/being-ai-savvy-is-no-longer-optional/">deixou de ser opcional</a>, como um dia aconteceu com Word, Excel e PowerPoint. Ela executa muito bem o que você pedir. O que continua sendo seu é saber pedir, saber ler o que voltou e responder pelo resultado.</p>
+
+<div class="g-box g-key">
+
+  <h2 id="que-vontade-d-para-pr--prova-agora">Que vontade dá para pôr à prova agora?</h2>
+
+  <p>Pode ser um produto, um serviço, uma rotina ou uma coisa que você quer ver existir. Comece com uma vontade: “quero tentar isto”. A hipótese pode ganhar forma na tentativa. Se ajudar, escreva: “acho que isto vai mudar aquilo”. O que faria você rever essa aposta?</p>
+
+  <p>Se ainda não sabe o que tentar, comece pelo que você quer melhorar no mundo. O que você melhoraria no seu governo, na sua cidade, na organização em que trabalha? Em que tipo de negócio quer trabalhar? Que empresa gostaria de criar, que projeto gostaria de tocar? Escolha uma dessas vontades e pense numa primeira entrega pequena, que você consiga usar e modificar.</p>
+
+  <p>Um exemplo: numa secretaria, as solicitações da população chegam por e-mail, telefone e balcão, e algumas se perdem; numa empresa, podem ser os orçamentos que ficam sem resposta. A primeira entrega pode ser <strong>uma página simples para acompanhar essas solicitações</strong>. Um pedido possível a um agente que constrói aplicativos:</p>
+
+  <blockquote>
+    <p>Trabalho numa secretaria e quero que nenhuma solicitação da população se perca: hoje elas chegam por e-mail, telefone e balcão. Crie uma página simples para registrar cada solicitação, com assunto, situação e próximo passo. Preciso ver o que está parado e mudar a situação de uma solicitação. Use exemplos inventados, sem dados de pessoas reais. Quero abrir e experimentar, sem criar contas. Me explique como abrir e onde as mudanças ficam guardadas. Por enquanto, só eu vou usar.</p>
+  </blockquote>
+
+  <p>Quando voltar, use: registre uma solicitação, marque outra como resolvida, veja o que está parado, recarregue a página. A mudança ficou? Se desapareceu, você encontrou uma diferença entre mostrar algo na tela e guardar o que aconteceu. Peça ao agente que explique e ajuste. Depois mude uma coisa que faria diferença para você. Confira de novo.</p>
+
+  <p>Se a ferramenta só devolver texto, peça o arquivo e as instruções para abrir. Se emperrar, leve a mensagem de erro de volta ao agente. Se a sua planilha já resolve, compare: o que a nova versão melhora, piora ou só muda de lugar?</p>
+
+  <p>Guarde a tentativa e uma nota curta: <strong>o que eu esperava, o que aconteceu e qual pergunta ficou</strong>. Pode ser num arquivo ou num caderno. Isso já dá assunto para a próxima volta.</p>
+
+</div>
+
+<h2 id="o-que-você-acabou-de-pôr-em-movimento">O que você acabou de pôr em movimento?</h2>
+
+<p>O mínimo para começar cabe na própria tentativa. <strong>Usar IA</strong> foi explicar o que queria, ler o que voltou e conferir no uso. Uma explicação convincente ainda precisa bater com o que aconteceu; o <a href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/">capítulo 5</a> ajuda a investigar por quê.</p>
+
+<p><strong>Pensar computacionalmente</strong> começa quando você separa o que entra, o que deve acontecer e o que sai. Na página de solicitações: entram solicitações e situações; uma regra separa as que estão paradas; a tela mostra o resultado. Onde a mudança fica guardada? Quem precisa receber essa saída? Funções, condições, repetições e conexões com outros serviços aparecem desde o primeiro capítulo, quase sempre numa planilha, e ganham nome no <a href="/efrem-io-guia-audio/previa/ia/pensamento-computacional/">capítulo 7</a>. As camadas vêm no <a href="/efrem-io-guia-audio/previa/ia/quem-cuida-do-longo-prazo/">capítulo 10</a>.</p>
+
+<p><strong>Replicar</strong> é conseguir executar de novo um procedimento e conferir o resultado nas mesmas condições. No <a href="/efrem-io-guia-audio/previa/ia/pedir-o-script/">capítulo 8</a>, a regra vira script que se pode guardar e revisar. <strong>Operar</strong> começa quando você usa a entrega e observa o que acontece — mesmo que parte do serviço seja manual. O <a href="/efrem-io-guia-audio/previa/ia/do-pedido-ao-aplicativo/">capítulo 12</a> volta a isso. Você pode ir lá agora.</p>
+
+<h2 id="como-voltar-com-uma-pergunta-melhor">Como voltar com uma pergunta melhor?</h2>
+
+
+<figure class="g-cycle">
+  <ol>
+    
+    <li><strong>Perguntar</strong><span>O que quero tentar — e o que estou supondo?</span></li>
+    
+    <li><strong>Tentar e usar</strong><span>O que consigo construir e pôr em uso para descobrir?</span></li>
+    
+    <li><strong>Analisar</strong><span>O que aconteceu? O que ainda não sei explicar?</span></li>
+    
+    <li><strong>Decidir a próxima volta</strong><span>Melhorar, mudar a aposta, manter ou parar?</span></li>
+    
+  </ol>
+  <figcaption>↺ O que aconteceu muda a próxima pergunta. Uma volta pode durar pouco ou atravessar vários capítulos.</figcaption>
+</figure>
+
+
+<p><strong>Como está organizado.</strong> Os três atos acompanham tentativas que passam a ter outras exigências: descobrir se algo ajuda; construir junto sem perder o que aprendemos; lidar com outras pessoas dependendo da entrega. Em todos há pergunta, construção, uso e análise. Os princípios de IA e de pensamento computacional voltam com mais profundidade conforme fazem falta.</p>
+
+<p>Operar também produz novas perguntas. Manter o que funciona e experimentar uma mudança podem acontecer juntos. A próxima volta pode levar a melhorar a solução, mudar a hipótese, manter uma rotina ou encerrar o projeto. Continuar mexendo, sozinho, não prova que você aprendeu.</p>
+
+<p>Você pode acompanhar a história da Lia em sequência ou puxar o fio do seu próprio projeto:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>O que apareceu na sua tentativa?</th>
+      <th>Por onde investigar?</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>A resposta convenceu, mas não sei de onde veio</td>
+      <td><a href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/">Modelo de linguagem</a> e <a href="/efrem-io-guia-audio/previa/ia/buscar-antes-de-responder/">busca nas fontes</a></td>
+    </tr>
+    <tr>
+      <td>Funciona uma vez; quero repetir e conferir</td>
+      <td><a href="/efrem-io-guia-audio/previa/ia/pedir-o-script/">Procedimento e script</a></td>
+    </tr>
+    <tr>
+      <td>Cada mudança perde uma decisão anterior</td>
+      <td><a href="/efrem-io-guia-audio/previa/ia/contexto/">Contexto</a> e <a href="/efrem-io-guia-audio/previa/ia/repositorio-e-memoria/">memória do projeto</a></td>
+    </tr>
+    <tr>
+      <td>Já quero pôr na mão de outra pessoa</td>
+      <td><a href="/efrem-io-guia-audio/previa/ia/dados-e-privacidade/">Dados</a> e <a href="/efrem-io-guia-audio/previa/ia/agentes-com-redea/">acesso dos agentes</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Quem é a Lia.</strong> Uma personagem inventada com um problema real. Lia, Bia e Caio trabalham em uma organização da sociedade civil que faz busca ativa: ir atrás de adolescentes que pararam de ir à escola. São doze escolas, duas duplas em campo e gente para vinte e quatro visitas por semana. No Brasil, milhões de jovens não concluíram o ensino médio, e o motivo mais citado por quem saiu é precisar trabalhar (IBGE, 2026). Do outro lado existe gente indo atrás. O UNICEF, que criou a estratégia nacional e é parte interessada, conta centenas de milhares de crianças e adolescentes de volta à sala de aula (UNICEF, 2025). <a href="https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf">Uma avaliação da estratégia</a> encontrou menos abandono no ensino fundamental onde o município ficou nela por mais tempo, e nenhum efeito claro no ensino médio. Ou seja: ajuda, e não resolve sozinho. Ninguém no time da Lia é de tecnologia. Ouviram que “a IA resolve” e decidiram construir: discutem a estratégia, dividem o trabalho, cada pessoa implementa com os seus agentes, e uma revisa o que a outra fez. Em volta estão Iara, que coordena a parceria pela secretaria de educação, e Aída, da área de tecnologia. Maia, coordenadora de comunicação de uma organização parceira, participa de algumas reuniões. Os pedidos dela também entram na fila — nem sempre acompanhados de uma entrega.</p>
+
+<p><strong>O guia não responde por ela.</strong> A jornada é contada como um caso, daqueles em que as coisas dão errado: há prazo, há briga e há mais de um caminho defensável. Em cada capítulo há uma <strong>cena</strong>, que termina em uma pergunta; um <strong>desenho da volta</strong>, com o que estava na mesa: a planilha, a mensagem, a conta; uma <strong>provocação</strong>, ligada ao experimento do capítulo; e um <strong>diário de bordo</strong>, com o que ficou em disputa, os caminhos possíveis — cada um defendido por alguém —, o que o time fez, por enquanto, e o saldo: o que ficou pronto e quanto custou, em visitas. O time constrói desde o primeiro dia, nem que seja uma planilha. Não há gabarito. Gosto da construção de <a href="https://reader.itrevolution.com/library/phoenix-project">histórias de trabalho com prazo e conflitos entre áreas</a>: uma decisão muda as condições da próxima. Aqui, a rotina continua depois da última página; nenhuma apresentação encerra o projeto. Às vezes o time escolhe mal, e paga por isso alguns capítulos depois. As respostas dependem da rede em que essas pessoas trabalham — e as suas, da sua realidade. O que o guia oferece é o jeito de perguntar e o caminho para conferir.</p>
+
+<p><strong>Como usar.</strong> Quase todo capítulo tem um experimento para mexer (procure o 🧪), termina com uma caixa <strong>Para levar para a aula</strong> — atividade e perguntas de discussão, para usar à vontade — e fecha com as referências. Quem prefere papel tem a <a href="/efrem-io-guia-audio/previa/ia/livro/">versão livro</a>, pronta para imprimir.</p>
+
+<p>Cada capítulo retoma os conceitos em <strong>O que vale guardar desta volta?</strong>, com uma pergunta para relacioná-los. Depois vem <strong>E no seu projeto?</strong>: uma pergunta e uma tentativa para levar ao que você está construindo. Volte às suas notas: o que mudou, o que você decidiu e o que ainda quer investigar? A história da Lia é uma companhia para essa investigação; o seu projeto pode pedir outro caminho.</p>
+
+<p>Este material nasceu das gravações das minhas aulas na FGV EPPG, em Brasília, de workshops para pessoas de produto, de conversas em que explico meu processo e do que venho escrevendo desde 2025. O texto foi gerado com IA a partir desse material, em conversa comigo, e editado por mim. É um guia vivo: eu volto, corrijo e aumento.</p>
+
+<p><strong>Um alerta.</strong> Em vários pontos eu saio da minha área: direito, estatística, design, educação. Onde isso acontece, eu aviso e cito quem estuda o assunto. Achou um erro? Me avise, que eu corrijo.</p>
+
+<h2 id="quer-trazer-seu-projeto-para-a-conversa">Quer trazer seu projeto para a conversa?</h2>
+
+<p><a href="https://efrem.io/cv/">Me conte o que está construindo</a>: o que queria tentar, o que aconteceu e qual pergunta ficou. Projeto emperrado também dá conversa. Se uma passagem deste guia ajudou, confundiu ou deixou de fora alguma coisa importante, quero saber.</p>
+
+<div class="g-fontes">
+
+  <h4 id="notas">Notas</h4>
+
+  <p>Lia é uma personagem inventada. Os dados do problema que ela enfrenta são reais: em 2025, 7,7 milhões de jovens de 14 a 29 anos não tinham concluído o ensino médio, e 43% apontaram a necessidade de trabalhar (IBGE, 2026); mais de 300 mil crianças e adolescentes voltaram à escola com a Busca Ativa Escolar entre 2017 e 2025, na contagem do próprio UNICEF (UNICEF, 2025). A avaliação feita para o UNICEF e a Undime encontrou, nos municípios que aderiram nos dois ciclos de gestão (2017–2020 e 2021–2024), abandono 0,19 ponto percentual menor nos anos iniciais do ensino fundamental e queda de 0,5 ponto nos anos finais; no ensino médio, não encontrou efeito significativo (UNICEF; Undime, 2025).</p>
+
+  <p>A referência narrativa escolhida pelo autor é The Phoenix Project (Kim; Behr; Spafford, 2024): pressão de prazo, trabalho entre áreas e consequências de decisões. Lia, o time, as escolas e os números da história são próprios deste guia; não representam um caso real nem reproduzem o enredo do romance. A jornada permanece aberta depois do último capítulo.</p>
+
+  <h4 id="referncias">Referências</h4>
+
+  <ul>
+    <li>IBGE. <strong>Pesquisa Nacional por Amostra de Domicílios Contínua</strong>: educação 2025. Rio de Janeiro: IBGE, 2026. ISBN 978-85-240-4713-8. Disponível em: <a href="https://biblioteca.ibge.gov.br/visualizacao/livros/liv102286_informativo.pdf">https://biblioteca.ibge.gov.br/visualizacao/livros/liv102286_informativo.pdf</a>. Acesso em: 13 nov. 2026.</li>
+    <li>KIM, Gene; BEHR, Kevin; SPAFFORD, George. <strong>The Phoenix Project</strong>: a novel about IT, DevOps, and helping your business win. 4. ed. Portland: IT Revolution, 2024. Disponível em: <a href="https://reader.itrevolution.com/library/phoenix-project">https://reader.itrevolution.com/library/phoenix-project</a>. Acesso em: 16 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>15 minutos de prompt, 5 horas editando</strong>. [<em>S. l.</em>]: efrem.io, 23 set. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/15-minutes-of-prompting-5-hours-of-editing/">https://efrem.io/blog/pt/15-minutes-of-prompting-5-hours-of-editing/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Com o custo da expertise caindo, o que conta é a vontade de fazer</strong>. [<em>S. l.</em>]: efrem.io, 13 nov. 2026. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/the-cost-of-expertise-and-the-will-to-build/">https://efrem.io/blog/pt/the-cost-of-expertise-and-the-will-to-build/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Ser AI savvy não é mais opção, é obrigatório</strong>. [<em>S. l.</em>]: efrem.io, 19 jun. 2026. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/being-ai-savvy-is-no-longer-optional/">https://efrem.io/blog/pt/being-ai-savvy-is-no-longer-optional/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>UNICEF. <strong>Com ajuda da Busca Ativa Escolar, 300 mil crianças e adolescentes voltaram à escola no Brasil</strong>. Brasília, DF, 28 jul. 2025. Disponível em: <a href="https://www.unicef.org/brazil/comunicados-de-imprensa/com-ajuda-da-busca-ativa-escolar-300-mil-criancas-e-adolescentes-voltaram-a-escola-no-brasil">https://www.unicef.org/brazil/comunicados-de-imprensa/com-ajuda-da-busca-ativa-escolar-300-mil-criancas-e-adolescentes-voltaram-a-escola-no-brasil</a>. Acesso em: 13 nov. 2026.</li>
+    <li>UNICEF; UNDIME. <strong>Avaliação consolidada Busca Ativa Escolar</strong>: relatório final. [Brasília, DF], out. 2025. Disponível em: <a href="https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf">https://www.unicef.org/brazil/media/37061/file/Relat%C3%B3rio%20Consolidado%20Busca%20Ativa%20Escolar%202025.pdf</a>. Acesso em: 24 dez. 2026.</li>
+  </ul>
+
+</div>
+
+
+</div>
+
+<div class="g-index-progress" id="gIndexProgress" hidden>
+	<div class="g-meter"><span></span></div>
+	<span class="muted small"><b id="gIndexCount">0</b> / 17 capítulos lidos</span>
+</div>
+
+
+	
+	<section class="g-part">
+		<h2 class="g-part-label">Ato 1 &middot; Será que isso ajuda?</h2>
+		<p class="muted g-part-desc">Uma promessa de prever evasão encontra uma planilha de "próximo contato", feita na mesma tarde. Usando essa primeira entrega, o time aprende a dar contexto, erra com dados de famílias e descobre quem a fila deixa esperando.</p>
+		<dl class="g-act-lenses">
+  <dt>IA generativa</dt><dd>Pedir e ler: dar a situação, proteger os dados; investigar como o modelo aprende e gera respostas, onde erra e quem é afetado.</dd>
+  <dt>Pensamento computacional</dt><dd>Escrever a regra numa fórmula; separar entrada, regra e saída; seguir um caso à mão antes de automatizar.</dd>
+  <dt>No seu projeto</dt><dd>Que tentativa deixou sua hipótese mais interessante — ou mais duvidosa?</dd>
+</dl>
+
+		<div class="g-chapters">
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/o-que-e-ia/" data-guia-ref="what-is-ai">
+					<span class="g-chapter-n">1</span>
+					<span class="g-chapter-body">
+						<strong>O que estamos chamando de IA?</strong>
+						<span class="g-concept-subtitle">Regras, aprendizado e escolhas humanas.</span>
+						<span class="g-chapter-desc">Regras escritas, comportamentos aprendidos e escolhas humanas. Como investigar o que um sistema faz antes de aceitar o rótulo de IA?</span>
+						<span class="g-chapter-meta">
+							27 min de leitura
+							&middot; 🧪 quiz: regra escrita ou aprendida?
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: lista de ferramentas da equipe: regra ou aprende?</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/contexto/" data-guia-ref="context">
+					<span class="g-chapter-n">2</span>
+					<span class="g-chapter-body">
+						<strong>Por que cada agente entendeu uma coisa?</strong>
+						<span class="g-concept-subtitle">Contexto e instruções compartilhadas.</span>
+						<span class="g-chapter-desc">O que veio do treino encontra o que você põe na janela. Cuidar desse contexto é parte central de saber pedir — e de entender o que voltou.</span>
+						<span class="g-chapter-meta">
+							27 min de leitura
+							&middot; 🧪 monte uma janela de contexto + três prompts
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: o arquivo de instruções do projeto</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/dados-e-privacidade/" data-guia-ref="data-privacy">
+					<span class="g-chapter-n">3</span>
+					<span class="g-chapter-body">
+						<strong>Podíamos ter enviado esses dados?</strong>
+						<span class="g-concept-subtitle">Privacidade, finalidade e acesso.</span>
+						<span class="g-chapter-desc">A diferença entre dado público, dado pessoal e dado sensível — e o hábito de recortar, borrar e minimizar antes de apertar enviar.</span>
+						<span class="g-chapter-meta">
+							15 min de leitura
+							&middot; 🧪 o que borrar na foto + checklist
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: planilha de trabalho com códigos, e uma cópia fictícia para testar</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/como-a-maquina-aprende/" data-guia-ref="how-machines-learn">
+					<span class="g-chapter-n">4</span>
+					<span class="g-chapter-body">
+						<strong>Como aprendeu isso — e o que ficou de fora?</strong>
+						<span class="g-concept-subtitle">Dados, redes neurais, treino, generalização e quem dá a resposta.</span>
+						<span class="g-chapter-desc">Como exemplos viram ajustes, ajustes se combinam em redes e uma máquina aprende padrões. Sem precisar resolver a equação.</span>
+						<span class="g-chapter-meta">
+							25 min de leitura
+							&middot; 🧪 desenhe pixels, treine um modelo, agrupe pontos e recompense um agente
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: o que a planilha tem × o que a equipe sabe</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/" data-guia-ref="inside-llm">
+					<span class="g-chapter-n">5</span>
+					<span class="g-chapter-body">
+						<strong>Por que uma explicação tão boa pode estar errada?</strong>
+						<span class="g-concept-subtitle">Modelos de linguagem, atenção e geração.</span>
+						<span class="g-chapter-desc">Do texto ao número, do número à próxima palavra. O que acontece entre a sua pergunta e a resposta — e por que plausível não é o mesmo que verdadeiro?</span>
+						<span class="g-chapter-meta">
+							22 min de leitura
+							&middot; 🧪 tokens + significado em contexto + a próxima palavra
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: as perguntas que nunca vão sem a fonte junto</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/vies/" data-guia-ref="bias">
+					<span class="g-chapter-n">6</span>
+					<span class="g-chapter-body">
+						<strong>Quem fica esperando na nossa fila?</strong>
+						<span class="g-concept-subtitle">Viés, critérios e consequências.</span>
+						<span class="g-chapter-desc">O modelo não é preconceituoso nem neutro. Ele repete, com muita eficiência, o recorte de mundo que alguém entregou para ele.</span>
+						<span class="g-chapter-meta">
+							15 min de leitura
+							&middot; 🧪 monte o treino e veja o viés aparecer
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: regra nº 1: nenhum rótulo de "risco" em estudante</span>
+					</span>
+				</a>
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+		</div>
+		<details class="g-aula g-act-close-details">
+			<summary>Cheatsheet do Ato 1 &middot; O que consolidamos antes de sair automatizando?</summary>
+			
+<div class="g-act-close">
+	
+	<p>Neste primeiro ato, desmontamos a mágica sem parar de construir. Começamos por onde se começa na prática: dizer a situação inteira e escolher o que não pode entrar na conversa. Depois vimos por que isso funciona: nem toda automação é aprendizado, treinar é descobrir pesos a partir de exemplos que sempre deixam algo de fora, e um modelo de linguagem calcula a continuação plausível, não a verdade. E toda fila escolhe quem espera. O time da Lia recebeu a promessa de prever evasão e terminou o ato com algo mais útil: uma planilha em uso, com regras escritas do que ela não faz.</p>
+	
+	<div class="g-cs-flow" role="list" aria-label="Modelo mental do ato">
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>1. Pergunta</strong>
+			<span>É regra escrita ou padrão aprendido?</span>
+		</div>
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>2. Contexto</strong>
+			<span>A situação inteira, sem o dado que não pode entrar</span>
+		</div>
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>3. Saída</strong>
+			<span>Fluência é probabilidade, não verdade</span>
+		</div>
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>4. Limites</strong>
+			<span>O que ficou de fora e quem espera na fila</span>
+		</div>
+		
+	</div>
+	
+	
+	<div class="g-cs-rules">
+		<div class="g-cs-col ok">
+			<strong>✓ Faça nesta volta</strong>
+			<ul>
+				
+				<li>Conte a situação e o que seria um bom resultado; abra conversa limpa quando mudar de assunto.</li>
+				
+				<li>Recorte, borre, minimize e use dados fictícios antes de subir qualquer exemplo.</li>
+				
+				<li>Peça a fonte junto de toda afirmação factual e confira fora da conversa.</li>
+				
+			</ul>
+		</div>
+		<div class="g-cs-col bad">
+			<strong>✗ Evite a armadilha</strong>
+			<ul>
+				
+				<li>Dizer 'a IA decidiu' e esquecer quem escolheu os dados, a meta e o limite da fila.</li>
+				
+				<li>Despejar o manual de 300 páginas e atas antigas na janela achando que mais é melhor.</li>
+				
+				<li>Colar planilha com nome, CPF, endereço ou dado sensível em assistente aberto.</li>
+				
+			</ul>
+		</div>
+	</div>
+	
+	<table class="g-act-recap">
+		<thead>
+			<tr>
+				<th>Capítulo</th>
+				<th>O que consolida</th>
+				<th>Peça do projeto</th>
+			</tr>
+		</thead>
+		<tbody>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/o-que-e-ia/"><strong>1. O que estamos chamando de IA?</strong></a></td>
+				<td><strong>Regras, aprendizado e escolhas humanas.</strong><br>Distinguir regra escrita de padrão aprendido muda onde procurar o erro.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>lista de ferramentas da equipe: regra ou aprende?</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/contexto/"><strong>2. Por que cada agente entendeu uma coisa?</strong></a></td>
+				<td><strong>Contexto e instruções compartilhadas.</strong><br>Contexto é a situação inteira, com o que importa na altitude certa; excesso também atrapalha.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>o arquivo de instruções do projeto</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/dados-e-privacidade/"><strong>3. Podíamos ter enviado esses dados?</strong></a></td>
+				<td><strong>Privacidade, finalidade e acesso.</strong><br>Recortar, borrar, minimizar e usar dado fictício vêm antes de enviar; se vazou, o prazo já está contando.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>planilha de trabalho com códigos, e uma cópia fictícia para testar</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/como-a-maquina-aprende/"><strong>4. Como aprendeu isso — e o que ficou de fora?</strong></a></td>
+				<td><strong>Dados, redes neurais, treino, generalização e quem dá a resposta.</strong><br>Treinar é achar pesos que reduzem um erro medido; o que não vira coluna não entra na conta.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>o que a planilha tem × o que a equipe sabe</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/"><strong>5. Por que uma explicação tão boa pode estar errada?</strong></a></td>
+				<td><strong>Modelos de linguagem, atenção e geração.</strong><br>Tokens, embeddings e atenção geram o plausível; afirmar exige fonte que dê para conferir.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>as perguntas que nunca vão sem a fonte junto</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/vies/"><strong>6. Quem fica esperando na nossa fila?</strong></a></td>
+				<td><strong>Viés, critérios e consequências.</strong><br>Todo conjunto de dados é um recorte, e toda ordenação de fila é uma escolha humana.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>regra nº 1: nenhum rótulo de "risco" em estudante</td>
+			</tr>
+			
+		</tbody>
+	</table>
+	<div class="g-project g-act-checkpoint">
+		<p><strong>Checkpoint no seu projeto:</strong> Antes de passar para o Ato 2, olhe para a sua primeira tentativa: você já sabe dizer qual parte dela segue uma regra fixa, qual depende de interpretação da IA, que dados não deveriam entrar ali e quem fica esperando quando ela erra?</p>
+	</div>
+</div>
+
+		</details>
+	</section>
+
+	
+	<section class="g-part">
+		<h2 class="g-part-label">Ato 2 &middot; Como construir junto sem perder o que aprendemos?</h2>
+		<p class="muted g-part-desc">Duas pessoas, duas regras, duas listas diferentes. O time divide a construção, esbarra em interpretações, vê a mesma regra morar em quatro lugares e tenta guardar decisões antes de mostrar a primeira tela.</p>
+		<dl class="g-act-lenses">
+  <dt>IA generativa</dt><dd>Decidir o que pede interpretação e o que pode virar procedimento; consultar fontes; pedir uma tela sem deixar o gerador decidir a regra.</dd>
+  <dt>Pensamento computacional</dt><dd>Desenhar fluxos, dar um trabalho a cada função, testar o novo e o antigo, guardar versões e decisões, separar camadas e cuidar das fronteiras.</dd>
+  <dt>No seu projeto</dt><dd>O que agora você consegue reproduzir, conferir e mudar sem perder o que aprendeu?</dd>
+</dl>
+
+		<div class="g-chapters">
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/pensamento-computacional/" data-guia-ref="computational-thinking">
+					<span class="g-chapter-n">7</span>
+					<span class="g-chapter-body">
+						<strong>Estamos construindo a mesma coisa?</strong>
+						<span class="g-concept-subtitle">Pensamento computacional, fluxos e o primeiro mini-PRD.</span>
+						<span class="g-chapter-desc">Você não precisa escrever código. Precisa quebrar um problema, desenhar o fluxo e reconhecer as peças de que todo software é feito. É isso que dá autonomia a quem quer construir.</span>
+						<span class="g-chapter-meta">
+							36 min de leitura
+							&middot; 🧪 monte o algoritmo + loop
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: o fluxo da busca ativa e um mini-PRD</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/pedir-o-script/" data-guia-ref="deterministic">
+					<span class="g-chapter-n">8</span>
+					<span class="g-chapter-body">
+						<strong>Por que a mesma lista deu dois números?</strong>
+						<span class="g-concept-subtitle">Determinismo, scripts e replicabilidade.</span>
+						<span class="g-chapter-desc">Quando o resultado precisa seguir uma regra, vale pedir código que execute essa regra. Repetir a conta ajuda; conferir o que ela conta continua sendo seu trabalho.</span>
+						<span class="g-chapter-meta">
+							21 min de leitura
+							&middot; 🧪 mesma pergunta, dez vezes
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: o script de contagem, com dez casos de teste</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/repositorio-e-memoria/" data-guia-ref="repo-memory">
+					<span class="g-chapter-n">9</span>
+					<span class="g-chapter-body">
+						<strong>Como uma correção desapareceu?</strong>
+						<span class="g-concept-subtitle">Repositório, versões e integração.</span>
+						<span class="g-chapter-desc">Git e GitHub para quem não é dev: a máquina do tempo que deixa você errar sem medo e o lugar onde o contexto do projeto mora — independente de qual IA você usa.</span>
+						<span class="g-chapter-meta">
+							20 min de leitura
+							&middot; 🧪 linha do tempo de branches + anatomia do repositório
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: o repositório com as decisões registradas</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/quem-cuida-do-longo-prazo/" data-guia-ref="long-term">
+					<span class="g-chapter-n">10</span>
+					<span class="g-chapter-body">
+						<strong>Quem cuida do longo prazo?</strong>
+						<span class="g-concept-subtitle">Complexidade, camadas e módulos profundos.</span>
+						<span class="g-chapter-desc">O agente resolve a tarefa de hoje. Cuidar de como o sistema vai mudar continua com quem constrói, mesmo sem ler cada linha.</span>
+						<span class="g-chapter-meta">
+							33 min de leitura
+							&middot; 🧪 camadas: um toque da tela aos dados
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: as regras num lugar só</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/buscar-antes-de-responder/" data-guia-ref="retrieval">
+					<span class="g-chapter-n">11</span>
+					<span class="g-chapter-body">
+						<strong>Qual dessas regras vale agora?</strong>
+						<span class="g-concept-subtitle">Busca em fontes, recuperação e autoridade.</span>
+						<span class="g-chapter-desc">O modelo não leu os documentos da sua organização. Como fazer com que ele consulte a página certa na hora certa — e diga quando não achou?</span>
+						<span class="g-chapter-meta">
+							14 min de leitura
+							&middot; 🧪 que trechos você levaria?
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: as dez perguntas mais repetidas, com a página que responde cada uma</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/do-pedido-ao-aplicativo/" data-guia-ref="app-builders">
+					<span class="g-chapter-n">12</span>
+					<span class="g-chapter-body">
+						<strong>Para quem essa tela está funcionando?</strong>
+						<span class="g-concept-subtitle">Produto, interface e operação.</span>
+						<span class="g-chapter-desc">Uma descrição vira software funcionando em minutos. Se construir deixou de ser a parte difícil, como eu sei que estou construindo a coisa certa?</span>
+						<span class="g-chapter-meta">
+							23 min de leitura
+							&middot; 🧪 o que acontece quando você não diz?
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: lista do dia e painel agregado, com revisão de quem usa</span>
+					</span>
+				</a>
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+		</div>
+		<details class="g-aula g-act-close-details">
+			<summary>Cheatsheet do Ato 2 &middot; Como as peças da bancada de construção se encaixam?</summary>
+			
+<div class="g-act-close">
+	
+	<p>O segundo ato montou a bancada de quem constrói lendo. Quebramos o problema em fluxo, com condição e repetição; levamos a conta exata para um script que se confere; tiramos o projeto da memória curta do chat e o pusemos num repositório. Aí veio a parte que o agente não faz sozinho: cuidar para que a próxima mudança continue fácil, com camadas, fronteiras e cada regra num lugar só. Por fim, consultamos a fonte vigente antes de responder e pusemos uma tela na mão de quem visita. O trabalho deixou de depender da cabeça de uma pessoa só.</p>
+	
+	<div class="g-cs-flow" role="list" aria-label="Modelo mental do ato">
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>1. Decompor</strong>
+			<span>Fluxo, regras e o que o sistema não faz</span>
+		</div>
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>2. Calcular</strong>
+			<span>Código determinístico nas contas; IA só na ambiguidade</span>
+		</div>
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>3. Guardar</strong>
+			<span>Repositório com decisões, invariantes e script de auditoria</span>
+		</div>
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>4. Cuidar</strong>
+			<span>Camadas, fronteiras e cada regra num lugar só</span>
+		</div>
+		
+	</div>
+	
+	
+	<div class="g-cs-rules">
+		<div class="g-cs-col ok">
+			<strong>✓ Faça nesta volta</strong>
+			<ul>
+				
+				<li>Peça o script e teste com casos conhecidos sempre que a regra precisar se repetir igual.</li>
+				
+				<li>Registre no AGENTS.md as cicatrizes de bugs que nenhum agente pode desfazer.</li>
+				
+				<li>Antes de mudar uma regra, pergunte em quantos lugares ela mora e peça dois desenhos.</li>
+				
+			</ul>
+		</div>
+		<div class="g-cs-col bad">
+			<strong>✗ Evite a armadilha</strong>
+			<ul>
+				
+				<li>Pedir para o modelo somar ou filtrar no olhômetro o que uma função faz sem errar.</li>
+				
+				<li>Aceitar o "pronto" do agente sem conferir se sobrou lugar com a regra antiga.</li>
+				
+				<li>Deixar o gerador de telas inventar regra, coluna ou rótulo que ninguém pediu.</li>
+				
+			</ul>
+		</div>
+	</div>
+	
+	<table class="g-act-recap">
+		<thead>
+			<tr>
+				<th>Capítulo</th>
+				<th>O que consolida</th>
+				<th>Peça do projeto</th>
+			</tr>
+		</thead>
+		<tbody>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/pensamento-computacional/"><strong>7. Estamos construindo a mesma coisa?</strong></a></td>
+				<td><strong>Pensamento computacional, fluxos e o primeiro mini-PRD.</strong><br>Decompor o problema, desenhar o fluxo e escrever o que o sistema não faz vêm antes de pedir código.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>o fluxo da busca ativa e um mini-PRD</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/pedir-o-script/"><strong>8. Por que a mesma lista deu dois números?</strong></a></td>
+				<td><strong>Determinismo, scripts e replicabilidade.</strong><br>Onde a regra é exata e precisa se repetir, peça o código determinístico em vez da resposta no chat.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>o script de contagem, com dez casos de teste</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/repositorio-e-memoria/"><strong>9. Como uma correção desapareceu?</strong></a></td>
+				<td><strong>Repositório, versões e integração.</strong><br>Repositório guarda versões, decisões, porquês, cicatrizes de erros e scripts de conferência.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>o repositório com as decisões registradas</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/quem-cuida-do-longo-prazo/"><strong>10. Quem cuida do longo prazo?</strong></a></td>
+				<td><strong>Complexidade, camadas e módulos profundos.</strong><br>O agente resolve a tarefa de hoje; cuidar de como o sistema vai mudar fica com quem constrói.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>as regras num lugar só</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/buscar-antes-de-responder/"><strong>11. Qual dessas regras vale agora?</strong></a></td>
+				<td><strong>Busca em fontes, recuperação e autoridade.</strong><br>Recuperar trechos da fonte certa antes de gerar resposta — e saber dizer quando não achou.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>as dez perguntas mais repetidas, com a página que responde cada uma</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/do-pedido-ao-aplicativo/"><strong>12. Para quem essa tela está funcionando?</strong></a></td>
+				<td><strong>Produto, interface e operação.</strong><br>Fatiar a entrega, testar na mão de quem usa e perguntar ao gerador o que ele presumiu sozinho.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>lista do dia e painel agregado, com revisão de quem usa</td>
+			</tr>
+			
+		</tbody>
+	</table>
+	<div class="g-project g-act-checkpoint">
+		<p><strong>Checkpoint no seu projeto:</strong> Olhe para onde mora o seu projeto hoje: se outra pessoa (ou outro agente) abrir essa pasta amanhã, ela encontra o mini-PRD, as decisões com os porquês, o script das contas repetitivas e os casos de teste? E, se uma regra mudar, em quantos lugares alguém vai precisar mexer?</p>
+	</div>
+</div>
+
+		</details>
+	</section>
+
+	
+	<section class="g-part">
+		<h2 class="g-part-label">Ato 3 &middot; O que muda quando outras pessoas dependem disso?</h2>
+		<p class="muted g-part-desc">O teste foi estendido até dezembro e cresceu para três regionais, cada uma com a sua regra e o seu agente. Agora há conta para dividir, áudio para transcrever e mensagem saindo sozinha. O time muda a entrega enquanto outras pessoas precisam dela; o projeto continua depois da última página.</p>
+		<dl class="g-act-lenses">
+  <dt>IA generativa</dt><dd>Trabalhar com outras mídias e delegar ações; conferir resultados e responder pelas escolhas.</dd>
+  <dt>Pensamento computacional</dt><dd>Cercar ambientes, acessos e gastos; escrever quando se para e como se sai; registrar o que foi feito; avisar quando der errado; manter o serviço funcionando enquanto muda.</dd>
+  <dt>No seu projeto</dt><dd>Que pergunta o uso real devolveu — e como investigar sem abandonar quem depende da entrega?</dd>
+</dl>
+
+		<div class="g-chapters">
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/custo-fisico/" data-guia-ref="footprint">
+					<span class="g-chapter-n">13</span>
+					<span class="g-chapter-body">
+						<strong>Quanto custa fazer isso funcionar?</strong>
+						<span class="g-concept-subtitle">Recursos físicos, contas e ambiente de trabalho.</span>
+						<span class="g-chapter-desc">Energia, água e chips por trás de cada resposta; assinaturas, chaves, pastas e ambientes do lado de cá. Escolher o tamanho certo também é uma decisão ética.</span>
+						<span class="g-chapter-meta">
+							26 min de leitura
+							&middot; 🧪 calculadora de energia + anatomia de um ambiente
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: pastas, chaves e tetos separados por equipe</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/alem-do-texto/" data-guia-ref="multimodal">
+					<span class="g-chapter-n">14</span>
+					<span class="g-chapter-body">
+						<strong>Foi isso mesmo que a pessoa disse?</strong>
+						<span class="g-concept-subtitle">Voz, imagem, vídeo e fidelidade ao registro.</span>
+						<span class="g-chapter-desc">Áudio vira texto, foto vira tabela, texto vira imagem. O que se ganha, o que pode sair errado sem ninguém perceber — e de quem é a voz?</span>
+						<span class="g-chapter-meta">
+							19 min de leitura
+							&middot; 🧪 quatro conversões e o que perguntar a cada uma
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: a regra do que pode ser gravado e por quanto tempo fica guardado</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/agentes-com-redea/" data-guia-ref="agents-leash">
+					<span class="g-chapter-n">15</span>
+					<span class="g-chapter-body">
+						<strong>O que pode seguir sem esperar por mim?</strong>
+						<span class="g-concept-subtitle">Assistência, automação e delegação.</span>
+						<span class="g-chapter-desc">A pergunta não é se o agente é capaz. É o que ele pode enxergar, o que pode fazer sozinho e quem responde quando der errado.</span>
+						<span class="g-chapter-meta">
+							21 min de leitura
+							&middot; 🧪 escada de acesso
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: as regras de acesso e de quem responde pelo quê</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/casos-reais/" data-guia-ref="cases">
+					<span class="g-chapter-n">16</span>
+					<span class="g-chapter-body">
+						<strong>O serviço funcionou — para quem?</strong>
+						<span class="g-concept-subtitle">Resultados, hipóteses e serviço como software.</span>
+						<span class="g-chapter-desc">A lista funciona, mas o uso muda a pergunta. Que trabalho o serviço entrega, quem fica com as exceções e o que vale construir ou contratar?</span>
+						<span class="g-chapter-meta">
+							18 min de leitura
+							
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: a promessa do serviço revista à luz do uso</span>
+					</span>
+				</a>
+				
+			
+				
+				<a class="g-chapter" href="/efrem-io-guia-audio/previa/ia/generalista-responsavel/" data-guia-ref="generalist">
+					<span class="g-chapter-n">17</span>
+					<span class="g-chapter-body">
+						<strong>O que muda na próxima volta?</strong>
+						<span class="g-concept-subtitle">Autonomia, responsabilidade e escolhas coletivas.</span>
+						<span class="g-chapter-desc">Quando saber fazer fica barato, sobra o que sempre foi difícil: saber o que fazer, conferir se ficou certo e responder pelo resultado.</span>
+						<span class="g-chapter-meta">
+							34 min de leitura
+							&middot; 🧪 autoavaliação
+							<span class="g-read-flag" hidden>&middot; ✓ lido</span>
+						</span>
+						<span class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: o serviço continua; a próxima aposta está em disputa</span>
+					</span>
+				</a>
+				
+			
+		</div>
+		<details class="g-aula g-act-close-details">
+			<summary>Cheatsheet do Ato 3 &middot; Da tela funcionando ao serviço pelo qual você responde</summary>
+			
+<div class="g-act-close">
+	
+	<p>No terceiro ato, saímos da nossa tela e fomos para a rua. Vimos quanto custa manter a conta ligada, para o planeta e para o projeto, e por que pastas, chaves e limites vêm antes do susto. Expandimos para voz, imagem e vídeo, onde conferir dá mais trabalho e o dado é mais sensível; desenhamos rédeas para agentes que agem no mundo; e encaramos a diferença entre emitir uma saída no sistema e resolver o problema de alguém. A autonomia não termina quando o código roda: ela começa quando você sabe ler, revisar e responder pelo que colocou no ar.</p>
+	
+	<div class="g-cs-flow" role="list" aria-label="Modelo mental do ato">
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>1. Separar</strong>
+			<span>Pastas, chaves e limites de gasto por projeto</span>
+		</div>
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>2. Observar</strong>
+			<span>Pôr na mão de quem usa e olhar em silêncio</span>
+		</div>
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>3. Cercar</strong>
+			<span>Muitos pedem, agente propõe, poucos aprovam ação sem volta</span>
+		</div>
+		
+		
+		<div class="g-cs-step" role="listitem">
+			<strong>4. Responder</strong>
+			<span>Construir lendo e medir resultado real na ponta</span>
+		</div>
+		
+	</div>
+	
+	
+	<div class="g-cs-rules">
+		<div class="g-cs-col ok">
+			<strong>✓ Faça nesta volta</strong>
+			<ul>
+				
+				<li>Comece pelo modelo mais capaz para descobrir se a ideia para em pé; desça quando a tarefa estiver provada.</li>
+				
+				<li>Em áudio e imagem, guarde o original e separe o que foi lido do que foi deduzido.</li>
+				
+				<li>Quebre a trifeta letal (dados privados + texto externo + ação para fora) na arquitetura.</li>
+				
+			</ul>
+		</div>
+		<div class="g-cs-col bad">
+			<strong>✗ Evite a armadilha</strong>
+			<ul>
+				
+				<li>Confundir lista emitida ou painel bonito com problema resolvido na rua.</li>
+				
+				<li>Usar uma chave de API geral, sem limite de gasto e sem saber quem gastou.</li>
+				
+				<li>Dar permissão para o agente aprovar a própria ação ou agir sem um jeito testado de parar.</li>
+				
+				<li>Ser mera proxy de uma IA para outra sem ler o plano e sem conseguir explicar a entrega.</li>
+				
+			</ul>
+		</div>
+	</div>
+	
+	<table class="g-act-recap">
+		<thead>
+			<tr>
+				<th>Capítulo</th>
+				<th>O que consolida</th>
+				<th>Peça do projeto</th>
+			</tr>
+		</thead>
+		<tbody>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/custo-fisico/"><strong>13. Quanto custa fazer isso funcionar?</strong></a></td>
+				<td><strong>Recursos físicos, contas e ambiente de trabalho.</strong><br>Começar pelo modelo mais capaz e descer quando a tarefa está provada; chaves e limites separados por projeto.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>pastas, chaves e tetos separados por equipe</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/alem-do-texto/"><strong>14. Foi isso mesmo que a pessoa disse?</strong></a></td>
+				<td><strong>Voz, imagem, vídeo e fidelidade ao registro.</strong><br>Voz, imagem e vídeo exigem separar o que foi capturado do que o modelo deduziu para completar.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>a regra do que pode ser gravado e por quanto tempo fica guardado</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/agentes-com-redea/"><strong>15. O que pode seguir sem esperar por mim?</strong></a></td>
+				<td><strong>Assistência, automação e delegação.</strong><br>Muitos podem pedir, poucos aprovam ações sem volta e o agente nunca aprova a si mesmo.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>as regras de acesso e de quem responde pelo quê</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/casos-reais/"><strong>16. O serviço funcionou — para quem?</strong></a></td>
+				<td><strong>Resultados, hipóteses e serviço como software.</strong><br>Medir resultado na vida de quem usa, não métrica de vaidade, pensando o serviço como um todo.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>a promessa do serviço revista à luz do uso</td>
+			</tr>
+			
+			<tr>
+				<td><a href="/efrem-io-guia-audio/previa/ia/generalista-responsavel/"><strong>17. O que muda na próxima volta?</strong></a></td>
+				<td><strong>Autonomia, responsabilidade e escolhas coletivas.</strong><br>Construir lendo: usar a expertise em linguagem natural sem abrir mão do pensamento crítico e da responsabilidade.</td>
+				<td><span class="g-piece-icon" aria-hidden="true">🧩 </span>o serviço continua; a próxima aposta está em disputa</td>
+			</tr>
+			
+		</tbody>
+	</table>
+	<div class="g-project g-act-checkpoint">
+		<p><strong>Checkpoint no seu projeto:</strong> Feche esta volta olhando para o seu projeto em uso: o que já pode rodar como rotina vigiada, o que ainda exige aprovação humana antes de agir, como alguém afetado por um erro consegue contestar e qual é a única aposta que vale a próxima volta?</p>
+	</div>
+</div>
+
+		</details>
+	</section>
+
+
+<p class="g-book-link"><a class="chip" href="/efrem-io-guia-audio/previa/ia/livro/">📖 Ler tudo em uma página (para imprimir ou salvar em PDF) &rarr;</a></p>
+
+<p class="muted small g-living">Guia vivo: os capítulos são revisados e ampliados com o tempo.</p>
+
+<p class="g-credit">
+	
+	Conte&uacute;do gerado automaticamente e editado manualmente por
+	<a href="https://www.linkedin.com/in/efremfilho/" rel="author me noopener" target="_blank">@efremfilho</a>
+	e baseado no treinamento para estudantes da
+	<a href="https://eppg.fgv.br/?ref=efremio" rel="noopener" target="_blank">FGV EPPG</a> &mdash; Bras&iacute;lia.
+	
+</p>
+
+
+<script src="/efrem-io-guia-audio/previa/assets/js/guia.js" defer></script>
+
+		
+		<footer>
+			<span>&copy; 2026 &Eacute;frem Maranh&atilde;o Filho &middot; Brazil</span>
+			<span><a href="https://efrem.io/feed.xml" title="Atom/RSS Feed">RSS</a> &middot; <a href="https://github.com/efremfilho" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://www.linkedin.com/in/efremfilho/" target="_blank" rel="noopener">LinkedIn</a></span>
+		</footer>
+	</main>
+</body>
+</html>

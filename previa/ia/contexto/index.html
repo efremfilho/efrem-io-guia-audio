@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#0b0d14">
+	<link rel="icon" type="image/png" href="/efrem-io-guia-audio/previa/assets/images/favicon.png">
+	<link rel="apple-touch-icon" href="/efrem-io-guia-audio/previa/assets/images/apple-touch-icon.png">
+	
+	
+
+
+
+
+  
+  
+  
+  
+  
+  
+    
+      
+    
+      
+  
+
+
+<title>Por que cada agente entendeu uma coisa? — IA sem mágica</title>
+<meta name="description" content="O que veio do treino encontra o que você põe na janela. Cuidar desse contexto é parte central de saber pedir — e de entender o que voltou.">
+<meta name="author" content="Éfrem Maranhão Filho">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://efrem.io/ia/contexto/">
+
+<link rel="alternate" hreflang="pt-BR" href="https://efrem.io/ia/contexto/">
+<link rel="alternate" hreflang="en" href="https://efrem.io/ai/context/">
+
+
+<!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
+<meta property="og:site_name" content="efrem.io">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://efrem.io/ia/contexto/">
+<meta property="og:title" content="Por que cada agente entendeu uma coisa? — IA sem mágica">
+<meta property="og:description" content="O que veio do treino encontra o que você põe na janela. Cuidar desse contexto é parte central de saber pedir — e de entender o que voltou.">
+<meta property="og:locale" content="pt_BR">
+
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:secure_url" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@efremfilho">
+<meta name="twitter:creator" content="@efremfilho">
+<meta name="twitter:title" content="Por que cada agente entendeu uma coisa? — IA sem mágica">
+<meta name="twitter:description" content="O que veio do treino encontra o que você põe na janela. Cuidar desse contexto é parte central de saber pedir — e de entender o que voltou.">
+<meta name="twitter:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta name="twitter:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+<!-- Schema.org JSON-LD Structured Data -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Article", "LearningResource"],
+  "name": "Por que cada agente entendeu uma coisa?",
+  "headline": "Por que cada agente entendeu uma coisa?",
+  "description": "O que veio do treino encontra o que você põe na janela. Cuidar desse contexto é parte central de saber pedir — e de entender o que voltou.",
+  "url": "https://efrem.io/ia/contexto/",
+  "mainEntityOfPage": "https://efrem.io/ia/contexto/",
+  "image": "https://efrem.io/assets/images/og-card.jpg?v=2",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": "chapter",
+  
+  "position": 2,
+  
+  "datePublished": "2026-12-25T00:00:00+00:00",
+  "dateModified": "2026-12-25T00:00:00+00:00",
+  
+  "isPartOf": {
+    "@type": "LearningResource",
+    "name": "IA sem mágica",
+    "url": "https://efrem.io/ia/"
+  },
+  
+  "creditText": "Conteúdo gerado automaticamente e editado manualmente por Éfrem Maranhão Filho (@efremfilho) e baseado no treinamento para estudantes da FGV EPPG — Brasília.",
+  "author": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "alternateName": "efremfilho",
+    "url": "https://efrem.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/efremfilho/",
+      "https://github.com/efremfilho"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "url": "https://efrem.io"
+  },
+  "isBasedOn": {
+    "@type": "Course",
+    "name": "Treinamento para estudantes da FGV EPPG — Brasília",
+    "provider": {
+      "@type": "CollegeOrUniversity",
+      "name": "FGV EPPG — Escola de Políticas Públicas e Governo",
+      "url": "https://eppg.fgv.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "addressCountry": "BR"
+      }
+    }
+  }
+}
+</script>
+
+
+	
+	<!-- Fonts & CSS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;750;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/style.css">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/guia.css">
+	
+	<!-- RSS Feed -->
+	<link rel="alternate" type="application/atom+xml" title="Feed — efrem.io" href="https://efrem.io/feed.xml">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p style="margin:0;padding:.5rem 1rem;text-align:center;font-size:.85rem;background:#ffd666;color:#161a26">Prévia para teste da rodada 14. A página oficial é <a style="color:#161a26" href="https://efrem.io/ia/">efrem.io/ia</a>.</p>
+	<main>
+		
+
+
+
+	
+
+	
+
+
+
+	
+
+	
+		
+		
+		
+		
+		
+
+
+
+
+<nav class="site-nav" aria-label="IA sem mágica">
+	<a href="/efrem-io-guia-audio/previa/ia/" class="nav-back">
+		<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+		IA sem mágica
+	</a>
+	<div class="nav-right">
+		<a href="/efrem-io-guia-audio/previa/ai/context/" class="chip" hreflang="en">🇺🇸 Read in English</a>
+		
+<details class="g-feedback" data-feedback data-email="efrem+livro@tedulabs.com" data-subject="Feedback · IA sem mágica · Por que cada agente entendeu uma coisa?" data-page-label="Página" data-text-label="Feedback" data-copied="Copiado" data-copy-label="Copiar" data-selection-label="Ações para o trecho selecionado" data-title="Por que cada agente entendeu uma coisa?" data-guide="IA sem mágica">
+	<summary class="chip">Feedback</summary>
+	<div class="g-feedback-panel">
+		<p>O que ajudou, o que ficou confuso, o que está errado? A mensagem vai com o endereço desta página.</p>
+		<p class="g-feedback-tip">Dica: selecione um trecho da página para comentar direto sobre ele.</p>
+		<textarea rows="4" aria-label="Feedback" placeholder="Escreva aqui ou direto no e-mail."></textarea>
+		<a class="g-feedback-send" href="mailto:efrem+livro@tedulabs.com?subject=Feedback%20%C2%B7%20IA%20sem%20m%C3%A1gica%20%C2%B7%20Por%20que%20cada%20agente%20entendeu%20uma%20coisa%3F&amp;body=P%C3%A1gina%3A%20https%3A%2F%2Fefrem.io%2Fia%2Fcontexto%2F%0A%0AFeedback%3A%0A">Abrir no e-mail</a>
+		<p class="g-feedback-alt">Se o e-mail não abrir, escreva para <span class="g-feedback-mail">efrem+livro@tedulabs.com</span> <button type="button" data-feedback-copy>Copiar</button></p>
+	</div>
+</details>
+
+	</div>
+</nav>
+
+<div class="g-progressbar" aria-hidden="true"><span id="gReadBar"></span></div>
+
+<header class="post-header">
+	<div class="post-meta-row">
+		<span class="post-meta-item g-kicker">Ato 1 &middot; Será que isso ajuda?</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">Capítulo 2 / 17</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">27 min de leitura</span>
+	</div>
+	<h1 class="post-title">Por que cada agente entendeu uma coisa?</h1>
+	<p class="g-concept-subtitle">Contexto e instruções compartilhadas.</p>
+	<p class="page-subtitle">O que veio do treino encontra o que você põe na janela. Cuidar desse contexto é parte central de saber pedir — e de entender o que voltou.</p>
+	<p class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: o arquivo de instruções do projeto</p>
+
+	
+	<div class="g-media">
+		
+		
+<section class="g-audio" data-audio data-title="Por que cada agente entendeu uma coisa?" data-seconds="1558" aria-label="Ouvir o capítulo: Por que cada agente entendeu uma coisa?">
+	<div class="g-audio-head">
+		<strong>🎧 Ouvir o capítulo</strong>
+		<span class="g-audio-note">Leitura em voz sintética.</span>
+	</div>
+	<audio controls preload="none" src="https://tests.efrem.io/efrem-io-guia-audio/pt/ia-sem-magica-02.mp3"></audio>
+	<div class="g-audio-foot">
+		<a class="chip" href="https://tests.efrem.io/efrem-io-guia-audio/pt/ia-sem-magica-02.mp3" download>⬇ Baixar MP3 <small>12,5 MB</small></a>
+	</div>
+	<script type="application/json">[[0.0,"Capítulo 2. Por que cada agente entendeu uma coisa?"],[144.8,"O que o modelo enxerga quando você pergunta?"],[227.9,"Mais contexto é melhor contexto?"],[392.8,"Qual é a altitude certa de uma instrução?"],[476.2,"Pedir é engenharia ou é arte?"],[704.8,"E se o pedido fosse uma função?"],[795.8,"Eu levo a solução ou a situação?"],[1014.8,"Dá para ensaiar uma conversa com quem não está na sala?"],[1133.2,"E no dia a dia?"],[1344.8,"O que vale guardar desta volta?"],[1399.9,"E no seu projeto?"],[1443.4,"Para levar para a aula"]]</script>
+</section>
+
+		
+	</div>
+	
+</header>
+
+<article class="post-content g-content" data-guia-ref="context">
+	<div class="g-lia">
+  <p><strong>A jornada da Lia</strong> · cena 2</p>
+
+  <p>Na quarta, três pessoas pedem a três agentes a mesma coisa: preparar a visita das nove. Bia escreve “me ajude a reduzir a evasão escolar” e recebe dez tópicos corretos e inúteis, os mesmos de qualquer cartilha. Lia anexa o manual de trezentas páginas da rede, três atas e a planilha inteira; volta, com toda a segurança, um procedimento que a rede abandonou anos antes. O agente de Caio devolve o melhor dos três: um roteiro de uma página, com perguntas simples, na ordem certa. Ele imprime e entrega à dupla.</p>
+
+  <p>Às onze, o telefone toca. A dupla tinha lido o título em voz alta, na porta da família: “Roteiro para aluno de risco”.</p>
+
+  <p>“Mas a gente tirou essa palavra na segunda”, diz Bia. Tirou da planilha. “O meu agente disse que assim ficava mais claro”, defende Caio. “O seu agente não estava na sala.”</p>
+
+  <p>Lia pega uma folha e escreve no alto: “o que todo mundo aqui sabe e nenhum agente sabe”. A primeira linha sai fácil: ninguém é “de risco”. Vira a regra nº 1. Na terceira linha ela para. O que mais era óbvio para o time e não estava escrito em lugar nenhum?</p>
+</div>
+
+<p>Se eu tivesse que escolher uma única ideia para alguém levar deste guia, seria esta: <strong>não conte com o modelo adivinhando as decisões do seu projeto. Dê a ele o contexto de que precisa, agora.</strong></p>
+
+<p>Ele traz padrões e conhecimentos do treino, uma caixa que os capítulos <a href="/efrem-io-guia-audio/previa/ia/como-a-maquina-aprende/">4</a> e <a href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/">5</a> abrem. Outra coisa é saber o que o time decidiu ontem. A memória do produto, os arquivos e as buscas podem trazer isso para a conversa. Usar essa informação não exige mudar os pesos do modelo. Quando digo “ele só sabe o que está na janela”, é desse contexto específico que estou falando — não de apagar o que veio do treino.</p>
+
+<h2 id="o-que-o-modelo-enxerga-quando-você-pergunta">O que o modelo enxerga quando você pergunta?</h2>
+
+<p>A melhor imagem que conheço para isso é do Andrej Karpathy, que descreve os modelos de linguagem como um novo tipo de computador: <strong>o modelo faz o papel da CPU, e a janela de contexto é a memória</strong> — a RAM. (<a href="https://www.youtube.com/watch?v=LCEmiRjPEtQ">Vale ver a palestra inteira</a>.)</p>
+
+<p>Pense na janela como o espaço de trabalho da tarefa: instruções, documentos, histórico, ferramentas disponíveis e o que elas devolveram. A analogia da RAM ajuda a lembrar que o material precisa estar acessível. Tem um limite: o modelo também traz o que aprendeu no treino. O contexto orienta como essa capacidade será usada aqui.</p>
+
+<p><strong>Engenharia de contexto</strong> é o nome que pegou para o trabalho de decidir o que entra nessa RAM. É a evolução natural da engenharia de prompt: antes a gente caprichava em uma instrução; agora a gente administra tudo o que o modelo vê ao longo de uma tarefa longa. Quando o termo apareceu eu <a href="https://efrem.io/blog/pt/context-engineering-do-we-need-another-concept/">fiquei em dúvida se precisávamos de mais um conceito</a> — mas a ideia por trás eu defendo desde sempre: a habilidade humana mais importante agora é saber comunicar e entregar a informação e as ferramentas certas.</p>
+
+<figure class="g-board">
+	<div class="g-board-title">Quadro de conceito · A janela como memória RAM <span>O que entra na bancada e por que a conversa pesa</span></div>
+	<div class="g-board-cols">
+		<div class="g-board-box accent">
+			<span class="g-board-kicker">1. O computador de linguagem (CPU × RAM)</span>
+			<code class="g-board-math">CPU = Modelo (pesos do treino, fixos na conversa)
+RAM = Janela de contexto (mesa de trabalho)</code>
+			<ul class="g-board-list">
+				<li><strong>Instruções:</strong> objetivo, regras e formato esperado.</li>
+				<li><strong>Documentos:</strong> trechos vigentes trazidos para a tarefa.</li>
+				<li><strong>Ferramentas:</strong> descrição de cada conector + o que devolveu.</li>
+				<li><strong>Histórico:</strong> tudo o que já foi dito naquela sessão.</li>
+			</ul>
+		</div>
+		<div class="g-board-box warn">
+			<span class="g-board-kicker">2. A bola de neve dos turnos (reenvio inteiro)</span>
+			<code class="g-board-math">Turno 1: [Instrução + Msg 1] ──► Resp 1
+Turno 2: [Instrução + Msg 1 + Resp 1 + Msg 2] ──► Resp 2
+Turno N: [Tudo desde a linha 1 + erros + Msg N]</code>
+			<p>O modelo não "lembra" da conversa aberta: a cada envio, a pilha inteira viaja de novo. Quando muda o assunto, os erros e rascunhos antigos continuam disputando atenção e encarecendo cada resposta.</p>
+		</div>
+	</div>
+	<figcaption><strong>Fontes do quadro:</strong> analogia entre LLM, CPU e RAM de Andrej Karpathy (<em>Software Is Changing (Again)</em>, 2025), orçamento de atenção e altitude de instruções da Anthropic (<em>Effective Context Engineering for AI Agents</em>, 2025) e experimentos de degradação em janelas longas da Chroma (<em>Context Rot</em>, 2025).</figcaption>
+</figure>
+
+<h2 id="mais-contexto-é-melhor-contexto">Mais contexto é melhor contexto?</h2>
+
+<p>A intuição diz: “na dúvida, joga tudo lá dentro”. É o erro mais comum que eu vejo.</p>
+
+<p>Um dossiê pode conter o contrato certo e três versões antigas. Caber tudo na mesa não resolve qual vale. Nos modelos, <strong>caber na janela também não garante usar bem cada informação</strong>. “Orçamento de atenção” é uma <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents">imagem útil para esse cuidado</a>, não um tanque que perde uma quantidade fixa por palavra.</p>
+
+<p>A queda de desempenho com contextos maiores foi <a href="https://research.trychroma.com/context-rot">medida em tarefas e modelos específicos</a>, com variações entre eles. As duas fontes são de empresas que atuam nesse mercado, partes interessadas. Isso não vira uma lei de que todo pedido grande funciona pior. O trabalho é organizar a informação: o que vale, o que ficou velho, o que é instrução e o que é apenas documento.</p>
+
+<p>Eu já fiz o contrário: <a href="https://efrem.io/blog/pt/chapter-8-building-with-an-ai-team/">levei um documento longo de projeto e tive mais resultado quando organizei o pedido em uma lista de ações</a>. Conectar, buscar uma informação, usar aquela variável, entregar a saída. O problema não era o número de páginas por si só. A lista deixou mais claro o que precisava acontecer e como uma parte dependia da outra.</p>
+
+<p>É o que eu quero dizer quando <a href="https://efrem.io/blog/pt/knowing-how-to-write-is-an-underrated-skill/">defendo saber escrever</a>: conseguir expressar o pedido e organizar as ideias. Não é escrever bonito. Pode ser um pedido grande; precisa ter uma organização que ajude a trabalhar.</p>
+
+<p>Um exemplo de casa. A memória do assistente ficou ligada numa conta que mais gente da família usa. Ele passou a achar que eu estudava uma área que não é a minha, guardou um planejamento que não era meu — e começou a me responder pior, por causa de um contexto que eu nunca pedi. Os agentes estão aprendendo a lidar com excesso. Mesmo assim, material demais custa mais do que precisa e ainda pode atrapalhar.</p>
+
+<p>Por isso eu separo duas coisas. <strong>A situação eu conto inteira</strong>, toda vez: prefiro isso a deixar o modelo tentar adivinhar. <strong>O documento eu escolho:</strong> entra o que vale hoje e serve a esta tarefa; as três versões antigas do contrato ficam de fora.</p>
+
+<div class="g-lia g-lia-missao">
+  <p><strong>Provocação:</strong> monte uma janela de contexto para a pergunta da Lia. O que você tiraria primeiro — e como sabe que não vai fazer falta?</p>
+</div>
+
+<div data-widget="contexto"></div>
+
+<h2 id="qual-é-a-altitude-certa-de-uma-instrução">Qual é a altitude certa de uma instrução?</h2>
+
+<p>Um <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents">texto sobre engenharia de contexto para agentes</a> tem uma ideia que mudou meu jeito de escrever instruções: existe uma <strong>altitude certa</strong>, uma zona “Cachinhos Dourados” entre dois erros.</p>
+
+<div data-widget="tabs" data-title="Três jeitos de pedir a mesma coisa" data-sub="A tarefa: um assistente que responde dúvidas da equipe sobre reembolso de despesas.">
+
+  <h4 id="rgido-demais">Rígido demais</h4>
+
+  <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SE a pergunta contiver "táxi" E valor &lt; 80 ENTÃO responda "Aprovado".
+SE a pergunta contiver "táxi" E valor &gt;= 80 ENTÃO responda "Precisa de aprovação".
+SE a pergunta contiver "carro com motorista" ENTÃO trate como "táxi".
+SE a pergunta contiver "almoço" E for dia útil ENTÃO ...
+(mais 36 regras)
+</code></pre></div>  </div>
+
+  <p>Parece seguro e é frágil. Basta alguém escrever “corrida de aplicativo” ou “fui de carona paga” e nenhuma regra dispara. Você está tentando programar em português — para isso existe código de verdade.</p>
+
+  <h4 id="vago-demais">Vago demais</h4>
+
+  <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Você é um assistente prestativo. Ajude as pessoas da equipe com reembolsos.
+Seja educado e preciso.
+</code></pre></div>  </div>
+
+  <p>Assume um monte de contexto que o modelo não tem: qual é a política? Quais são os limites? O que fazer na dúvida? Ele vai preencher os buracos com o que é <em>plausível</em> — ou seja, vai inventar.</p>
+
+  <h4 id="na-medida">Na medida</h4>
+
+  <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&lt;contexto&gt;
+Você atende pessoas da empresa com dúvidas sobre reembolso de
+despesas. A política vigente está em &lt;politica&gt;. Quem pergunta em geral
+está com pressa e quer saber: posso ou não posso, e qual o próximo passo.
+&lt;/contexto&gt;
+
+&lt;instrucoes&gt;
+1. Responda com base apenas na política. Cite o item que usou.
+2. Se a política não cobrir o caso, diga isso claramente e indique
+   quem aprova exceções. Não estime valores nem prazos.
+3. Comece pela resposta; explique depois, em até três frases.
+&lt;/instrucoes&gt;
+
+&lt;politica&gt;
+(somente os trechos relevantes da política)
+&lt;/politica&gt;
+</code></pre></div>  </div>
+
+  <p>Explica o cenário e o objetivo, dá critérios em vez de casos, diz o que fazer quando não souber e separa as partes com marcações claras. Curto — e cada linha trabalha.</p>
+
+</div>
+
+<h2 id="pedir-é-engenharia-ou-é-arte">Pedir é engenharia ou é arte?</h2>
+
+<p>Chamam de engenharia de prompt, engenharia de contexto. Eu implico com o nome. <strong>Para mim, pedir está mais perto de arte:</strong> escolher o jeito de explicar, experimentar, ler o que voltou e mudar o pedido. Não tenho uma fórmula que dispense esse julgamento.</p>
+
+<p>(Um alerta: arte e design não são a minha área, e eu não sei definir bem nem uma coisa nem outra. Falo só do jeito como eu construo. Nem tudo o que eu faço precisa ter função. Precisa existir no mundo.)</p>
+
+<p>Isso não torna engenharia menos criativa. Nem põe arte do lado do bonito e engenharia do lado do útil. Na construção, essas coisas se misturam: imaginar uma solução, organizar como ela funciona e descobrir o que precisa mudar pedem criação e critério.</p>
+
+<p>E quando falo de inovação aqui, incluo levar ao mercado, fazer chegar a quem vai usar. Inventar é parte da conversa; fazer aquilo existir na vida de alguém também. O pedido tem forma e tem intenção. É por isso que o jeito de explicar importa tanto — e por que eu insisto em ler o que voltou.</p>
+
+<p>Se eu tivesse de pôr em ordem o que entra num pedido:</p>
+
+<ol>
+  <li><strong>O que eu quero.</strong> O objetivo, com todas as letras. É o que mais pesa, disparado, e já é parte do contexto: é por onde eu chego, e dali desce o resto.</li>
+  <li><strong>Contexto.</strong> A história por trás, os documentos, o que a pessoa do outro lado já saberia.</li>
+  <li><strong>Exemplos.</strong> Poucos e bons, do tipo de resposta que eu espero.</li>
+  <li><strong>Como pensar no problema.</strong> Os passos, quando a ordem importa.</li>
+  <li><strong>Formato de saída.</strong> Quando o que volta vai para outro programa, e não para os meus olhos.</li>
+</ol>
+
+<p>Essa ordem muda conforme os modelos mudam. Dar um papel ao modelo (“você é especialista em…”) já pesou muito e hoje pesa pouco. E instrução escrita para modelo antigo, cheia de cuidado e passo a passo, passou a atrapalhar: é amarrar um modelo melhor ao que o anterior precisava. Tenho usado cada vez menos instrução pronta. O mesmo vale para os pacotes de instruções que se instalam no agente: não instalo o que outra pessoa decidiu que é bom para mim. Quando chega um modelo novo, um pacote escrito para o anterior pode deixá-lo mais burro do que ele é; tem gente que desliga todos, tem gente que pede ao modelo novo para reescrevê-los. Eu prefiro pedir ao agente que construa a ferramenta de que preciso. Não é certo ou errado; é jeito. Há quem monte um assistente pessoal com centenas deles.</p>
+
+<p>Um caso de contexto faltando. Num semestre avisei à turma que as atividades seriam corrigidas com IA. A turma descobriu rápido que dava para entregar a atividade da semana anterior e tirar dez: a IA só conferia se estava certa. Ninguém tinha contado a ela em que semana estávamos.</p>
+
+<p>E pedir é metade. A outra metade é ler o que voltou para decidir o próximo pedido. Docente também escorrega aí. Numa formação para colegas, pedi um exercício. A turma colou a instrução que a ferramenta gerou, sem ler, e se espantou com o formato da resposta. Alguém resumiu melhor do que eu: fizemos exatamente o que criticamos em estudantes.</p>
+
+<h2 id="e-se-o-pedido-fosse-uma-função">E se o pedido fosse uma função?</h2>
+
+<p>Na planilha, <code class="language-plaintext highlighter-rouge">=SOMA(2;3)</code> tem um nome e, entre parênteses, aquilo de que precisa para trabalhar. Um pedido a um modelo dá para ler do mesmo jeito: <code class="language-plaintext highlighter-rouge">preparar_visita(situação; regras; exemplo)</code>. O nome é o que eu quero. O contexto é o que vai entre os parênteses.</p>
+
+<p>Volte à cena. Três pessoas pediram a mesma coisa. Bia deixou os parênteses quase vazios. Lia pôs lá dentro trezentas páginas, três atas e a planilha inteira. Caio acertou quase tudo e deixou de fora uma linha, a que o time tinha combinado na segunda e ninguém tinha escrito. A diferença entre os três resultados estava no que cada pessoa passou para o agente.</p>
+
+<p>Pôr a regra nº 1 numa página, e fazer os três pedidos apontarem para ela, também tem nome: é uma <strong>variável</strong>. Guarda-se um valor num lugar, dá-se um nome a ele, e todo mundo usa o nome. Mudou a regra? Muda-se a página, e não três conversas.</p>
+
+<p>A comparação tem um limite, e ele importa. Esqueça um valor obrigatório, e a planilha devolve um erro. O modelo raramente reclama: preenche o que faltou com o que parece provável (<a href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/">capítulo 5</a>).</p>
+
+<h2 id="eu-levo-a-solução-ou-a-situação">Eu levo a solução ou a situação?</h2>
+
+<p>Sherif Mansour, que lidera IA e a área de produto numa empresa que vende ferramentas para times organizarem o trabalho (parte interessada, portanto), diz que a parte mais importante do trabalho de quem faz produto é <a href="https://www.youtube.com/watch?v=hRtmV1mCBSE">preencher contexto</a>. Não é tomar todas as decisões; é construir um “cérebro compartilhado” com o time, em três contextos: o dos clientes, o do produto e do mercado, e o do negócio. Quem faz produto vive fechando lacunas de contexto, com o time e também com quem lidera a empresa. Ele fala sobretudo de gente; os agentes aparecem de passagem. Fiquei pensando em como eu faço isso de verdade, e vejo acontecer muito mais com a IA.</p>
+
+<p>Eu passo muito mais contexto do que solução. Chego dizendo o que eu quero, e dali desce todo o contexto necessário: a situação inteira, o problema como um todo. Dou as ferramentas também, mas o que mais pesa é o contexto.</p>
+
+<p>Aí a gente conversa sobre qual é o problema e quais são as soluções possíveis. Os assistentes me ajudam a pensar se aquela é mesmo a pergunta que eu quero fazer, porque às vezes o que eu quero não é o que eu estou sabendo escrever. A IA, principalmente os agentes que programam, me ajuda bastante a definir o problema e a pensar a solução. É a história do painel do <a href="/efrem-io-guia-audio/previa/ia/do-pedido-ao-aplicativo/">capítulo 12</a> virada para mim: o que eu peço é uma solução; o que eu tenho é um problema.</p>
+
+<p>O próprio Mansour faz um contraponto: às vezes, começar pela solução é o melhor caminho. Concordo, e é por isso que eu chamo tudo isso de contexto. Muitas vezes o que eu tenho na cabeça é uma solução, não um problema separado dela. É aí que os assistentes ajudam: a pensar problema e solução juntos. Por isso eu chamo esse contexto de <strong>situação problemática</strong>: problema e solução, tudo misturado.</p>
+
+<p>O termo vem de Peter Checkland, que estudei no doutorado. A metodologia que ele criou não parte de um problema dado, à espera de solução; parte de uma <a href="https://www.theorsociety.com/ORS/ORS/Publications/Magazines/IOR/July-2025/SSM_Checkland.aspx">situação problemática</a>, e o objetivo é melhorá-la e aprender com ela, não “resolvê-la”. Depois de agir, a situação já é outra, e o ciclo de aprendizagem recomeça. É assim que eu resumo o que aprendi com ele: problemas humanos não acabam, evoluem. Quem vem do mundo das startups vai reconhecer a ideia no que Eric Ries, partindo do trabalho de Steve Blank, chama de <a href="https://www.startuplessonslearned.com/2009/04/validated-learning-about-customers.html">aprendizado validado</a> sobre clientes: é assim que uma startup mede o próprio progresso. Nos dois casos, problema e solução não chegam separados; vão se acertando enquanto a gente aprende.</p>
+
+<p>Faço isso o tempo todo. <a href="https://efrem.io/blog/pt/recording-calls-to-think-with-claude/">Gravo a reunião, pego a transcrição</a> e levo para a conversa, para discutir o que preciso fazer. Este guia é outro exemplo: uso o agente quase como um biógrafo. Eu vou falando, e ele me ajuda a escrever, a definir o que precisa ser escrito e a pensar soluções para o que ainda não está resolvido.</p>
+
+<p>O cuidado é não transformar a conversa em procura por confirmação. Reformular a pergunta até ouvir o que eu queria não é achar a pergunta certa (<a href="/efrem-io-guia-audio/previa/ia/generalista-responsavel/">capítulo 17</a>).</p>
+
+<h2 id="dá-para-ensaiar-uma-conversa-com-quem-não-está-na-sala">Dá para ensaiar uma conversa com quem não está na sala?</h2>
+
+<p>Ouvir quem usa é a parte mais importante de construir qualquer coisa, e a mais difícil de conseguir: as pessoas não têm agenda e, quando têm, muitas vezes respondem o que acham que você quer ouvir. Uma designer com quem trabalhei teve a ideia antes de mim: pegou as transcrições de entrevistas de verdade e pediu a um assistente que continuasse a conversa no papel daquela pessoa. Hoje eu uso o mesmo recurso para ensaiar antes de uma conversa difícil.</p>
+
+<p>Funciona melhor do que eu esperava. Às vezes rende mais do que a entrevista, porque a persona não tem vergonha de responder. Mas tem limites que eu não esqueço: ela é muito mais simpática do que qualquer cliente; é uma continuação plausível, não uma pessoa (<a href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/">capítulo 5</a>); e não substitui conversar com gente de verdade — complementa. Uma pergunta que eu me faço cada vez mais: quem deu a entrevista sabe que a fala dela continua sendo usada?</p>
+
+<p>Quem pesquisa experiência de uso refez estudos reais com participantes sintéticos e achou as respostas rasas e favoráveis demais (<a href="https://www.nngroup.com/articles/synthetic-users/">Rosala; Moran, 2024</a>): serve para levantar hipóteses, não para decidir. Já quem fundou uma empresa que vende justamente esse tipo de pesquisa — parte interessada, claro — responde que pesquisa existe para reduzir risco e decidir melhor, não para cumprir um método, e que muita gente critica sem ter testado. Mesmo ele não recomenda apostar a empresa numa resposta sintética: fala em achar o ponto em que isso acelera e o que continua sendo só de gente (<a href="https://www.youtube.com/watch?v=W87q8M9Gl-0">Alves, 2026</a>). Os dois chegam perto do que eu vivi: complementa, não substitui.</p>
+
+<h2 id="e-no-dia-a-dia">E no dia a dia?</h2>
+
+<ul>
+  <li><strong>Explico o porquê, não só o quê.</strong> “Responda curto porque a pessoa lê no celular entre duas reuniões” funciona melhor que “responda curto”.</li>
+  <li><strong>Separo as partes.</strong> Títulos em Markdown ou marcações como <code class="language-plaintext highlighter-rouge">&lt;contexto&gt;</code> ajudam o modelo a não misturar instrução com documento.</li>
+  <li><strong>Do documento, trago só o trecho.</strong> Em vez do manual de 300 páginas, as três páginas que importam. Se eu não sei quais são, esse é o primeiro pedido: “ache os trechos sobre X”.</li>
+  <li><strong>Começo conversa nova quando muda o assunto.</strong> O modelo não guarda uma conversa aberta na cabeça: a cada nova mensagem que você envia, o histórico inteiro daquela sessão é reenviado desde a primeira linha. Na 99ª mensagem, a conversa ficou cara, lenta e viciada nos próprios erros anteriores. Se preciso levar algo adiante, peço um resumo e colo no começo de uma conversa limpa.</li>
+  <li><strong>Ligo poucas ferramentas.</strong> Cada conector ocupa espaço na janela só por existir. E eu fico de olho no medidor que a ferramenta mostra: quando uma sessão passa de dois terços da janela ocupada, já estou pensando em fechar e começar outra.</li>
+  <li><strong>Guardo o contexto fora da conversa.</strong> Tudo o que eu não quero explicar de novo vira arquivo no repositório do projeto — assunto do <a href="/efrem-io-guia-audio/previa/ia/repositorio-e-memoria/">capítulo 9</a>.</li>
+</ul>
+
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>A página que vai no início de todo pedido</span></div>
+<div class="gp-sheet">
+<p class="gp-sheet-t">O que todo mundo aqui sabe e nenhum agente sabe</p>
+<ol><li><strong>Regra nº 1:</strong> ninguém é "de risco". Descreva a situação, nunca a pessoa.</li><li><strong>Para que serve:</strong> a dupla precisa saber quem procurar amanhã e o que perguntar.</li><li><strong>O que temos:</strong> doze escolas, duas duplas, vinte e quatro visitas por semana.</li><li><strong>Quem decide:</strong> procurar uma família é sempre decisão de alguém do time.</li><li><strong>Se faltar informação:</strong> pergunte. Não complete.</li><li class="cut"><s>De onde veio cada regra</s></li><li class="cut"><s>Qual protocolo vale em cada caso</s></li></ol>
+<p class="gp-hand">cortei as duas últimas para caber numa folha — Lia</p>
+</div>
+<figcaption>Uma página, a mesma para os três agentes. Guarde as duas linhas cortadas: elas vão fazer falta.</figcaption>
+</figure>
+
+<div class="g-lia g-lia-diario">
+  <p><strong>Diário de bordo da Lia</strong></p>
+
+  <ul>
+    <li><strong>Onde estávamos:</strong> o time saiu da primeira semana com uma planilha de “próximo contato” e doze semanas para mostrar uma versão própria. Iara manteve a proposta da fornecedora na mesa, e cada pessoa trabalhava com o próprio agente e os próprios arquivos.</li>
+    <li><strong>Em disputa:</strong> o que precisa estar escrito para três agentes trabalharem com o mesmo acordo? Instrução longa protege ou atrapalha?</li>
+    <li><strong>Caminhos na mesa:</strong>
+      <ul>
+        <li><em>Caio:</em> o mínimo, com objetivo e limites. Dá espaço para o agente resolver, mas deixa mais coisa para ele supor.</li>
+        <li><em>Bia:</em> as regras com exemplo e com a origem de cada uma. Protege as exceções, mas alguém precisa manter tudo em dia.</li>
+        <li><em>Lia:</em> uma página, com o que uma pessoa nova precisaria saber para trabalhar amanhã. Todo mundo lê, mas quem resume decide sozinho o que some.</li>
+      </ul>
+    </li>
+    <li><strong>O que o time fez, por enquanto:</strong> a página da Lia. Caio refez o pedido com ela no início, e o roteiro voltou sem a palavra. Para caber numa folha, Lia cortou duas linhas: de onde veio cada regra e qual protocolo vale em cada caso. Bia pediu que voltassem; a versão curta entrou em uso antes de alguém responder.</li>
+    <li><strong>Saldo da volta:</strong> ficou pronta a página de instruções, a mesma para três agentes. Custou 2 visitas: a que terminou na porta e a que a dupla teve de refazer para pedir desculpas.</li>
+  </ul>
+</div>
+
+<div class="g-box g-key g-concepts">
+
+  <h2 id="o-que-vale-guardar-desta-volta">O que vale guardar desta volta?</h2>
+
+  <ul>
+    <li><strong>Contexto:</strong> o material disponível para aquela resposta; é diferente do que o modelo aprendeu no treino.</li>
+    <li><strong>Memória do projeto:</strong> decisões guardadas só ajudam se forem encontradas e trazidas para o trabalho atual.</li>
+    <li><strong>Instrução:</strong> objetivo, exemplos e limites orientam a tarefa. Caber na janela não garante que tudo será bem usado.</li>
+    <li><strong>Objetivo:</strong> também é contexto. A conversa pode ajudar a ver se a pergunta escrita é a que se quer fazer.</li>
+    <li><strong>Situação problemática:</strong> o contexto em que problema e solução chegam misturados; agir muda a situação, e o aprendizado recomeça.</li>
+  </ul>
+
+  <p>Como dois agentes com o mesmo modelo podem produzir respostas diferentes para o mesmo projeto?</p>
+
+</div>
+
+<div class="g-project">
+
+  <h2 id="e-no-seu-projeto">E no seu projeto?</h2>
+
+  <p><strong>A virada desta semana:</strong> outra pessoa vai trabalhar no seu problema amanhã, com o agente dela, e você não vai estar por perto.</p>
+
+  <p>Escreva uma página com o que você sabe e o agente não sabe: quem sente o problema, quem discorda, o que já foi decidido e por quê, o que não pode acontecer. Entregue a página a essa pessoa e peça que o agente dela faça a próxima parte, sem falar com você.</p>
+
+  <p>Compare com o que você teria feito. Onde saiu diferente porque faltou informação? E onde saiu diferente porque vocês querem coisas diferentes? A página só conserta o primeiro caso.</p>
+
+</div>
+
+<details class="g-aula">
+  <summary>Para levar para a aula</summary>
+
+  <h4 id="com-ia-35-min-que-linha-faz-diferena">Com IA (35 min): que linha faz diferença?</h4>
+
+  <p>Escrevam a página do projeto. Peçam a mesma tarefa três vezes: só com o pedido, com a página e com todo o material que tiverem. Depois tirem uma linha da página de cada vez, repitam e anotem o que mudou no resultado. No fim, vocês têm uma tabela: cada linha e o que ela segura.</p>
+
+  <h4 id="parar-10-min-o-que-vocs-jurariam-que-era-essencial">Parar (10 min): o que vocês jurariam que era essencial?</h4>
+
+  <p>Que linha não fez diferença nenhuma? Qual fez, e ninguém teria adivinhado? Alguma mudança pode ter sido só sorteio, já que o mesmo pedido nem sempre volta igual?</p>
+
+  <h4 id="defender-25-min-metade-da-pgina">Defender (25 min): metade da página</h4>
+
+  <p>A página precisa cair pela metade. Cada linha que sai tem uma pessoa que acusa e outra que defende, com a tabela na mão. <strong>A virada:</strong> outro grupo recebe a versão curta e diz, sem perguntar nada, o que faria primeiro. Era isso?</p>
+
+  <p>Para fechar, anotem no projeto um palpite: que linha cortada vai fazer falta daqui a um mês? A turma abre no capítulo 11.</p>
+
+  <h4 id="perguntas-de-discusso">Perguntas de discussão</h4>
+
+  <ul>
+    <li>No experimento, por que o manual inteiro piora a resposta, se a informação certa está lá dentro?</li>
+    <li>Qual é a diferença entre dar uma regra e dar um critério?</li>
+    <li>Num pedido recente, o que você escreveu era a pergunta que queria fazer? Como você descobriu?</li>
+    <li>Se duas pessoas do time discordam sobre o objetivo, o que a página deveria dizer?</li>
+  </ul>
+
+</details>
+
+<div class="g-fontes">
+
+  <h4 id="notas">Notas</h4>
+
+  <p>A frase sobre CPU e memória é uma paráfrase do trecho em que Karpathy compara LLMs a um sistema operacional. De Anthropic (2025) vêm “orçamento de atenção”, a “altitude certa” e o princípio do menor conjunto de tokens de alto sinal. A medição do <em>context rot</em> é de Chroma (2025). A distinção entre representações contextualizadas e padrões aprendidos nos parâmetros também se apoia em Sanderson (2024), na lição sobre MLPs. “Orçamento de atenção” é tratado aqui como orientação prática; o estudo de Chroma não estabelece uma perda fixa por token para qualquer modelo ou tarefa.</p>
+
+  <p>O caso de ensaio com personas é um relato do autor; a ideia inicial foi de uma designer com quem trabalhou. Rosala e Moran (2024) discutem limites da pesquisa sintética. Na entrevista, Alves (2026) discute redução de risco (minuto 4), limites para decisões críticas (17) e complementaridade com pessoas reais (52). Ele é cofundador de uma empresa que vende essa pesquisa.</p>
+
+  <p>Mansour é chefe de IA e da área de produto (<em>Product Craft</em>) na Atlassian, que vende ferramentas como Jira, Confluence e Rovo; é parte interessada, e o episódio tem patrocinadores. Na entrevista: preencher contexto como a parte mais importante do trabalho, o cérebro compartilhado e os três contextos (minutos 2 a 4); preencher contexto com pessoas “e, imagino, hoje em dia com agentes também” (2:29); quem faz produto não é dono das decisões, e sim da velocidade com que o time decide (29:29); usar IA para ajudar o time a fechar uma lacuna de contexto (29:44 a 30:45); fechar a lacuna de contexto com quem lidera a empresa (1:05:47 a 1:06:11); contexto aberto por padrão, para pessoas e para a IA (1:18:06 a 1:18:32). Ele também defende que, em alguns casos, começar pela solução é o melhor caminho (46:05 a 51:58). Traduções e paráfrases são minhas. Mansour fala sobretudo do time; a passagem para a IA é do autor.</p>
+
+  <p>“Situação problemática” é o termo de Peter Checkland, criador da Soft Systems Methodology, que o autor estudou no doutorado. A descrição do método como ciclo de aprendizagem sem fim, que busca melhorar a situação e não “resolvê-la”, está em Paucar-Caceres (2025); as obras de Checkland não foram consultadas para esta passagem. “Problemas humanos não acabam, evoluem” é o resumo do autor, não uma citação literal. Ries (2009) chama de aprendizado validado sobre clientes a medida de progresso de uma startup e diz que Steve Blank chama isso de validação de clientes.</p>
+
+  <h4 id="referncias">Referências</h4>
+
+  <ul>
+    <li>ALVES, Hugo. <strong>Let’s get real about synthetic users</strong>. Entrevista a Jason Knight. [<em>S. l.</em>]: One Knight in Product, 21 fev. 2026. 1 vídeo (64 min). Disponível em: <a href="https://www.youtube.com/watch?v=W87q8M9Gl-0">https://www.youtube.com/watch?v=W87q8M9Gl-0</a>. Acesso em: 15 nov. 2026.</li>
+    <li>ANTHROPIC. <strong>Effective context engineering for AI agents</strong>. [<em>S. l.</em>], 29 set. 2025. Disponível em: <a href="https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents">https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents</a>. Acesso em: 13 nov. 2026.</li>
+    <li>CHROMA. <strong>Context rot</strong>: how increasing input tokens impacts LLM performance. [<em>S. l.</em>], 14 jul. 2025. Relatório técnico. Disponível em: <a href="https://research.trychroma.com/context-rot">https://research.trychroma.com/context-rot</a>. Acesso em: 13 nov. 2026.</li>
+    <li>KARPATHY, Andrej. <strong>Software is changing (again)</strong>. [<em>S. l.</em>]: Y Combinator, 18 jun. 2025. 1 vídeo. Disponível em: <a href="https://www.youtube.com/watch?v=LCEmiRjPEtQ">https://www.youtube.com/watch?v=LCEmiRjPEtQ</a>. Acesso em: 13 nov. 2026.</li>
+    <li>MANSOUR, Sherif. <strong>First principles</strong>: what it takes to be a great product manager in the AI era. Entrevista a Lenny Rachitsky. [<em>S. l.</em>]: Lenny’s Podcast, 22 nov. 2026. 1 vídeo (82 min). Disponível em: <a href="https://www.youtube.com/watch?v=hRtmV1mCBSE">https://www.youtube.com/watch?v=hRtmV1mCBSE</a>. Acesso em: 11 dez. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Capítulo 8: construindo com meu time de IA</strong>. [<em>S. l.</em>]: efrem.io, 5 maio 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/chapter-8-building-with-an-ai-team/">https://efrem.io/blog/pt/chapter-8-building-with-an-ai-team/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Engenharia de contexto: precisamos de mais um conceito?</strong>. [<em>S. l.</em>]: efrem.io, 3 jul. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/context-engineering-do-we-need-another-concept/">https://efrem.io/blog/pt/context-engineering-do-we-need-another-concept/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Gravar a call para pensar junto com o Claude</strong>. [<em>S. l.</em>]: efrem.io, 18 ago. 2026. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/recording-calls-to-think-with-claude/">https://efrem.io/blog/pt/recording-calls-to-think-with-claude/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Saber escrever é uma habilidade subestimada</strong>. [<em>S. l.</em>]: efrem.io, 12 fev. 2026. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/knowing-how-to-write-is-an-underrated-skill/">https://efrem.io/blog/pt/knowing-how-to-write-is-an-underrated-skill/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>PAUCAR-CACERES, Alberto. Half century of Peter Checkland’s soft systems methodology. <strong>Inside OR</strong>, [<em>S. l.</em>]: The OR Society, jul. 2025. Disponível em: <a href="https://www.theorsociety.com/ORS/ORS/Publications/Magazines/IOR/July-2025/SSM_Checkland.aspx">https://www.theorsociety.com/ORS/ORS/Publications/Magazines/IOR/July-2025/SSM_Checkland.aspx</a>. Acesso em: 11 dez. 2026.</li>
+    <li>RIES, Eric. <strong>Validated learning about customers</strong>. [<em>S. l.</em>]: Startup Lessons Learned, 14 abr. 2009. Disponível em: <a href="https://www.startuplessonslearned.com/2009/04/validated-learning-about-customers.html">https://www.startuplessonslearned.com/2009/04/validated-learning-about-customers.html</a>. Acesso em: 11 dez. 2026.</li>
+    <li>ROSALA, Maria; MORAN, Kate. <strong>Synthetic users</strong>: if, when, and how to use AI-generated “research”. [<em>S. l.</em>]: Nielsen Norman Group, 21 jun. 2024. Disponível em: <a href="https://www.nngroup.com/articles/synthetic-users/">https://www.nngroup.com/articles/synthetic-users/</a>. Acesso em: 15 nov. 2026.</li>
+    <li>SANDERSON, Grant. <strong>How might LLMs store facts</strong>. Adaptação textual de Justin Sun. [<em>S. l.</em>]: 3Blue1Brown, 31 ago. 2024. Lição ilustrada. Disponível em: <a href="https://www.3blue1brown.com/lessons/mlp/">https://www.3blue1brown.com/lessons/mlp/</a>. Acesso em: 15 nov. 2026.</li>
+  </ul>
+
+</div>
+
+	
+</article>
+
+<footer class="post-footer">
+	<div class="post-nav-links">
+		
+		<a href="/efrem-io-guia-audio/previa/ia/o-que-e-ia/" class="post-nav-card">
+			<div class="post-nav-label">&larr; Capítulo anterior</div>
+			<div class="post-nav-title">1. O que estamos chamando de IA?</div>
+		</a>
+		
+		
+		<a href="/efrem-io-guia-audio/previa/ia/dados-e-privacidade/" class="post-nav-card" style="text-align: right;">
+			<div class="post-nav-label">Próximo capítulo &rarr;</div>
+			<div class="post-nav-title">3. Podíamos ter enviado esses dados?</div>
+		</a>
+		
+	</div>
+	
+	<p class="muted small g-updated">Atualizado em 
+
+
+
+  25 de dezembro
+   de 2026
+</p>
+	
+	
+<p class="g-credit">
+	
+	Conte&uacute;do gerado automaticamente e editado manualmente por
+	<a href="https://www.linkedin.com/in/efremfilho/" rel="author me noopener" target="_blank">@efremfilho</a>
+	e baseado no treinamento para estudantes da
+	<a href="https://eppg.fgv.br/?ref=efremio" rel="noopener" target="_blank">FGV EPPG</a> &mdash; Bras&iacute;lia.
+	
+</p>
+
+</footer>
+
+<script src="/efrem-io-guia-audio/previa/assets/js/guia.js" defer></script>
+
+		
+		<footer>
+			<span>&copy; 2026 &Eacute;frem Maranh&atilde;o Filho &middot; Brazil</span>
+			<span><a href="https://efrem.io/feed.xml" title="Atom/RSS Feed">RSS</a> &middot; <a href="https://github.com/efremfilho" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://www.linkedin.com/in/efremfilho/" target="_blank" rel="noopener">LinkedIn</a></span>
+		</footer>
+	</main>
+</body>
+</html>

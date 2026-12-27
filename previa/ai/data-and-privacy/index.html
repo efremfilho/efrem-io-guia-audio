@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#0b0d14">
+	<link rel="icon" type="image/png" href="/efrem-io-guia-audio/previa/assets/images/favicon.png">
+	<link rel="apple-touch-icon" href="/efrem-io-guia-audio/previa/assets/images/apple-touch-icon.png">
+	
+	
+
+
+
+
+  
+  
+  
+  
+  
+  
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+  
+
+
+<title>Were we allowed to send that data? — AI Without the Magic</title>
+<meta name="description" content="The difference between public data, personal data, and sensitive data, and the habit of cropping, blurring, and minimizing before you hit send.">
+<meta name="author" content="Éfrem Maranhão Filho">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://efrem.io/ai/data-and-privacy/">
+
+<link rel="alternate" hreflang="en" href="https://efrem.io/ai/data-and-privacy/">
+<link rel="alternate" hreflang="pt-BR" href="https://efrem.io/ia/dados-e-privacidade/">
+
+
+<!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
+<meta property="og:site_name" content="efrem.io">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://efrem.io/ai/data-and-privacy/">
+<meta property="og:title" content="Were we allowed to send that data? — AI Without the Magic">
+<meta property="og:description" content="The difference between public data, personal data, and sensitive data, and the habit of cropping, blurring, and minimizing before you hit send.">
+<meta property="og:locale" content="en_US">
+
+<meta property="og:locale:alternate" content="pt_BR">
+
+<meta property="og:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:secure_url" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@efremfilho">
+<meta name="twitter:creator" content="@efremfilho">
+<meta name="twitter:title" content="Were we allowed to send that data? — AI Without the Magic">
+<meta name="twitter:description" content="The difference between public data, personal data, and sensitive data, and the habit of cropping, blurring, and minimizing before you hit send.">
+<meta name="twitter:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta name="twitter:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+<!-- Schema.org JSON-LD Structured Data -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Article", "LearningResource"],
+  "name": "Were we allowed to send that data?",
+  "headline": "Were we allowed to send that data?",
+  "description": "The difference between public data, personal data, and sensitive data, and the habit of cropping, blurring, and minimizing before you hit send.",
+  "url": "https://efrem.io/ai/data-and-privacy/",
+  "mainEntityOfPage": "https://efrem.io/ai/data-and-privacy/",
+  "image": "https://efrem.io/assets/images/og-card.jpg?v=2",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "learningResourceType": "chapter",
+  
+  "position": 3,
+  
+  "datePublished": "2026-12-25T00:00:00+00:00",
+  "dateModified": "2026-12-25T00:00:00+00:00",
+  
+  "isPartOf": {
+    "@type": "LearningResource",
+    "name": "AI Without the Magic",
+    "url": "https://efrem.io/ai/"
+  },
+  
+  "creditText": "Content generated automatically and manually edited by Éfrem Maranhão Filho (@efremfilho), based on the training for students at FGV EPPG — Brasília.",
+  "author": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "alternateName": "efremfilho",
+    "url": "https://efrem.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/efremfilho/",
+      "https://github.com/efremfilho"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "url": "https://efrem.io"
+  },
+  "isBasedOn": {
+    "@type": "Course",
+    "name": "Treinamento para estudantes da FGV EPPG — Brasília",
+    "provider": {
+      "@type": "CollegeOrUniversity",
+      "name": "FGV EPPG — Escola de Políticas Públicas e Governo",
+      "url": "https://eppg.fgv.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "addressCountry": "BR"
+      }
+    }
+  }
+}
+</script>
+
+
+	
+	<!-- Fonts & CSS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;750;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/style.css">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/guia.css">
+	
+	<!-- RSS Feed -->
+	<link rel="alternate" type="application/atom+xml" title="Feed — efrem.io" href="https://efrem.io/feed.xml">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p style="margin:0;padding:.5rem 1rem;text-align:center;font-size:.85rem;background:#ffd666;color:#161a26">Preview for testing. The official page is <a style="color:#161a26" href="https://efrem.io/ai/">efrem.io/ai</a>.</p>
+	<main>
+		
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+		
+		
+		
+		
+		
+
+
+
+
+<nav class="site-nav" aria-label="AI Without the Magic">
+	<a href="/efrem-io-guia-audio/previa/ai/" class="nav-back">
+		<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+		AI Without the Magic
+	</a>
+	<div class="nav-right">
+		<a href="/efrem-io-guia-audio/previa/ia/dados-e-privacidade/" class="chip" hreflang="pt-BR">🇧🇷 Ler em português</a>
+		
+<details class="g-feedback" data-feedback data-email="efrem+livro@tedulabs.com" data-subject="Feedback · AI Without the Magic · Were we allowed to send that data?" data-page-label="Page" data-text-label="Feedback" data-copied="Copied" data-copy-label="Copy" data-selection-label="Actions for the selected passage" data-title="Were we allowed to send that data?" data-guide="AI Without the Magic">
+	<summary class="chip">Feedback</summary>
+	<div class="g-feedback-panel">
+		<p>What helped, what was confusing, what is wrong? The message includes this page's address.</p>
+		<p class="g-feedback-tip">Tip: select a passage on the page to comment on it directly.</p>
+		<textarea rows="4" aria-label="Feedback" placeholder="Write here or straight in the email."></textarea>
+		<a class="g-feedback-send" href="mailto:efrem+livro@tedulabs.com?subject=Feedback%20%C2%B7%20AI%20Without%20the%20Magic%20%C2%B7%20Were%20we%20allowed%20to%20send%20that%20data%3F&amp;body=Page%3A%20https%3A%2F%2Fefrem.io%2Fai%2Fdata-and-privacy%2F%0A%0AFeedback%3A%0A">Open in email</a>
+		<p class="g-feedback-alt">If your email app does not open, write to <span class="g-feedback-mail">efrem+livro@tedulabs.com</span> <button type="button" data-feedback-copy>Copy</button></p>
+	</div>
+</details>
+
+	</div>
+</nav>
+
+<div class="g-progressbar" aria-hidden="true"><span id="gReadBar"></span></div>
+
+<header class="post-header">
+	<div class="post-meta-row">
+		<span class="post-meta-item g-kicker">Act 1 &middot; Could this help?</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">Chapter 3 / 17</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">15 min read</span>
+	</div>
+	<h1 class="post-title">Were we allowed to send that data?</h1>
+	<p class="g-concept-subtitle">Privacy, purpose, and access.</p>
+	<p class="page-subtitle">The difference between public data, personal data, and sensitive data, and the habit of cropping, blurring, and minimizing before you hit send.</p>
+	<p class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>project piece: working spreadsheet with codes, and a fictional copy for testing</p>
+
+	
+	<div class="g-media">
+		
+		
+<section class="g-audio" data-audio data-title="Were we allowed to send that data?" data-seconds="860" aria-label="Listen to the chapter: Were we allowed to send that data?">
+	<div class="g-audio-head">
+		<strong>🎧 Listen to the chapter</strong>
+		<span class="g-audio-note">Read by a synthetic voice.</span>
+	</div>
+	<audio controls preload="none" src="https://tests.efrem.io/efrem-io-guia-audio/en/ai-without-the-magic-03.mp3"></audio>
+	<div class="g-audio-foot">
+		<a class="chip" href="https://tests.efrem.io/efrem-io-guia-audio/en/ai-without-the-magic-03.mp3" download>⬇ Download MP3 <small>6.9 MB</small></a>
+	</div>
+	<script type="application/json">[[0.0,"Chapter 3. Were we allowed to send that data?"],[109.0,"Does all data deserve the same care?"],[295.0,"What happens to a model trained on badly collected data?"],[330.5,"What should you do before you hit send?"],[425.8,"Is the math done here or somewhere else?"],[514.6,"What if the data is already out?"],[681.0,"What is worth keeping from this round?"],[714.9,"What about your project?"],[749.4,"Take it to class"]]</script>
+</section>
+
+		
+	</div>
+	
+</header>
+
+<article class="post-content g-content" data-guia-ref="data-privacy">
+	<div class="g-lia">
+  <p><strong>Lia’s journey</strong> · scene 3</p>
+
+  <p>Thursday, eleven at night. Caio writes in the group chat: “I dropped the spreadsheet into a free assistant and it cleaned everything up in two minutes.” Lia opens the file. Thirty-seven rows: name, date of birth, address, the mother’s phone number, whether the family receives benefits, reason for the absence. On row 12 someone had noted “pregnancy.” She reads it three times. That data wasn’t Caio’s, and it wasn’t hers. It belonged to teenagers, and to families who never knew they were in a spreadsheet.</p>
+
+  <p>Lia calls Iara at eleven thirty. Iara doesn’t scold her; she gives her a phone number. The person who answers, at seven in the morning, is Aída, from the department’s technology team. Aída has two questions: who authorized it, and at what time did you find out.</p>
+
+  <p>“Why the time?”</p>
+
+  <p>“Because that’s when the clock starts.” It’s <a href="https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html">three business days</a>. Thursday night, Friday, Monday: it runs out on Tuesday.</p>
+
+  <p>Caio suggests deleting the account and telling the families only if some problem comes up. Bia thinks about the doors she’ll be knocking on come Monday. What do you say to a mother who opened her door in good faith?</p>
+</div>
+
+<p>If the answer depends on what I bring to the window, the next question is obvious and almost never asked: <strong>whose data?</strong> This chapter is about the line worth drawing before uploading anything to any tool.</p>
+
+<p>I’m not a lawyer. Here I want to help identify the questions a project needs to take to the people responsible, without turning a rule of thumb into legal advice.</p>
+
+<h2 id="does-all-data-deserve-the-same-care">Does all data deserve the same care?</h2>
+
+<p><strong>Public information</strong> is whatever is openly available: census statistics, open-access scientific papers, software documentation. Watch out for the trap: <em>being accessible doesn’t make it fair game</em>. Public data is still subject to copyright, terms of use, and ethical limits on collection.</p>
+
+<p><strong>Personal data</strong> is any information that identifies or can identify a person: name, CPF (the Brazilian taxpayer ID), phone number, email, address, license plate, location.</p>
+
+<p><strong>Sensitive personal data</strong> is the category that Brazil’s data protection law (<a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm">LGPD</a>) protects most strongly, because a leak can lead to discrimination: racial or ethnic origin, religious belief, political opinion, union membership, health data, sex life, genetic data, and <strong>biometric</strong> data.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Type of data</th>
+      <th>Examples</th>
+      <th>What can happen if it’s used without permission</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Face and biometrics</td>
+      <td>Photos, fingerprint, iris, voice</td>
+      <td>Surveillance, tracking, misidentification, deepfakes</td>
+    </tr>
+    <tr>
+      <td>Health</td>
+      <td>Diagnoses, test results, prescriptions</td>
+      <td>Discrimination in employment and insurance, exposure</td>
+    </tr>
+    <tr>
+      <td>Address and location</td>
+      <td>Street and house number, GPS history</td>
+      <td>Physical risk, stalking, harassment</td>
+    </tr>
+    <tr>
+      <td>License plate</td>
+      <td>Traffic camera image</td>
+      <td>Mapping of routines and movements</td>
+    </tr>
+    <tr>
+      <td>Financial</td>
+      <td>Card, bank statement, credit score, income tax return</td>
+      <td>Fraud, scams, predatory lending</td>
+    </tr>
+    <tr>
+      <td>Name, signature, documents</td>
+      <td>ID card, CPF, signature</td>
+      <td>Forgery, accounts opened in your name, identity theft</td>
+    </tr>
+    <tr>
+      <td>Contact details</td>
+      <td>Phone, email, IP address</td>
+      <td>Spam, targeted <em>phishing</em>, harassment</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Collecting and using personal data requires an applicable legal basis. <strong>Consent is one possibility, without automatic priority over the others</strong>, as <a href="https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd">ANPD explains</a>. Other grounds include legal obligations, contract performance, and public policies, with their own requirements; sensitive data has specific rules. The <a href="https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes">official list</a> helps start that conversation. “The person allowed it” doesn’t end the need to consider purpose, necessity, and protection.</p>
+
+<div class="g-lia g-lia-missao">
+  <p><strong>Provocation:</strong> in the scene below, find everything that would identify someone. Then go back to Caio’s spreadsheet: what in it is needed to schedule a visit, and what is only there because it always has been?</p>
+</div>
+
+<div data-widget="privacidade"></div>
+
+<h2 id="what-happens-to-a-model-trained-on-badly-collected-data">What happens to a model trained on badly collected data?</h2>
+
+<p>A photo album app used its own users’ images to train facial recognition without making that clear. The country’s consumer protection authority <a href="https://www.ftc.gov/news-events/news/press-releases/2021/01/california-company-settles-ftc-allegations-it-deceived-consumers-about-use-facial-recognition-photo">reached a settlement</a> that forced the company to delete not only the improperly collected photos but also <strong>the models and algorithms trained on them</strong>.</p>
+
+<p>That second part is the one that matters. Badly collected data contaminates everything built on top of it. There’s no such thing as “I already trained it, too late now.”</p>
+
+<h2 id="what-should-you-do-before-you-hit-send">What should you do before you hit send?</h2>
+
+<p>Three actions reduce everyday exposure:</p>
+
+<ul>
+  <li><strong>Crop</strong>: frame only what matters. The background of a photo usually holds more personal data than the main subject.</li>
+  <li><strong>Blur</strong>: faces, license plates, house numbers, documents. Irreversibly — a semi-transparent bar doesn’t count.</li>
+  <li><strong>Minimize</strong>: if the task doesn’t need the field, the field doesn’t go. To ask for help with a customer spreadsheet, replace names with “Customer 1, Customer 2” and send five rows, not five thousand.</li>
+</ul>
+
+<p>Replacing a name with a code doesn’t necessarily erase identity: the school, shift, and account may reveal who the person is. And data being “mine” doesn’t authorize every use if it also concerns other people.</p>
+
+<p>Builders can add <strong>filters</strong> before the model, for example to block patterns resembling identity numbers or access keys. A rule in code lets you test and repeat that check. It may still miss a format nobody anticipated; it doesn’t replace deciding which data should enter.</p>
+
+<div data-widget="checklist" data-key="privacidade" data-title="Privacy checklist">
+
+  <h4 id="when-i-build-collect-data-train-set-up-an-agent">When I build (collect data, train, set up an agent)</h4>
+
+  <ul class="task-list">
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />The purpose and applicable legal basis were defined with whoever is responsible for the processing</li>
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />I cropped the images to remove what doesn’t matter from the background</li>
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />I irreversibly blurred faces, license plates, addresses, and documents</li>
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />I dropped every personal field that isn’t essential to the goal</li>
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />I know where this data is stored and who has access</li>
+  </ul>
+
+  <h4 id="when-i-use-any-ai-tool">When I use (any AI tool)</h4>
+
+  <ul class="task-list">
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />I read what the privacy policy says about how my conversations are used</li>
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />I turned off the use of my data for training, when the tool allows it</li>
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />I removed names, CPF numbers, addresses, and health data before pasting the text</li>
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />I checked whether this tool and this use are permitted for the data</li>
+    <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />When in doubt, I used a made-up example in place of the real data</li>
+  </ul>
+
+</div>
+
+<div class="g-box g-mine">
+  <p><strong>How I do it:</strong> the memory of the assistant I use stays off. One day I ran the test of asking “what do you know about me?” It’s a little scary. I turned it off. And to test an idea, fictional data in the same format as the real thing works almost every time: it takes thirty seconds to ask the AI to generate it.</p>
+</div>
+
+<h2 id="is-the-math-done-here-or-somewhere-else">Is the math done here or somewhere else?</h2>
+
+<p>The spreadsheet hides an important difference. <code class="language-plaintext highlighter-rouge">=SUM(C2:C38)</code> does the math right there. A formula that translates a text, fetches an exchange rate, or calls a model sends the contents of the cell to another computer, waits, and brings back the answer. That request from one system to another goes through an <strong>API</strong>. On the screen, the two look the same.</p>
+
+<p>So the useful question, before using AI in a spreadsheet, is <em>which columns are leaving here?</em> Four were enough to schedule a visit. Nine went out. The fix is to split the table in two:</p>
+
+<figure class="g-sheet">
+<div class="g-sheet-pair">
+<div><p class="g-sheet-t">Stays with the team</p><div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Code</td><td>Shift</td><td>Absences in a row</td><td>Next contact</td></tr>
+<tr class="hit"><th>2</th><td>E-014</td><td>day</td><td>6</td><td>visit, Tuesday</td></tr>
+<tr><th>3</th><td>E-027</td><td>evening</td><td>8</td><td>call, Tuesday</td></tr>
+</tbody></table></div></div>
+<div><p class="g-sheet-t">Stays with the school</p><div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Code</td><td>Name</td><td>Address</td></tr>
+<tr class="hit"><th>2</th><td>E-014</td><td>▒▒▒▒▒▒</td><td>▒▒▒▒▒▒▒▒</td></tr>
+<tr><th>3</th><td>E-027</td><td>▒▒▒▒▒▒</td><td>▒▒▒▒▒▒▒▒</td></tr>
+</tbody></table></div></div>
+</div>
+<figcaption>The code is the only thing the two have in common. Someone who has only the first table knows when to go, and doesn't know who it is.</figcaption>
+</figure>
+
+<p>When it’s time to go out, the school looks up the code in its own table and gives the address. In a spreadsheet, that’s what <code class="language-plaintext highlighter-rouge">VLOOKUP</code> does: it looks for a value in a table and brings back what sits next to it. It returns in <a href="/efrem-io-guia-audio/previa/ai/computational-thinking/">chapter 7</a>.</p>
+
+<p>In software engineering, this is called <strong>information hiding</strong>: each part knows only what it needs to do its own work and asks for the rest through an agreed entry point. The caution from earlier still holds. As long as someone can undo the swap, the code still points to a person, and the <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm">LGPD</a>, Brazil’s data protection law, even has a name for it: pseudonymization.</p>
+
+<h2 id="what-if-the-data-is-already-out">What if the data is already out?</h2>
+
+<p>The three moves are for before. Lia found out afterward, at eleven at night, and one of Aída’s two questions was what time. In Brazil, the ANPD, the authority that oversees the LGPD, the national data protection law, gives an organization <a href="https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html">three business days</a> to report the incident, both to the authority and to the people affected, when it may bring relevant risk or harm. The count starts when the organization learns that the case involved personal data.</p>
+
+<p>(The warning at the beginning counts double here. The story is a teaching example and this isn’t my field: whoever handles data protection and the legal department in your organization are the ones to say whether a case qualifies, and what to report.)</p>
+
+<p>The product question comes before the incident: if it happens tonight, does the team know who to call?</p>
+
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>One night, one deadline, and five fewer columns</span></div>
+<ol class="gp-line">
+<li class="hot"><strong>Thursday, 11 p.m.</strong> Caio posts in the group. The team finds out, and the clock starts.</li>
+<li><strong>Thursday, 11:30 p.m.</strong> Lia calls Iara.</li>
+<li><strong>Friday, 7 a.m.</strong> Aída asks who authorized it and at what time they found out.</li>
+<li class="hot"><strong>Tuesday</strong> The three-business-day deadline to notify runs out.</li>
+</ol>
+<div class="gp-cols">
+<div class="gp-box bad"><span class="gp-k">Before: 9 columns</span><p class="gp-chips"><span class="bad">name</span> <span class="bad">date of birth</span> <span class="bad">address</span> <span class="bad">mother's phone</span> <span class="bad">benefits</span> <span class="bad">reason for absence</span> <span class="">shift</span> <span class="">absences in a row</span> <span class="">next contact</span></p></div>
+<div class="gp-box ok"><span class="gp-k">After: 4 columns</span><p class="gp-chips"><span class="ok">code</span> <span class="">shift</span> <span class="">absences in a row</span> <span class="">next contact</span></p></div>
+</div>
+<figcaption>In red, what nobody needed in order to schedule a visit. The address stays with the school; the pair asks for it before heading out.</figcaption>
+</figure>
+
+<div class="g-lia g-lia-diario">
+  <p><strong>Lia’s logbook</strong></p>
+
+  <ul>
+    <li><strong>Where we were:</strong> the three agents began receiving the same instruction page, with rule #1: nobody is “at risk.” The short version went into use without the origin of the rules, which Bia wanted to keep.</li>
+    <li><strong>In dispute:</strong> who authorized each column of that spreadsheet? If a mother asked to see what’s held about her child, could anyone show it and explain it? Is there any taking back what has already gone out?</li>
+    <li><strong>Paths on the table:</strong>
+      <ul>
+        <li><em>Aída:</em> notify the authority and the families, and stop everything until the inquiry closes. It protects those who were exposed, but the week stops, and some doors may never open again.</li>
+        <li><em>Caio:</em> delete whatever can be deleted and carry on with fictional data only. Building can continue, but the families are left in the dark.</li>
+        <li><em>Lia:</em> tell the families and carry on with a smaller spreadsheet, with codes in place of names. The visits go on, but none of it undoes Thursday’s upload.</li>
+      </ul>
+    </li>
+    <li><strong>What the team did, for now:</strong> it told the thirty-seven families, one by one, and Aída handled the notice to the authority. The free assistant was dropped. The spreadsheet went from nine columns to four; the old sheet, with names, went into the shredder. Caio made a copy with fictional data to build with, and from then on was the one who most often asked “are we allowed to do this?”</li>
+    <li><strong>Balance of the round:</strong> a four-column spreadsheet is ready, with nobody’s name in it. It cost 6 visits, swapped for phone calls to explain what had happened.</li>
+  </ul>
+</div>
+
+<div class="g-box g-key g-concepts">
+
+  <h2 id="what-is-worth-keeping-from-this-round">What is worth keeping from this round?</h2>
+
+  <ul>
+    <li><strong>Purpose and legal basis:</strong> being able to access data does not justify every use. Consent is one possible legal basis.</li>
+    <li><strong>Identification:</strong> removing a name can leave other clues pointing to the person.</li>
+    <li><strong>Minimization and access:</strong> asking what data is necessary and who needs to see it changes the solution’s design.</li>
+  </ul>
+
+  <p>If you replace names with codes, what still needs investigating before treating that material as anonymous?</p>
+
+</div>
+
+<div class="g-project">
+
+  <h2 id="what-about-your-project">What about your project?</h2>
+
+  <p><strong>This week’s twist:</strong> someone who appears in your data asks to see everything you keep about them. And wants to know why.</p>
+
+  <p>Follow one piece of data through the project: where it comes from, where it passes, who can see it, where it is stored. Then write the answer, in half a page, without a single technical term. At which column did the explanation get difficult?</p>
+
+  <p>Redo the same task without that column, or with a made-up example. What really stopped working, and what did you only think you needed?</p>
+
+</div>
+
+<details class="g-aula">
+  <summary>Take it to class</summary>
+
+  <h4 id="with-ai-35-min-with-no-name-can-you-still-tell-who-it-is">With AI (35 min): with no name, can you still tell who it is?</h4>
+
+  <p>Ask the agent for a <em>made-up</em> dataset with three hundred people and no names: school, shift, neighborhood, date of birth, absences. Give another group three facts about one of them, the kind a neighbor would know. How many rows are left? Then find out which combination of columns leaves the most people alone in the spreadsheet, and change the dataset until nobody is alone. Does the original task still work?</p>
+
+  <h4 id="stop-10-min-useful-to-whom">Stop (10 min): useful to whom?</h4>
+
+  <p>Which column did you keep because the agent said it was useful? Did anyone ask useful for what? And, along the way, did anyone think of pasting real data?</p>
+
+  <h4 id="defend-25-min-the-phone-call">Defend (25 min): the phone call</h4>
+
+  <p>Four chairs: whoever pasted the spreadsheet into the assistant, the mother who gets the call, the technology department, and whoever coordinates the partnership. The call happens out loud, and the rest of the class only listens. <strong>The twist:</strong> in the middle of the conversation, the mother asks “and who else saw it?”, and nobody knows. Do it again with the case of one group’s project. What was said in the second call that was missing in the first?</p>
+
+  <h4 id="discussion-questions">Discussion questions</h4>
+
+  <ul>
+    <li>A social network profile photo is public. Does that authorize using it to train facial recognition?</li>
+    <li>Why did the authority order the models deleted, and not just the photos?</li>
+    <li>Choose a photo you took in the street. How much data about <em>other people</em> is in it?</li>
+    <li>Lia’s team stopped storing names. Who does that protect, and who now has more work?</li>
+  </ul>
+
+</details>
+
+<div class="g-fontes">
+
+  <h4 id="notes">Notes</h4>
+
+  <p>The app mentioned is Ever; the authority is the U.S. Federal Trade Commission. ANPD clarifies that consent has no priority over other legal grounds. The applicable basis depends on the purpose and conditions of processing; sensitive data has specific grounds.</p>
+
+  <p>The three-business-day deadline is in articles 6 (notifying ANPD) and 9 (notifying the people affected) of Resolution CD/ANPD No. 15 (2024), counted from the moment the controller learns that the incident affected personal data. Notification is mandatory when the incident may cause relevant risk or harm. The text was read in the copy on the Normas Brasil website. Lia’s scene is invented and does not replace legal advice: law is not the author’s field.</p>
+
+  <p>Pseudonymization is defined in article 13, paragraph 4, of the LGPD, for public health studies: the data can no longer be associated with a person, except by using additional information kept separately, in a controlled and secure environment. Under article 12, only anonymized data falls outside the law, and only if the process cannot be reversed with reasonable efforts.</p>
+
+  <h4 id="references">References</h4>
+
+  <ul>
+    <li>Agência Nacional de Proteção de Dados. (2026). <em>Perguntas frequentes</em> [Frequently asked questions], sections 2.5–2.6. <a href="https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes">https://www.gov.br/anpd/pt-br/acesso-a-informacao/perguntas-frequentes</a></li>
+    <li>Agência Nacional de Proteção de Dados. (n.d.). <em>Denúncia / Petição de Titular referente à LGPD</em> [Complaints and data subject petitions under the LGPD]. <a href="https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd">https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd</a></li>
+    <li>Autoridade Nacional de Proteção de Dados. (2024). <em>Resolução CD/ANPD nº 15, de 24 de abril de 2024</em> [Security incident communication regulation]. <a href="https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html">https://www.normasbrasil.com.br/norma/resolucao-15-2024_458235.html</a></li>
+    <li>Brazil. (2018). <em>Lei nº 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados Pessoais (LGPD)</em> [General Data Protection Law]. <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm">https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm</a></li>
+    <li>Federal Trade Commission. (2021a, January). <em>California company settles FTC allegations it deceived consumers about use of facial recognition in photo storage app</em>. <a href="https://www.ftc.gov/news-events/news/press-releases/2021/01/california-company-settles-ftc-allegations-it-deceived-consumers-about-use-facial-recognition-photo">https://www.ftc.gov/news-events/news/press-releases/2021/01/california-company-settles-ftc-allegations-it-deceived-consumers-about-use-facial-recognition-photo</a></li>
+    <li>Federal Trade Commission. (2021b, May). <em>FTC finalizes settlement with photo app developer related to misuse of facial recognition technology</em>. <a href="https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology">https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse-facial-recognition-technology</a></li>
+  </ul>
+
+</div>
+
+	
+</article>
+
+<footer class="post-footer">
+	<div class="post-nav-links">
+		
+		<a href="/efrem-io-guia-audio/previa/ai/context/" class="post-nav-card">
+			<div class="post-nav-label">&larr; Previous chapter</div>
+			<div class="post-nav-title">2. Why did each agent understand something different?</div>
+		</a>
+		
+		
+		<a href="/efrem-io-guia-audio/previa/ai/how-machines-learn/" class="post-nav-card" style="text-align: right;">
+			<div class="post-nav-label">Next chapter &rarr;</div>
+			<div class="post-nav-title">4. How did it learn this — and what was left out?</div>
+		</a>
+		
+	</div>
+	
+	<p class="muted small g-updated">Updated on 
+
+
+
+  December
+   25, 2026
+</p>
+	
+	
+<p class="g-credit">
+	
+	Content generated automatically and manually edited by
+	<a href="https://www.linkedin.com/in/efremfilho/" rel="author me noopener" target="_blank">@efremfilho</a>,
+	based on the training for students at
+	<a href="https://eppg.fgv.br/?ref=efremio" rel="noopener" target="_blank">FGV EPPG</a> &mdash; Bras&iacute;lia.
+	
+</p>
+
+</footer>
+
+<script src="/efrem-io-guia-audio/previa/assets/js/guia.js" defer></script>
+
+		
+		<footer>
+			<span>&copy; 2026 &Eacute;frem Maranh&atilde;o Filho &middot; Brazil</span>
+			<span><a href="https://efrem.io/feed.xml" title="Atom/RSS Feed">RSS</a> &middot; <a href="https://github.com/efremfilho" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://www.linkedin.com/in/efremfilho/" target="_blank" rel="noopener">LinkedIn</a></span>
+		</footer>
+	</main>
+</body>
+</html>

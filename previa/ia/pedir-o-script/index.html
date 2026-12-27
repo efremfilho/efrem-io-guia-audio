@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#0b0d14">
+	<link rel="icon" type="image/png" href="/efrem-io-guia-audio/previa/assets/images/favicon.png">
+	<link rel="apple-touch-icon" href="/efrem-io-guia-audio/previa/assets/images/apple-touch-icon.png">
+	
+	
+
+
+
+
+  
+  
+  
+  
+  
+  
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+  
+
+
+<title>Por que a mesma lista deu dois números? — IA sem mágica</title>
+<meta name="description" content="Quando o resultado precisa seguir uma regra, vale pedir código que execute essa regra. Repetir a conta ajuda; conferir o que ela conta continua sendo seu trabalho.">
+<meta name="author" content="Éfrem Maranhão Filho">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://efrem.io/ia/pedir-o-script/">
+
+<link rel="alternate" hreflang="pt-BR" href="https://efrem.io/ia/pedir-o-script/">
+<link rel="alternate" hreflang="en" href="https://efrem.io/ai/ask-for-the-script/">
+
+
+<!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
+<meta property="og:site_name" content="efrem.io">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://efrem.io/ia/pedir-o-script/">
+<meta property="og:title" content="Por que a mesma lista deu dois números? — IA sem mágica">
+<meta property="og:description" content="Quando o resultado precisa seguir uma regra, vale pedir código que execute essa regra. Repetir a conta ajuda; conferir o que ela conta continua sendo seu trabalho.">
+<meta property="og:locale" content="pt_BR">
+
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:secure_url" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@efremfilho">
+<meta name="twitter:creator" content="@efremfilho">
+<meta name="twitter:title" content="Por que a mesma lista deu dois números? — IA sem mágica">
+<meta name="twitter:description" content="Quando o resultado precisa seguir uma regra, vale pedir código que execute essa regra. Repetir a conta ajuda; conferir o que ela conta continua sendo seu trabalho.">
+<meta name="twitter:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta name="twitter:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+<!-- Schema.org JSON-LD Structured Data -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Article", "LearningResource"],
+  "name": "Por que a mesma lista deu dois números?",
+  "headline": "Por que a mesma lista deu dois números?",
+  "description": "Quando o resultado precisa seguir uma regra, vale pedir código que execute essa regra. Repetir a conta ajuda; conferir o que ela conta continua sendo seu trabalho.",
+  "url": "https://efrem.io/ia/pedir-o-script/",
+  "mainEntityOfPage": "https://efrem.io/ia/pedir-o-script/",
+  "image": "https://efrem.io/assets/images/og-card.jpg?v=2",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": "chapter",
+  
+  "position": 8,
+  
+  "datePublished": "2026-12-25T00:00:00+00:00",
+  "dateModified": "2026-12-25T00:00:00+00:00",
+  
+  "isPartOf": {
+    "@type": "LearningResource",
+    "name": "IA sem mágica",
+    "url": "https://efrem.io/ia/"
+  },
+  
+  "creditText": "Conteúdo gerado automaticamente e editado manualmente por Éfrem Maranhão Filho (@efremfilho) e baseado no treinamento para estudantes da FGV EPPG — Brasília.",
+  "author": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "alternateName": "efremfilho",
+    "url": "https://efrem.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/efremfilho/",
+      "https://github.com/efremfilho"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "url": "https://efrem.io"
+  },
+  "isBasedOn": {
+    "@type": "Course",
+    "name": "Treinamento para estudantes da FGV EPPG — Brasília",
+    "provider": {
+      "@type": "CollegeOrUniversity",
+      "name": "FGV EPPG — Escola de Políticas Públicas e Governo",
+      "url": "https://eppg.fgv.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "addressCountry": "BR"
+      }
+    }
+  }
+}
+</script>
+
+
+	
+	<!-- Fonts & CSS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;750;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/style.css">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/guia.css">
+	
+	<!-- RSS Feed -->
+	<link rel="alternate" type="application/atom+xml" title="Feed — efrem.io" href="https://efrem.io/feed.xml">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p style="margin:0;padding:.5rem 1rem;text-align:center;font-size:.85rem;background:#ffd666;color:#161a26">Prévia para teste da rodada 14. A página oficial é <a style="color:#161a26" href="https://efrem.io/ia/">efrem.io/ia</a>.</p>
+	<main>
+		
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+		
+		
+		
+		
+		
+
+
+
+
+<nav class="site-nav" aria-label="IA sem mágica">
+	<a href="/efrem-io-guia-audio/previa/ia/" class="nav-back">
+		<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+		IA sem mágica
+	</a>
+	<div class="nav-right">
+		<a href="/efrem-io-guia-audio/previa/ai/ask-for-the-script/" class="chip" hreflang="en">🇺🇸 Read in English</a>
+		
+<details class="g-feedback" data-feedback data-email="efrem+livro@tedulabs.com" data-subject="Feedback · IA sem mágica · Por que a mesma lista deu dois números?" data-page-label="Página" data-text-label="Feedback" data-copied="Copiado" data-copy-label="Copiar" data-selection-label="Ações para o trecho selecionado" data-title="Por que a mesma lista deu dois números?" data-guide="IA sem mágica">
+	<summary class="chip">Feedback</summary>
+	<div class="g-feedback-panel">
+		<p>O que ajudou, o que ficou confuso, o que está errado? A mensagem vai com o endereço desta página.</p>
+		<p class="g-feedback-tip">Dica: selecione um trecho da página para comentar direto sobre ele.</p>
+		<textarea rows="4" aria-label="Feedback" placeholder="Escreva aqui ou direto no e-mail."></textarea>
+		<a class="g-feedback-send" href="mailto:efrem+livro@tedulabs.com?subject=Feedback%20%C2%B7%20IA%20sem%20m%C3%A1gica%20%C2%B7%20Por%20que%20a%20mesma%20lista%20deu%20dois%20n%C3%BAmeros%3F&amp;body=P%C3%A1gina%3A%20https%3A%2F%2Fefrem.io%2Fia%2Fpedir-o-script%2F%0A%0AFeedback%3A%0A">Abrir no e-mail</a>
+		<p class="g-feedback-alt">Se o e-mail não abrir, escreva para <span class="g-feedback-mail">efrem+livro@tedulabs.com</span> <button type="button" data-feedback-copy>Copiar</button></p>
+	</div>
+</details>
+
+	</div>
+</nav>
+
+<div class="g-progressbar" aria-hidden="true"><span id="gReadBar"></span></div>
+
+<header class="post-header">
+	<div class="post-meta-row">
+		<span class="post-meta-item g-kicker">Ato 2 &middot; Como construir junto sem perder o que aprendemos?</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">Capítulo 8 / 17</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">21 min de leitura</span>
+	</div>
+	<h1 class="post-title">Por que a mesma lista deu dois números?</h1>
+	<p class="g-concept-subtitle">Determinismo, scripts e replicabilidade.</p>
+	<p class="page-subtitle">Quando o resultado precisa seguir uma regra, vale pedir código que execute essa regra. Repetir a conta ajuda; conferir o que ela conta continua sendo seu trabalho.</p>
+	<p class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>peça do projeto: o script de contagem, com dez casos de teste</p>
+
+	
+	<div class="g-media">
+		
+		
+<section class="g-audio" data-audio data-title="Por que a mesma lista deu dois números?" data-seconds="1433" aria-label="Ouvir o capítulo: Por que a mesma lista deu dois números?">
+	<div class="g-audio-head">
+		<strong>🎧 Ouvir o capítulo</strong>
+		<span class="g-audio-note">Leitura em voz sintética.</span>
+	</div>
+	<audio controls preload="none" src="https://tests.efrem.io/efrem-io-guia-audio/pt/ia-sem-magica-08.mp3"></audio>
+	<div class="g-audio-foot">
+		<a class="chip" href="https://tests.efrem.io/efrem-io-guia-audio/pt/ia-sem-magica-08.mp3" download>⬇ Baixar MP3 <small>11,5 MB</small></a>
+	</div>
+	<script type="application/json">[[0.0,"Capítulo 8. Por que a mesma lista deu dois números?"],[176.3,"Todo trabalho é do mesmo tipo?"],[339.5,"E se a IA escrevesse o código em vez da resposta?"],[508.6,"Como se confere uma função?"],[590.5,"E o que funcionava ontem, continua funcionando?"],[698.5,"O gráfico é a entrega ou a primeira pergunta?"],[753.6,"Onde eu uso isso?"],[866.0,"Que perguntas eu deixava de fazer porque dava trabalho?"],[927.9,"Como decidir?"],[995.0,"E num produto de verdade, quanto é IA?"],[1226.2,"O que vale guardar desta volta?"],[1278.5,"E no seu projeto?"],[1319.5,"Para levar para a aula"]]</script>
+</section>
+
+		
+	</div>
+	
+</header>
+
+<article class="post-content g-content" data-guia-ref="deterministic">
+	<div class="g-lia">
+  <p><strong>A jornada da Lia</strong> · cena 8</p>
+
+  <p>Segunda de manhã, Lia pergunta ao assistente quantos nomes há na lista. Sessenta e um. Manda para Iara, que leva ao secretário às onze.</p>
+
+  <p>À tarde, Caio faz a mesma pergunta, com o mesmo arquivo: sessenta e seis. Pergunta de novo: sessenta e um. Maia, que tinha pedido “o número mais atual”, já mandou sessenta e seis no relatório da organização dela, com cópia para o gabinete.</p>
+
+  <p>Caio para de pedir o número e pede o código da contagem. Bia lê a explicação que volta em português e para numa linha: “isso aqui conta matrícula ou conta gente?” Cinco estudantes tinham mudado de escola e apareciam nas duas. O assistente resolvia isso de um jeito ou de outro a cada pedido, sem avisar.</p>
+
+  <p>Iara liga do corredor. O secretário quer saber qual dos dois vale, e a reunião recomeça em dez minutos. Qual dos dois números estava errado, se ninguém tinha dito o que era para contar?</p>
+</div>
+
+<p>Numa formação, ao vivo, eu reclamei do trabalho que o agente tinha feito. Pedi uma análise de dados com a instrução de rodar código, copiei o código gerado para outro ambiente e ele refez a análise inteira, igual. Aí perguntei como os valores fora da curva tinham sido encontrados. A resposta estava no código: ele só tinha pegado os cinco maiores. Aquilo não justificava chamar os valores de fora da curva. Eu já estava achando o agente preguiçoso igual a gente. Reclamei em voz alta — e alguém da sala lembrou que o meu pedido dizia exatamente “liste os cinco maiores”. Estava tudo lá, para quem quisesse ler: o critério ruim, e de quem ele era.</p>
+
+<p>O código deixou o erro à vista. Só não era o erro que eu esperava encontrar. É por isso que pedir o script ajuda: posso conferir o procedimento, inclusive quando ele executa direitinho uma ideia ruim minha.</p>
+
+<p>Pergunte duas vezes a mesma coisa para um assistente de IA e você pode receber duas respostas diferentes. Às vezes só muda a redação. Às vezes muda o número. Isso não é defeito: é o funcionamento normal de um sistema que, como vimos no <a href="/efrem-io-guia-audio/previa/ia/por-dentro-do-modelo/">capítulo 5</a>, sorteia entre as continuações plausíveis.</p>
+
+<p>Para escrever um e-mail, ótimo — variedade é bem-vinda. Para somar a planilha de reembolsos do mês, é um problema.</p>
+
+<h2 id="todo-trabalho-é-do-mesmo-tipo">Todo trabalho é do mesmo tipo?</h2>
+
+<p><strong>Probabilístico</strong>: cada execução pode sair diferente. É o modo natural da IA generativa. Brilha onde não existe uma única resposta certa: redigir, resumir, interpretar um pedido confuso, propor alternativas, ler um documento bagunçado.</p>
+
+<p><strong>Determinístico</strong>: mantendo entrada, regra e condições de execução, o resultado se repete. É o que buscamos num script para somar, filtrar ou aplicar uma regra definida. Nem todo programa é assim: ele pode consultar informação que mudou ou incluir sorteio. E a própria IA é software. A distinção útil é entre gerar uma resposta e executar um procedimento que podemos inspecionar.</p>
+
+<p>Eu <a href="https://efrem.io/blog/pt/a-bazooka-to-kill-a-fly/">tentei reorganizar uma planilha de exportação em várias abas de um modelo pronto</a>. Dei instruções detalhadas ao agente. Às vezes a análise vinha, mas a planilha não; às vezes ele entregava só dados de exemplo. “Melhorar” o pedido chegou a piorar o resultado. Quando pedi o código para fazer a transformação, consegui a saída e fiquei com uma rotina que podia executar de novo. Ainda ficou mais técnico do que eu queria. Mas deixou de depender de uma nova tentativa de interpretar o mesmo trabalho toda vez.</p>
+
+<p>É isso que procuro quando peço o script: <strong>transformar uma regra definida num procedimento que eu consiga inspecionar, executar e reproduzir</strong>. Uma rotina determinística, com as mesmas entradas e condições, repete o resultado. Quando a planilha do mês seguinte chegar, quero aplicar a mesma regra à entrada nova, não pedir ao agente que invente de novo como reorganizá-la. Gravei também um <a href="https://efrem.io/blog/pt/deterministic-vs-probabilistic-agentic-processes/">vídeo sobre processos determinísticos e probabilísticos</a>.</p>
+
+<p>Tem uma conta que ajuda a lembrar o problema. Num exemplo simplificado, se três etapas independentes precisam acertar e acertam 70%, 90% e 98% das vezes, o conjunto acerta <a href="https://efrem.io/blog/pt/multi-agent-systems-and-compounding-errors/">perto de 62%</a>. Processos reais podem ter erros relacionados, então não basta multiplicar taxas soltas. Trocar uma etapa por código verificável ajuda a controlar uma fonte de variação; não transforma automaticamente aquela etapa em 100% de acerto.</p>
+
+<h2 id="e-se-a-ia-escrevesse-o-código-em-vez-da-resposta">E se a IA escrevesse o código em vez da resposta?</h2>
+
+<p>A grande virada de usar IA “como código” em vez de “como chat” é esta. Em vez de pedir:</p>
+
+<blockquote>
+  <p>Some a coluna de valores dessa planilha.</p>
+</blockquote>
+
+<p>eu peço:</p>
+
+<blockquote>
+  <p>Escreva um script que some a coluna de valores dessa planilha, rode e me mostre o resultado.</p>
+</blockquote>
+
+<p>No primeiro caso, se o assistente apenas gerar o número como texto, não tenho uma conta para inspecionar. Ele também pode decidir usar uma ferramenta por conta própria; preciso olhar o que fez. No segundo pedido, deixo explícito o procedimento que quero conferir e reutilizar. O código pode somar perfeitamente a coluna errada. A vantagem é ter a regra à vista para localizar o erro, corrigi-lo e rodar de novo. <strong>Replicabilidade me dá uma forma de conferir; a conferência é que permite confiar naquele uso.</strong></p>
+
+<p>Para reproduzir uma execução, é preciso guardar também o que entrou e a versão do procedimento. Se ele consulta uma base que muda, usa sorteio ou pede nova interpretação ao modelo, não basta conservar o arquivo de código para esperar o mesmo resultado. A pergunta é: que parte foi tornada determinística e de que condições ela depende?</p>
+
+<div class="g-lia g-lia-missao">
+  <p><strong>Provocação:</strong> rode o experimento dez vezes. Qual parte do trabalho do time pode variar de um dia para o outro sem problema — e qual nunca pode?</p>
+</div>
+
+<div data-widget="dado"></div>
+
+<p>A diferença na prática:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>Gerar o resultado como texto</th>
+      <th>Executar um script definido</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Resultado</strong></td>
+      <td>Pode variar a cada vez</td>
+      <td>Repetível nas mesmas condições</td>
+    </tr>
+    <tr>
+      <td><strong>Conferência</strong></td>
+      <td>Conferir a afirmação e sua base</td>
+      <td>Testar a regra; revalidar quando dados ou condições mudarem</td>
+    </tr>
+    <tr>
+      <td><strong>Repetições</strong></td>
+      <td>Nova geração a cada vez</td>
+      <td>Reutilização do procedimento</td>
+    </tr>
+    <tr>
+      <td><strong>Auditoria</strong></td>
+      <td>A resposta não mostra, sozinha, como chegou ali</td>
+      <td>O código permite inspecionar o procedimento</td>
+    </tr>
+    <tr>
+      <td><strong>Custo e energia</strong></td>
+      <td>Inclui o uso do modelo</td>
+      <td>Continua havendo execução, mas pode dispensar novas chamadas ao modelo</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="como-se-confere-uma-função">Como se confere uma função?</h2>
+
+<p>Com uma pergunta de resposta conhecida. Na planilha são três colunas: o caso, o que deveria sair e o que saiu. Uma quarta compara: <code class="language-plaintext highlighter-rouge">=SE(B2=C2;"ok";"olhar")</code>. Isso é um <strong>teste</strong>. Os do time da Lia estão no desenho do fim do capítulo.</p>
+
+<p>A parte menos óbvia é conseguir saber <em>onde</em> olhar. Se o script for um bloco só, o “olhar” diz que alguma coisa está errada, e mais nada. Se houver uma função que junta as matrículas da mesma pessoa, outra que conta as faltas e outra que aplica as regras, cada uma ganha a sua tabelinha, e o erro aponta para uma porta. <strong>Uma função, um trabalho</strong> é o “uma caixa, um verbo” do <a href="/efrem-io-guia-audio/previa/ia/pensamento-computacional/">capítulo 7</a>, agora do lado de quem confere.</p>
+
+<p>Uma regra com OU pede um cuidado a mais. Se a pessoa entra por uma de três regras, são pelo menos quatro casos: um que entra só pela primeira, um só pela segunda, um só pela terceira e um que não entra por nenhuma. Se todo caso de teste entra por dois motivos ao mesmo tempo, uma das regras pode estar quebrada, e ninguém nota.</p>
+
+<h2 id="e-o-que-funcionava-ontem-continua-funcionando">E o que funcionava ontem, continua funcionando?</h2>
+
+<p>A tabela de casos fica guardada com o script. Imagine que a secretaria peça para não contar falta com atestado. O agente muda a conta, confere o caso novo e avisa que terminou. Aí alguém roda a tabela inteira:</p>
+
+<figure class="g-sheet is-text">
+<div class="g-sheet-bar"><span>E5</span><code>=SE(B5=D5;"ok";"olhar")</code></div>
+<div class="g-sheet-scroll"><table><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr></thead><tbody>
+<tr class="h"><th>1</th><td>Caso</td><td>Tem de sair</td><td>Ontem</td><td>Hoje</td><td>Confere</td></tr>
+<tr class=""><th>2</th><td>4 seguidas</td><td>não</td><td>não</td><td>não</td><td>ok</td></tr>
+<tr class=""><th>3</th><td>5 seguidas</td><td>entra</td><td>entra</td><td>entra</td><td>ok</td></tr>
+<tr class=""><th>4</th><td>mudou de escola</td><td>1 vez</td><td>1 vez</td><td>1 vez</td><td>ok</td></tr>
+<tr class="miss"><th>5</th><td>4 sextas (Ian)</td><td>entra</td><td>entra</td><td>não</td><td>olhar</td></tr>
+<tr class="hit"><th>6</th><td>5, uma com atestado</td><td>não</td><td>entra</td><td>não</td><td>ok</td></tr>
+</tbody></table></div>
+<figcaption>O caso novo, na última linha, passou. O do Ian, que passava ontem, parou. Quem só confere o pedido de hoje comemora.</figcaption>
+</figure>
+
+<p>Rodar tudo de novo depois de cada mudança, e não só o que foi pedido, tem nome: <strong>teste de regressão</strong>. Com agentes pesa mais, porque eles mudam muito, depressa, e cada mudança parte da anterior. <a href="https://arxiv.org/abs/2610.14768">Um estudo</a> pôs agentes para fazer três mudanças seguidas no mesmo código. Quando o ponto de partida já falhava em algum teste anterior, só 1,9% das tarefas terminava com tudo passando: quem vinha depois quase nunca consertava o que tinha herdado. Quando o ponto de partida passava em todos, não se mediu desvantagem em relação a partir de código escrito por gente.</p>
+
+<p>E nem toda falha herdada é coisa que quebrou. Muitas vezes é uma tarefa anterior que nunca ficou certa, e ninguém percebeu. Por isso o pedido tem um antes e um depois:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Antes de mudar: rode todos os casos e me mostre. Se algum já falha, pare e me avise.
+Faça a mudança.
+Depois: rode todos de novo, mais o caso novo.
+Se algum que passava parou de passar, conserte antes de seguir.
+Não mude um caso antigo para ele passar. Se achar que o caso está errado, me pergunte.
+</code></pre></div></div>
+
+<p>Erro novo vira linha nova na tabela. É assim que cresce o script de auditoria do <a href="/efrem-io-guia-audio/previa/ia/repositorio-e-memoria/">capítulo 9</a>. E a tabela só enxerga o que alguém escreveu nela: no <a href="/efrem-io-guia-audio/previa/ia/quem-cuida-do-longo-prazo/">capítulo 10</a>, os dez casos passam, e a mudança ficou pela metade.</p>
+
+<h2 id="o-gráfico-é-a-entrega-ou-a-primeira-pergunta">O gráfico é a entrega ou a primeira pergunta?</h2>
+
+<p>Em <a href="https://efrem.io/panorama/">outro exercício que propus</a>, a turma recebe uma planilha de contratos, pede código para uma análise e usa a base para construir um painel. Um gráfico da situação dos contratos já oferece uma primeira coisa para olhar. O roteiro do exercício chega até a tela; o uso abre outras perguntas.</p>
+
+<p>Que decisão esse gráfico ajuda a tomar? Se chegar outra planilha, você consegue refazer a análise com o mesmo critério? Onde ficou o código que produziu os números? Guardar a rotina permite voltar ao procedimento quando a nova entrada trouxer uma surpresa. E talvez a decisão peça um aviso ou uma lista de tarefas, em vez do painel que parecia tão interessante no começo.</p>
+
+<h2 id="onde-eu-uso-isso">Onde eu uso isso?</h2>
+
+<ul>
+  <li><strong>Remover o fundo de uma imagem.</strong> Eu poderia pedir para um modelo de imagem “redesenhar sem o fundo” e torcer para ele não mexer no resto. Prefiro pedir um script que recorta o fundo: o que não é fundo fica intocado, pixel por pixel.</li>
+  <li><strong>Análise de dados.</strong> Quando peço mediana de tempo parado por etapa de um processo, não quero que o modelo “ache” a mediana. Quero o código em Python que calcula, os gráficos que esse código gera e o arquivo salvo no projeto para rodar de novo mês que vem.</li>
+  <li><strong>Rotinas.</strong> Tarefas que se repetem viram scripts guardados em uma pasta de <em>runbooks</em> no repositório. Na próxima vez, o agente não reinventa: ele roda o que já existe.</li>
+</ul>
+
+<p>Isso é o oposto de precisar saber programar. Eu não escrevo esses scripts — eu descrevo o que preciso, leio o que foi feito e confiro o resultado. O que mudou é que a expertise agora chega em um formato que eu consigo ler: o agente explica, em português, o que o script faz e por quê. Saber que essa opção existe muda o que você pede. Falei sobre perder o medo disso em <a href="https://efrem.io/blog/pt/product-people-dont-be-afraid-of-a-script/">Pessoas de produto, não tenham medo de um script</a>.</p>
+
+<p>Além daquela análise em aula, houve um projeto em que pedir o código mudou o que eu conseguia mostrar.</p>
+
+<p>Num projeto para uma área de conformidade, o modelo lia a norma inteira. Na hora de aplicar, eu não aceitava o raciocínio dele: mandava gerar a regra em código — se sai de tal estado para tal estado, o tributo é este — e executar. A resposta em texto podia ser maravilhosa. Eu precisava mostrar como se chegou a ela.</p>
+
+<h2 id="que-perguntas-eu-deixava-de-fazer-porque-dava-trabalho">Que perguntas eu deixava de fazer porque dava trabalho?</h2>
+
+<p>Havia uma pergunta de negócio simples de fazer e trabalhosa de responder: <em>em que etapa do processo as propostas ficam mais tempo paradas?</em> Fiz a pergunta em português e pedi que o agente escrevesse e rodasse o código. Recebi a média e a mediana por etapa nos últimos três meses, os problemas encontrados nos dados, mapas de calor mostrando em que dias da semana faltava e sobrava gente para atender, a taxa de faltas — e o script em Python que gerou tudo, salvo no projeto.</p>
+
+<p>Eu não escrevi uma linha daquele código, e esse era o tipo de análise que antes ficava para “quando sobrar tempo”. Custou uma conversa. O efeito mais forte não é a economia: é que <strong>eu parei de adiar perguntas</strong>. Quando perguntar custa pouco, a gente pergunta mais — e ganha mais oportunidades de conferir as próprias interpretações.</p>
+
+<h2 id="como-decidir">Como decidir?</h2>
+
+<p>Três perguntas ajudam a separar os trabalhos:</p>
+
+<ol>
+  <li><strong>Tenho uma regra definida para calcular, transformar ou conferir?</strong> Vale pedir um script que a execute e permita conferir como executou.</li>
+  <li><strong>Vou aplicar a mesma regra a outras entradas?</strong> Guarde a rotina, um exemplo de entrada e o resultado esperado. É o que permite repetir sem redescobrir o processo.</li>
+  <li><strong>O que falta é uma informação ou uma decisão?</strong> Um prazo pode estar num contrato; escolher que problema atacar pode pedir conversa. Ter uma resposta correta para descobrir não transforma toda pergunta em tarefa de programação.</li>
+</ol>
+
+<p>Muitas tarefas misturam as duas coisas: o modelo interpreta o pedido ou um documento; o código executa as regras definidas. Quando o resultado divergir, essa separação ajuda a investigar: mudou a entrada, mudou a regra, mudou o ambiente ou entrou uma nova interpretação?</p>
+
+<h2 id="e-num-produto-de-verdade-quanto-é-ia">E num produto de verdade, quanto é IA?</h2>
+
+<p>Menos do que parece. Num produto de seguros que ajudei a construir, a análise de crédito era um planilhão que passava de mão em mão por e-mail. Hoje a pessoa manda os documentos, o processo busca o que falta, faz as contas e devolve a planilha preenchida. Quem analisava do zero agora revisa.</p>
+
+<p>Ali só tem uma pecinha que é IA: ler o balanço e o demonstrativo de resultados, dizendo que conta é ativo e que conta é passivo — trabalho de formiga, que chega cada vez num formato. O resto é código, código, código. É exatidão; eu não quero ninguém sendo criativo ali.</p>
+
+<p>A maioria tenta o contrário: criar um robô que conversa e resolve tudo. É encantador. No volume, é muito ruim. Eu prefiro pôr a IA dentro do processo, só no ponto em que ela é boa.</p>
+
+<p>Nos projetos que construo, esse desenho costuma seguir quatro etapas:</p>
+
+<ol>
+  <li><strong>Buscar e preparar os dados em código:</strong> consultar as fontes, juntar as tabelas e limpar o que chegou, de forma determinística.</li>
+  <li><strong>Passar a régua determinística antes:</strong> tudo o que já tem regra exata (datas, limites, campos obrigatórios) é filtrado por script, sem gastar token.</li>
+  <li><strong>Chamar a IA só onde há ambiguidade:</strong> ler um documento que chega cada vez num formato, classificar um texto aberto ou desambiguar dois registros parecidos.</li>
+  <li><strong>Conferir o resultado com código e entregar para decisão humana:</strong> o sistema valida se a saída da IA respeita o formato e os limites do negócio antes de mostrar na tela para quem aprova.</li>
+</ol>
+
+<figure class="g-board">
+	<div class="g-board-title">Quadro de arquitetura · O sanduíche híbrido <span>Código cercando a IA onde a conta não pode variar</span></div>
+	<div class="g-board-flow">
+		<div class="g-board-step"><strong>1. [Código] Coleta</strong>Busca nas APIs, junta tabelas e limpa formatos</div>
+		<div class="g-board-step"><strong>2. [Código] Régua fixa</strong>Filtra e soma o que tem critério exato (zero token)</div>
+		<div class="g-board-step"><strong>3. [IA] Ambiguidade</strong>Lê texto aberto, balanço fora de padrão ou caso cinzento</div>
+		<div class="g-board-step"><strong>4. [Código + Gente] Trava</strong>Script audita o retorno da IA e entrega para revisão humana</div>
+	</div>
+	<div class="g-board-note">
+		<strong>Por que funciona no volume:</strong> se 80% dos casos forem resolvidos na etapa 2 por regra determinística, você só paga token, latência e revisão de ambiguidade nos 20% que realmente precisam de interpretação.
+	</div>
+	<figcaption><strong>Fonte do quadro:</strong> arquitetura de processos híbridos em produção do autor (Maranhão Filho, <em>Pessoas de produto, não tenham medo de um script</em>, 2025).</figcaption>
+</figure>
+
+<figure class="g-peca">
+<div class="g-peca-title">Desenho da volta <span>De onde saíram o 61 e o 66</span></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Quem está no arquivo</th><th>Contando matrículas</th><th>Contando pessoas</th></tr></thead><tbody>
+<tr><td>5 estudantes que mudaram de escola, nas duas</td><td>10</td><td>5</td></tr>
+<tr><td>56 estudantes que não mudaram</td><td>56</td><td>56</td></tr>
+<tr class="new"><td><strong>Total</strong></td><td class="x"><strong>66</strong></td><td class="g"><strong>61</strong></td></tr>
+</tbody></table></div>
+<div class="gp-scroll"><table class="gp-t"><thead><tr><th>Caso de teste</th><th>O script tem de responder</th></tr></thead><tbody>
+<tr><td>4 faltas seguidas</td><td>não entra</td></tr>
+<tr><td>5 faltas seguidas</td><td>entra</td></tr>
+<tr><td>mudou de escola e aparece em duas</td><td>entra uma vez, na escola atual</td></tr>
+<tr><td>faltou nas 4 últimas sextas (o Ian)</td><td>entra, pela regra do mesmo dia</td></tr>
+<tr><td>… e mais seis</td><td>contados à mão pela Bia</td></tr>
+</tbody></table></div>
+<figcaption>As duas contas estão certas para perguntas diferentes. Os dez casos existem para que a pergunta não mude sem alguém perceber.</figcaption>
+</figure>
+
+<div class="g-lia g-lia-diario">
+  <p><strong>Diário de bordo da Lia</strong></p>
+
+  <ul>
+    <li><strong>Onde estávamos:</strong> o time desenhou o fluxo e escreveu o mini-PRD. A lista passou a usar três regras e foi de trinta e sete para sessenta e um nomes, agora com Ian; as visitas continuam vinte e quatro por semana. As exceções passam pela Lia.</li>
+    <li><strong>Em disputa:</strong> o que significa contar uma pessoa nessa lista? Quem decide isso antes de discutir qual conta está certa?</li>
+    <li><strong>Caminhos na mesa:</strong>
+      <ul>
+        <li><em>Caio:</em> pedir o script e testar com casos conhecidos. Dá uma conta que se repete, mas ela sai errada do mesmo jeito toda vez se a regra estiver errada.</li>
+        <li><em>Bia:</em> contar à mão agora e responder ao secretário ainda hoje. Atende à urgência, mas toma a tarde e não resolve a próxima segunda.</li>
+        <li><em>Lia:</em> tirar o número do relatório até fechar a definição. Evita sustentar uma certeza falsa, mas deixa Iara de mãos vazias no corredor.</li>
+      </ul>
+    </li>
+    <li><strong>O que o time fez, por enquanto:</strong> avisou que o número estava em revisão e ficou com o script. Bia montou dez casos para testar, com uma transferência e com o Ian. Lia registrou a definição: conta pessoa, na escola atual. Dá sessenta e um. A correção chegou depois da reunião, e o relatório da Maia já tinha saído com sessenta e seis.</li>
+    <li><strong>Saldo da volta:</strong> ficou pronto um script com dez casos de teste. Custou 3 visitas.</li>
+  </ul>
+</div>
+
+<div class="g-box g-key g-concepts">
+
+  <h2 id="o-que-vale-guardar-desta-volta">O que vale guardar desta volta?</h2>
+
+  <ul>
+    <li><strong>Geração e procedimento:</strong> pedir uma resposta e pedir uma rotina executável dão formas diferentes de conferir o trabalho.</li>
+    <li><strong>Determinismo:</strong> a mesma entrada, regra e condições produzem o mesmo resultado numa rotina determinística.</li>
+    <li><strong>Replicabilidade e correção:</strong> guardar entrada e versão permite reproduzir e investigar. Repetir uma conta não prova que o critério escolhido era adequado.</li>
+    <li><strong>Regressão:</strong> depois de cada mudança, rodar todos os casos, inclusive os antigos, mostra se o conserto de hoje quebrou o de ontem.</li>
+  </ul>
+
+  <p>Se o script repete perfeitamente a soma da coluna errada, o que você ganhou — e o que ainda falta fazer?</p>
+
+</div>
+
+<div class="g-project">
+
+  <h2 id="e-no-seu-projeto">E no seu projeto?</h2>
+
+  <p><strong>A virada desta semana:</strong> duas pessoas pedem o mesmo número, em horas diferentes, e recebem dois valores. As duas já passaram adiante.</p>
+
+  <p>Escolha o número mais importante do projeto e escreva a definição em uma linha: o que conta, o que não conta, de quando é. Peça o script e monte dez casos à mão, começando pelos estranhos: o repetido, o vazio, o que mudou no meio do caminho.</p>
+
+  <p>Rode hoje e amanhã. Depois conte a alguém que o número anterior estava errado. O que essa pessoa já tinha feito com ele?</p>
+
+</div>
+
+<details class="g-aula">
+  <summary>Para levar para a aula</summary>
+
+  <h4 id="com-ia-40-min-quebrem-o-script-do-outro-grupo">Com IA (40 min): quebrem o script do outro grupo</h4>
+
+  <p>Primeiro, a turma inteira cola a mesma tabela em um assistente e pede a média de uma coluna, sem falar em código. Anotem no quadro o que voltou. Depois, cada grupo faz um script para um número do projeto, com a definição em uma linha e dez casos de teste. Troquem. Peçam ao agente trinta casos difíceis para quebrar o script que receberam e escolham os três em que ele faz exatamente o que está escrito e, mesmo assim, o número está errado.</p>
+
+  <h4 id="parar-10-min-quantos-dos-trinta-prestavam">Parar (10 min): quantos dos trinta prestavam?</h4>
+
+  <p>Como vocês souberam quais casos eram bons, se não leram o código? O agente que escreveu o script também escreveu os testes dele? Isso muda alguma coisa?</p>
+
+  <h4 id="defender-20-min-dez-minutos-no-corredor">Defender (20 min): dez minutos no corredor</h4>
+
+  <p>O secretário está no corredor, a reunião recomeça em dez minutos, e há dois números circulando. Cada grupo diz <em>uma</em> frase, e a turma pergunta. <strong>A virada:</strong> o número errado já saiu no jornal, e é melhor para vocês do que o certo.</p>
+
+  <h4 id="perguntas-de-discusso">Perguntas de discussão</h4>
+
+  <ul>
+    <li>Liste cinco tarefas do seu trabalho. Quais têm uma única resposta certa?</li>
+    <li>Um parecer jurídico é determinístico ou probabilístico? E o cálculo do prazo dentro dele?</li>
+    <li>Se você não sabe ler o script, como confere que ele está certo?</li>
+    <li>O agente mudou o caso de teste para ele passar. Isso é erro, trapaça ou obediência?</li>
+  </ul>
+
+</details>
+
+<div class="g-fontes">
+
+  <h4 id="notas">Notas</h4>
+
+  <p>O exercício da planilha de contratos está na página 21 de <em>Panorama da IA</em>. A apresentação propõe gerar código para analisar um arquivo e construir um painel a partir da base. As perguntas sobre repetição, critério e uso são o desdobramento didático neste guia, não um relato de resultados obtidos pela turma.</p>
+
+  <p>Pan <em>et al.</em> (2026), lido inteiro na versão do arXiv, usa 100 sequências de três mudanças em 50 repositórios de Python, com cinco sistemas de agentes e dois modelos. Das 1.996 tarefas seguintes, 1.349 partiam de código que já falhava em algum teste anterior; só 1,9% delas terminou com todos os testes passando, contra 23,7% quando as mesmas tarefas partiam do código escrito por gente. Nas que partiam de código sem falhas, a diferença foi de +2,7 pontos a favor do código do agente, com intervalo de −0,5 a +6,1. Os testes ficavam escondidos dos agentes. Dizer que muitas das falhas herdadas vêm de tarefas que nunca ficaram certas é leitura minha dos números: em 28% delas, o agente nem tinha produzido uma mudança válida. O caso do atestado é inventado.</p>
+
+  <h4 id="referncias">Referências</h4>
+
+  <ul>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Multiagentes e a conta dos erros que se acumulam</strong>. [<em>S. l.</em>]: efrem.io, 2 jan. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/multi-agent-systems-and-compounding-errors/">https://efrem.io/blog/pt/multi-agent-systems-and-compounding-errors/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Panorama da IA</strong>. [<em>S. l.</em>], [s. d.]. Apresentação de slides. Disponível em: <a href="https://efrem.io/panorama/">https://efrem.io/panorama/</a>. Acesso em: 15 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Pessoas de produto: não tenham medo de um script</strong>. [<em>S. l.</em>]: efrem.io, 15 jan. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/product-people-dont-be-afraid-of-a-script/">https://efrem.io/blog/pt/product-people-dont-be-afraid-of-a-script/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Quando usei uma bazuca para matar uma mosca</strong>. [<em>S. l.</em>]: efrem.io, 4 dez. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/a-bazooka-to-kill-a-fly/">https://efrem.io/blog/pt/a-bazooka-to-kill-a-fly/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>MARANHÃO FILHO, Éfrem. <strong>Testando um formato novo: processos agênticos determinísticos e probabilísticos</strong>. [<em>S. l.</em>]: efrem.io, 28 out. 2025. Publicado originalmente no LinkedIn. Disponível em: <a href="https://efrem.io/blog/pt/deterministic-vs-probabilistic-agentic-processes/">https://efrem.io/blog/pt/deterministic-vs-probabilistic-agentic-processes/</a>. Acesso em: 17 nov. 2026.</li>
+    <li>PAN, Ruwei <em>et al.</em> <strong>Do modifications made by coding agents make subsequent software maintenance harder?</strong> [<em>S. l.</em>]: arXiv, 2026. Disponível em: <a href="https://arxiv.org/abs/2610.14768">https://arxiv.org/abs/2610.14768</a>. Acesso em: 25 dez. 2026.</li>
+  </ul>
+
+</div>
+
+	
+</article>
+
+<footer class="post-footer">
+	<div class="post-nav-links">
+		
+		<a href="/efrem-io-guia-audio/previa/ia/pensamento-computacional/" class="post-nav-card">
+			<div class="post-nav-label">&larr; Capítulo anterior</div>
+			<div class="post-nav-title">7. Estamos construindo a mesma coisa?</div>
+		</a>
+		
+		
+		<a href="/efrem-io-guia-audio/previa/ia/repositorio-e-memoria/" class="post-nav-card" style="text-align: right;">
+			<div class="post-nav-label">Próximo capítulo &rarr;</div>
+			<div class="post-nav-title">9. Como uma correção desapareceu?</div>
+		</a>
+		
+	</div>
+	
+	<p class="muted small g-updated">Atualizado em 
+
+
+
+  25 de dezembro
+   de 2026
+</p>
+	
+	
+<p class="g-credit">
+	
+	Conte&uacute;do gerado automaticamente e editado manualmente por
+	<a href="https://www.linkedin.com/in/efremfilho/" rel="author me noopener" target="_blank">@efremfilho</a>
+	e baseado no treinamento para estudantes da
+	<a href="https://eppg.fgv.br/?ref=efremio" rel="noopener" target="_blank">FGV EPPG</a> &mdash; Bras&iacute;lia.
+	
+</p>
+
+</footer>
+
+<script src="/efrem-io-guia-audio/previa/assets/js/guia.js" defer></script>
+
+		
+		<footer>
+			<span>&copy; 2026 &Eacute;frem Maranh&atilde;o Filho &middot; Brazil</span>
+			<span><a href="https://efrem.io/feed.xml" title="Atom/RSS Feed">RSS</a> &middot; <a href="https://github.com/efremfilho" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://www.linkedin.com/in/efremfilho/" target="_blank" rel="noopener">LinkedIn</a></span>
+		</footer>
+	</main>
+</body>
+</html>

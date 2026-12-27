@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#0b0d14">
+	<link rel="icon" type="image/png" href="/efrem-io-guia-audio/previa/assets/images/favicon.png">
+	<link rel="apple-touch-icon" href="/efrem-io-guia-audio/previa/assets/images/apple-touch-icon.png">
+	
+	
+
+
+
+
+  
+  
+  
+  
+  
+  
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+  
+
+
+<title>How did a correction disappear? — AI Without the Magic</title>
+<meta name="description" content="Git and GitHub for non-devs: the time machine that lets you make mistakes without fear, and the place where your project's context lives — whichever AI you use.">
+<meta name="author" content="Éfrem Maranhão Filho">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://efrem.io/ai/repository-as-memory/">
+
+<link rel="alternate" hreflang="en" href="https://efrem.io/ai/repository-as-memory/">
+<link rel="alternate" hreflang="pt-BR" href="https://efrem.io/ia/repositorio-e-memoria/">
+
+
+<!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
+<meta property="og:site_name" content="efrem.io">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://efrem.io/ai/repository-as-memory/">
+<meta property="og:title" content="How did a correction disappear? — AI Without the Magic">
+<meta property="og:description" content="Git and GitHub for non-devs: the time machine that lets you make mistakes without fear, and the place where your project's context lives — whichever AI you use.">
+<meta property="og:locale" content="en_US">
+
+<meta property="og:locale:alternate" content="pt_BR">
+
+<meta property="og:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:secure_url" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@efremfilho">
+<meta name="twitter:creator" content="@efremfilho">
+<meta name="twitter:title" content="How did a correction disappear? — AI Without the Magic">
+<meta name="twitter:description" content="Git and GitHub for non-devs: the time machine that lets you make mistakes without fear, and the place where your project's context lives — whichever AI you use.">
+<meta name="twitter:image" content="https://efrem.io/assets/images/og-card.jpg?v=2">
+<meta name="twitter:image:alt" content="Éfrem Maranhão Filho — efrem.io">
+
+<!-- Schema.org JSON-LD Structured Data -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Article", "LearningResource"],
+  "name": "How did a correction disappear?",
+  "headline": "How did a correction disappear?",
+  "description": "Git and GitHub for non-devs: the time machine that lets you make mistakes without fear, and the place where your project's context lives — whichever AI you use.",
+  "url": "https://efrem.io/ai/repository-as-memory/",
+  "mainEntityOfPage": "https://efrem.io/ai/repository-as-memory/",
+  "image": "https://efrem.io/assets/images/og-card.jpg?v=2",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "learningResourceType": "chapter",
+  
+  "position": 9,
+  
+  "datePublished": "2026-12-25T00:00:00+00:00",
+  "dateModified": "2026-12-25T00:00:00+00:00",
+  
+  "isPartOf": {
+    "@type": "LearningResource",
+    "name": "AI Without the Magic",
+    "url": "https://efrem.io/ai/"
+  },
+  
+  "creditText": "Content generated automatically and manually edited by Éfrem Maranhão Filho (@efremfilho), based on the training for students at FGV EPPG — Brasília.",
+  "author": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "alternateName": "efremfilho",
+    "url": "https://efrem.io",
+    "sameAs": [
+      "https://www.linkedin.com/in/efremfilho/",
+      "https://github.com/efremfilho"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Éfrem Maranhão Filho",
+    "url": "https://efrem.io"
+  },
+  "isBasedOn": {
+    "@type": "Course",
+    "name": "Treinamento para estudantes da FGV EPPG — Brasília",
+    "provider": {
+      "@type": "CollegeOrUniversity",
+      "name": "FGV EPPG — Escola de Políticas Públicas e Governo",
+      "url": "https://eppg.fgv.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "addressCountry": "BR"
+      }
+    }
+  }
+}
+</script>
+
+
+	
+	<!-- Fonts & CSS -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;750;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/style.css">
+	<link rel="stylesheet" href="/efrem-io-guia-audio/previa/assets/css/guia.css">
+	
+	<!-- RSS Feed -->
+	<link rel="alternate" type="application/atom+xml" title="Feed — efrem.io" href="https://efrem.io/feed.xml">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p style="margin:0;padding:.5rem 1rem;text-align:center;font-size:.85rem;background:#ffd666;color:#161a26">Preview for testing. The official page is <a style="color:#161a26" href="https://efrem.io/ai/">efrem.io/ai</a>.</p>
+	<main>
+		
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+		
+		
+		
+		
+		
+
+
+
+
+<nav class="site-nav" aria-label="AI Without the Magic">
+	<a href="/efrem-io-guia-audio/previa/ai/" class="nav-back">
+		<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+		AI Without the Magic
+	</a>
+	<div class="nav-right">
+		<a href="/efrem-io-guia-audio/previa/ia/repositorio-e-memoria/" class="chip" hreflang="pt-BR">🇧🇷 Ler em português</a>
+		
+<details class="g-feedback" data-feedback data-email="efrem+livro@tedulabs.com" data-subject="Feedback · AI Without the Magic · How did a correction disappear?" data-page-label="Page" data-text-label="Feedback" data-copied="Copied" data-copy-label="Copy" data-selection-label="Actions for the selected passage" data-title="How did a correction disappear?" data-guide="AI Without the Magic">
+	<summary class="chip">Feedback</summary>
+	<div class="g-feedback-panel">
+		<p>What helped, what was confusing, what is wrong? The message includes this page's address.</p>
+		<p class="g-feedback-tip">Tip: select a passage on the page to comment on it directly.</p>
+		<textarea rows="4" aria-label="Feedback" placeholder="Write here or straight in the email."></textarea>
+		<a class="g-feedback-send" href="mailto:efrem+livro@tedulabs.com?subject=Feedback%20%C2%B7%20AI%20Without%20the%20Magic%20%C2%B7%20How%20did%20a%20correction%20disappear%3F&amp;body=Page%3A%20https%3A%2F%2Fefrem.io%2Fai%2Frepository-as-memory%2F%0A%0AFeedback%3A%0A">Open in email</a>
+		<p class="g-feedback-alt">If your email app does not open, write to <span class="g-feedback-mail">efrem+livro@tedulabs.com</span> <button type="button" data-feedback-copy>Copy</button></p>
+	</div>
+</details>
+
+	</div>
+</nav>
+
+<div class="g-progressbar" aria-hidden="true"><span id="gReadBar"></span></div>
+
+<header class="post-header">
+	<div class="post-meta-row">
+		<span class="post-meta-item g-kicker">Act 2 &middot; How can we build together without losing what we learned?</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">Chapter 9 / 17</span>
+		<span class="post-meta-item">&middot;</span>
+		<span class="post-meta-item">20 min read</span>
+	</div>
+	<h1 class="post-title">How did a correction disappear?</h1>
+	<p class="g-concept-subtitle">Repositories, versions, and integration.</p>
+	<p class="page-subtitle">Git and GitHub for non-devs: the time machine that lets you make mistakes without fear, and the place where your project's context lives — whichever AI you use.</p>
+	<p class="g-chapter-piece"><span class="g-piece-icon" aria-hidden="true">🧩 </span>project piece: the repository with the decisions on record</p>
+
+	
+	<div class="g-media">
+		
+		
+<section class="g-audio" data-audio data-title="How did a correction disappear?" data-seconds="1236" aria-label="Listen to the chapter: How did a correction disappear?">
+	<div class="g-audio-head">
+		<strong>🎧 Listen to the chapter</strong>
+		<span class="g-audio-note">Read by a synthetic voice.</span>
+	</div>
+	<audio controls preload="none" src="https://tests.efrem.io/efrem-io-guia-audio/en/ai-without-the-magic-09.mp3"></audio>
+	<div class="g-audio-foot">
+		<a class="chip" href="https://tests.efrem.io/efrem-io-guia-audio/en/ai-without-the-magic-09.mp3" download>⬇ Download MP3 <small>9.9 MB</small></a>
+	</div>
+	<script type="application/json">[[0.0,"Chapter 9. How did a correction disappear?"],[124.2,"Does a project need code?"],[182.4,"What happens when the team builds separately and tries to combine things later?"],[253.9,"What is a repository, anyway?"],[369.9,"Why does this matter so much with AI?"],[469.2,"Where does a project’s memory live?"],[704.6,"What if the meeting became raw material?"],[736.7,"Does this book work that way too?"],[860.5,"What if the trendy tool changes tomorrow?"],[1067.3,"What is worth keeping from this round?"],[1101.5,"What about your project?"],[1135.9,"Take it to class"]]</script>
+</section>
+
+		
+	</div>
+	
+</header>
+
+<article class="post-content g-content" data-guia-ref="repo-memory">
+	<div class="g-lia">
+  <p><strong>Lia’s journey</strong> · scene 9</p>
+
+  <p>Last week before the October recess. A pair crosses the city, in the rain, to visit a student who changed schools in early September. Her mother shows them the transfer certificate: “I already told you people this.”</p>
+
+  <p>The script counted transfers only once. But that week’s list had come from Lia’s copy, made before the fix. And Caio had tidied up another part over the weekend, on his own computer. Both changes were right. They weren’t together.</p>
+
+  <p>“Then only one person touches it,” says Lia. “And when that person is in a meeting?” asks Bia. She, who in August didn’t want one more tool, was the one who proposed using the repository. She asked the agent to compare the copies; Caio read the differences and found the lost fix.</p>
+
+  <p>In the middle of all this, a message arrives from Iara: “the secretary asked why five absences and not four.” Lia looks everywhere. How to count was written down. Why wasn’t. Where do you keep something nobody can explain?</p>
+</div>
+
+<p>The first thing I recommend to anyone starting to build anything with AI — a product, an automation, a book, even a personal agent — isn’t an AI tool. It’s creating a repository. It’s the first step on the list in <a href="/efrem-io-guia-audio/previa/ai/what-is-ai/">chapter 1</a>, for when the first version is going to continue.</p>
+
+<p>So why does this chapter only arrive now? For Bia’s reason: at the start, it looks like just one more tool to learn. The team put it off, and the bill came in the rain, at the door of a family that had already reported the move.</p>
+
+<p>It sounds like advice from people who code to people who code. It isn’t. If <a href="/efrem-io-guia-audio/previa/ai/context/">chapter 2</a> said project decisions need to reach the window, this one answers the next question: <strong>where do you keep everything that needs to go back into the window tomorrow?</strong></p>
+
+<h2 id="does-a-project-need-code">Does a project need code?</h2>
+
+<p>I prefer turning the work into a GitHub project, even when the deliverable isn’t software. This book is one example. Scripts that coding agents execute almost always end up appearing, but the presence of code isn’t what makes the project worthwhile.</p>
+
+<p>What I want to keep is the path: decisions, alternatives we’ve tried, meeting notes, what remains open. I create <code class="language-plaintext highlighter-rouge">docs/</code> folders for that and use <code class="language-plaintext highlighter-rouge">AGENTS.md</code> to guide whoever will work there. If I switch agents tomorrow, I don’t want to start by telling the whole story again.</p>
+
+<p>Think of a book whose structure changed. The current version shows where each chapter ended up. The decision record explains why it moved, what was rejected, and what’s still being discussed. These are different kinds of memory, and I need both. Keeping only the latest version is like keeping the answer and losing the question.</p>
+
+<h2 id="what-happens-when-the-team-builds-separately-and-tries-to-combine-things-later">What happens when the team builds separately and tries to combine things later?</h2>
+
+<p>I’ve <a href="https://efrem.io/blog/en/processes-and-guardrails-for-product-builders-and-devs/">made that workaround myself</a>: a test environment for people building products, separate from development work. Then came the pain of modularizing and integrating what had been built. My conclusion in that account: we should have brought smaller changes into review in the development environment from the start.</p>
+
+<p>I was also trying automated code review. Sometimes it helped a lot; sometimes it didn’t even answer. I hadn’t reached a conclusion. Having a review tool hadn’t solved the review process. That’s why the repository appears here: to agree on how the work comes together, as well as where the files live.</p>
+
+<p>One part of that agreement no tool can settle: how the work was sliced. If the count, the queue order, and the visit text live in the same file, three people will bump into each other there every week. If each thing lives in its own part, Caio fixes the count while Bia changes the text, and merging becomes routine. It’s the same with agents: to work in parallel, each one needs a slice where it won’t collide with the others.</p>
+
+<h2 id="what-is-a-repository-anyway">What is a repository, anyway?</h2>
+
+<p><strong>Git</strong> is a system that <a href="https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository">records versions of the files you choose to track and save in its history</a>. It came out of the Linux community, led by Linus Torvalds — <a href="https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git">the story is short and good</a>. You know the version history of an online document? It’s that, for an entire project and with a lot more control.</p>
+
+<p><strong>GitHub</strong> is a website that hosts those versioned folders — the <strong>repositories</strong> — and adds what’s missing for working in a group: permissions, review, discussion.</p>
+
+<p>The minimum vocabulary:</p>
+
+<ul>
+  <li><strong>Commit</strong>: a saved version, with a description of what changed. One small project of mine has more than a hundred; each one is a point I can go back to.</li>
+  <li><strong>Branch</strong>: an offshoot, like a branch on a tree. A parallel timeline where you experiment without touching what’s working. It’s the image of timelines branching off, common in time-travel stories.</li>
+  <li><strong>Pull request (PR)</strong>: the request to join your branch back into the main line. “Look what I did. Can it go in?”</li>
+  <li><strong>Review</strong>: someone looks at the PR before approving it. On my team, I review what a teammate does and they review what I do — and an AI reviews us both.</li>
+  <li><strong>Merge</strong>: the approved branch joins the main line.</li>
+  <li><strong>Conflict</strong>: two changes to the same passage. Git doesn’t choose for you: it stops and asks. With copied spreadsheets, the last one to arrive wins, and nobody finds out.</li>
+  <li><strong>Rollback</strong>: something went wrong, so you recover an earlier version of the saved files. It doesn’t automatically undo what happened outside them.</li>
+</ul>
+
+<div class="g-lia g-lia-missao">
+  <p><strong>Provocation:</strong> play with the timeline. Then, in the repository anatomy, go looking: which file would hold the answer to “why five absences”?</p>
+</div>
+
+<div data-widget="git"></div>
+
+<h2 id="why-does-this-matter-so-much-with-ai">Why does this matter so much with AI?</h2>
+
+<p><strong>Because you can make mistakes without fear.</strong> An agent is going to touch your files. Sometimes it will do it badly. With the work saved in history, I can compare and recover versions. That helps fix files; it isn’t a button for undoing every consequence in the world. Without history, often all that remains is “I hope I have a copy.”</p>
+
+<p><strong>Because the agent handles the paperwork.</strong> I don’t create branches by hand. One of the projects I work on has more than a thousand, all created and managed by agents. My role is to say what I want and review what shows up in the pull request.</p>
+
+<p><strong>Because it works for teams.</strong> Working alone, almost everything works. Software’s usual problems show up when the second person joins: who changed what, which version counts, what to do when two changes clash. Humans and agents working on the same project need a place where nobody steps on anybody else’s work and every change goes through someone before it takes effect.</p>
+
+<p>At my job, today, it goes like this: we discuss the strategy and split it up using the cuts <a href="/efrem-io-guia-audio/previa/ai/who-looks-after-the-long-term/">chapter 10</a> explains. One person takes one domain or layer (for example, the sync rule in the database), another takes a different one (the review screen). Each person works on their own branch with their own agents, in separate files, so nobody steps on anyone else’s code. I review my teammate’s pull request; they review mine.</p>
+
+<p><strong>Because it’s your memory.</strong> This is the least obvious point and the most valuable.</p>
+
+<h2 id="where-does-a-projects-memory-live">Where does a project’s memory live?</h2>
+
+<p>In my <code class="language-plaintext highlighter-rouge">docs/</code> folders, I document decisions, paths already taken, and meeting notes. It’s what I don’t want to explain twice — to an AI or to a person. The structure below shows ways to separate this material; you can start with a few files and expand as needed.</p>
+
+<div data-widget="tabs" data-layout="tree" data-title="Anatomy of a repository that remembers things" data-sub="Explore the instructions, decisions, and records that help you resume the work.">
+
+  <h4 id="readmemd">README.md</h4>
+
+  <p>The front door. What the project is, who it’s for, how to run it. Written for a person who has never seen it before — which, conveniently, also describes any AI at the start of a conversation.</p>
+
+  <h4 id="agentsmd">AGENTS.md</h4>
+
+  <p>The standing instructions for agents: how the project is organized, which commands to use, what to <strong>never</strong> do, how to test before saying it’s done. <a href="https://agents.md/">AGENTS.md</a> is an open format — a “README for agents” — that compatible tools can read when they open the project. Some use a name of their own for this file; I keep both, so I’m not tied to one tool.</p>
+
+  <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># Rules for this project
+- Never commit directly to the main branch; open a PR.
+- Real client data doesn't go into tests. Use /fake-data.
+- Before saying you're done, run the tests and show the result.
+- Decisions already made are in docs/decisions. Read them before proposing anything.
+</code></pre></div>  </div>
+
+  <h4 id="docsdecisions">docs/decisions/</h4>
+
+  <p>One decision per file: what was proposed, what was chosen, and <strong>why</strong>. It keeps the agent from reopening, every week, a discussion the team already closed — and helps a new person understand how we got here.</p>
+
+  <h4 id="docsmeetings">docs/meetings/</h4>
+
+  <p>What was discussed, what was decided, and what remains open. A conversation may contain ten suggestions and one decision; the notes need to make the difference visible.</p>
+
+  <h4 id="docsrules">docs/rules/</h4>
+
+  <p>The business rules, in writing. My favorite way to produce them: I record the meeting, take the transcript, and ask “create a document with the rules we defined in this conversation.” Then someone who was in the meeting reviews it.</p>
+
+  <h4 id="docshandoffs">docs/handoffs/</h4>
+
+  <p>Handoff notes: where I stopped, what’s left, what was half-done. Written at the end of a work session. The next day — or three weeks later — the agent starts by reading the latest handoff and picks up where it left off.</p>
+
+  <h4 id="docsrunbooks">docs/runbooks/</h4>
+
+  <p>The step-by-step guides and scripts for tasks that repeat: publishing a release, generating the monthly report, registering a new client. It’s the deterministic part from <a href="/efrem-io-guia-audio/previa/ai/ask-for-the-script/">chapter 8</a>, kept where everyone can find it.</p>
+
+  <h4 id="docsmistakes">docs/mistakes/</h4>
+
+  <p>What has already gone wrong and shouldn’t happen again. “We tried it this way, it broke because of that, the right path is this other one.” It’s recorded experience to guide the next session, without retraining the model.</p>
+
+</div>
+
+<p>Who writes these documents? Most of the time, the AI itself, at my request: <em>“generate the documentation for what we learned in this session.”</em> I read it, fix it, and commit.</p>
+
+<p>In my longer-running projects, two things inside that structure are worth their weight in gold:</p>
+
+<ul>
+  <li><strong>Invariants that must not be undone (the project’s scars):</strong> at the top of <code class="language-plaintext highlighter-rouge">AGENTS.md</code>, I list the rules born from real incidents — those silent bugs where the system kept answering, only with the wrong number. A fresh agent looks at a safeguard like that, thinks it’s redundant code, and tries to “clean it up,” bringing the bug right back. That’s why the warning at the top is explicit: <em>if a rule in this section looks redundant or overengineered, stop and ask before touching it</em>.</li>
+  <li><strong>The audit script that only grows:</strong> every time we catch an error by checking by hand, that check becomes a new rule in the project’s audit script. No old check is removed; each incident adds a new verification. This very guide has its own (<code class="language-plaintext highlighter-rouge">conferir.py</code>, in the <code class="language-plaintext highlighter-rouge">_tools/guia/</code> folder), which checks parity between Portuguese and English, the format of Lia’s logbooks, and broken links before anything goes live.</li>
+</ul>
+
+<h2 id="what-if-the-meeting-became-raw-material">What if the meeting became raw material?</h2>
+
+<p>The simplest case and maybe the most useful: I record meetings (with everyone’s knowledge), take the transcript, and use it as raw material. “Create a document with the rules we defined.” “List the decisions and who got what.” “What was left open?” I described the method in <a href="https://efrem.io/blog/en/recording-calls-to-think-with-claude/">this post</a>.</p>
+
+<p>This guide, by the way, was born that way: from recordings of my classes and from an hour-and-a-half conversation in which I showed a friend how I work.</p>
+
+<h2 id="does-this-book-work-that-way-too">Does this book work that way too?</h2>
+
+<p>Yes. The <a href="https://github.com/efremfilho/efrem.io">project for this site and guide</a> keeps text, working rules, sources, and tools in one place. You don’t need to be building an app for that to make sense.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Where</th>
+      <th>What it does in this project</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">AGENTS.md</code></td>
+      <td>Records the audience, voice, editorial rules, and what to check before considering a change finished.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">_guia/</code></td>
+      <td>Keeps the Portuguese and English chapters; these generate the pages and the book version.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">_tools/guia/</code></td>
+      <td>Keeps scripts that assemble references, check the guide, test experiments, and help generate the site and PDF.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">temp/</code></td>
+      <td>Holds local, private preparation material such as transcripts and drafts; it stays out of the published repository and site.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The <code class="language-plaintext highlighter-rouge">docs/</code> structure above is an example of organization, not a recipe of required folders. Here, some working material lives in <code class="language-plaintext highlighter-rouge">temp/</code>. <strong>Being in the project folder doesn’t mean being published.</strong> This project’s rules make the distinction explicit; the folder name alone doesn’t do that.</p>
+
+<p>One concrete editorial decision: Portuguese first, English as its mirror. That’s in the instructions instead of depending on me remembering to repeat it with each request. Another: references are generated from a shared source list. The agent can work on the text and run the checking scripts in the same project. It’s development in service of a book. The text is born in conversation too: I keep talking, and the agent helps me define what to write, almost like a biographer (<a href="/efrem-io-guia-audio/previa/ai/context/">chapter 2</a>).</p>
+
+<p>And there’s an important limit: a stored document isn’t necessarily a read document. The agent needs to locate the relevant record and bring it into the task. The repository preserves the path; context puts the necessary part of that path on the desk.</p>
+
+<h2 id="what-if-the-trendy-tool-changes-tomorrow">What if the trendy tool changes tomorrow?</h2>
+
+<p>Because the knowledge lives in plain text files, in a repository that’s mine, <strong>I can switch AIs whenever I want</strong>. I test several, and switching costs me a few hours of awkwardness: any of them opens the project, reads the same files, and carries on with the work. That doesn’t mean switching all the time (<a href="/efrem-io-guia-audio/previa/ai/physical-cost/">chapter 13</a>). The freedom is in being able to leave, not in leaving every week.</p>
+
+<p>For me, models have become a <em>commodity</em> — <a href="https://efrem.io/blog/en/agentkit-wont-kill-the-ipaas/">I was already saying so a while back</a>, comparing it with what happened to the cloud: the difference between the best ones is more a matter of taste than of capability. When I decided to <a href="https://efrem.io/blog/en/coding-agents-are-becoming-a-commodity/">put that switch to the test for a few months</a>, stepping away from my main tool to try two competitors — including one I used to hate —, I saw that <strong>coding agents themselves</strong> are heading the same way. What made the move work was standardizing standing instructions in <code class="language-plaintext highlighter-rouge">AGENTS.md</code>, recording decisions and learnings in the <code class="language-plaintext highlighter-rouge">docs/</code> folder, and adapting to each tool’s command line and web environment. What isn’t a commodity is your project’s context — and that shouldn’t live inside a vendor’s account, or inside a specific agent framework. If the trendy tool changes tomorrow, you plug the next one into the same repository.</p>
+
+<p>The same goes for people. Someone new joined the team? Give them access to the repository. The decisions, the rules, and the history are already there.</p>
+
+<div class="g-box g-mine">
+  <p><strong>Where to start:</strong> create a GitHub account, then an <strong>organization</strong> for your company or project (separate from your personal profile), and inside it a <strong>private</strong> repository. Ask your AI assistant to create the structure above. Start today — it’s much easier to document from the beginning than to reconstruct later.</p>
+</div>
+
+<figure class="g-peca">
+<div class="g-peca-title">Drawing of the round <span>Three copies, two fixes, no common place</span></div>
+<div class="gp-cols n3">
+<div class="gp-box bad"><span class="gp-k">Lia's copy</span><p>transfers counted twice<br />broken dates</p><p class="gp-hand">this week's list came from here</p></div>
+<div class="gp-box"><span class="gp-k">Bia's copy</span><p><strong>transfers counted once</strong><br />broken dates</p></div>
+<div class="gp-box"><span class="gp-k">Caio's copy</span><p>transfers counted twice<br /><strong>dates fixed</strong></p></div>
+</div>
+<p class="gp-down">↓ compare, merge, and review ↓</p>
+<div class="gp-box ok"><span class="gp-k">Repository</span><p><strong>transfers counted once · dates fixed</strong><br />who changed it, when, and why, on every line</p><p class="gp-hand">why five absences? we don't know; we inherited it</p></div>
+<figcaption>Each fix was right. What was missing was a place for the two to meet before the list went out into the field.</figcaption>
+</figure>
+
+<div class="g-lia g-lia-diario">
+  <p><strong>Lia’s logbook</strong></p>
+
+  <ul>
+    <li><strong>Where we were:</strong> the assistant gave two numbers for the same list. The team replaced the question with a script that has ten test cases, and settled that it counts people, at their current school. The correction arrived after the secretary’s meeting.</li>
+    <li><strong>In dispute:</strong> centralizing avoids collisions and creates waiting; splitting speeds the work up and means agreeing on how the parts meet. And where do the reasons live?</li>
+    <li><strong>Paths on the table:</strong>
+      <ul>
+        <li><em>Lia:</em> one person keeps the version that goes out into the field. It’s simple to coordinate, but everything depends on her.</li>
+        <li><em>Caio:</em> each person looks after their part, and the parts come together every Friday. It gives autonomy, but Monday’s mistake only shows up on Friday.</li>
+        <li><em>Bia:</em> one repository, with proposed changes and review by someone else. You can compare and go back, but the team has to learn the routine she herself had put off.</li>
+      </ul>
+    </li>
+    <li><strong>What the team did, for now:</strong> Bia’s proposal. Script, test cases, instruction page, and decisions went into the repository. About the five absences, they wrote: “we don’t know; we inherited it.” The history starts there, with that gap.</li>
+    <li><strong>Balance of the round:</strong> the repository is ready. It cost 2 visits: the one that went to the wrong home and the one that didn’t happen because of it.</li>
+  </ul>
+</div>
+
+<div class="g-box g-key g-concepts">
+
+  <h2 id="what-is-worth-keeping-from-this-round">What is worth keeping from this round?</h2>
+
+  <ul>
+    <li><strong>Repository:</strong> brings together a project’s files, even when the delivery is not code.</li>
+    <li><strong>Version and review:</strong> record changes and help compare and combine work. Recovering a file does not undo an external action.</li>
+    <li><strong>Memory:</strong> decisions, reasons, and uncertainties need to be recorded and read; history alone does not explain every why.</li>
+  </ul>
+
+  <p>What is the difference between being able to recover a version and being able to explain why it was chosen?</p>
+
+</div>
+
+<div class="g-project">
+
+  <h2 id="what-about-your-project">What about your project?</h2>
+
+  <p><strong>This week’s twist:</strong> two correct changes, made at the same time, in parts that touch each other.</p>
+
+  <p>Put the project in a repository, if it isn’t in one yet; a project without code will do. Ask two agents for two changes in parallel, each on its own copy, and merge. Did they collide? Where? Would another cut between the parts have avoided it?</p>
+
+  <p>Record the decision that came out of it, with the reason. A month from now, someone will ask “why is it like this?” Is the answer in a file, or in you?</p>
+
+</div>
+
+<details class="g-aula">
+  <summary>Take it to class</summary>
+
+  <h4 id="with-ai-40-min-three-agents-one-project">With AI (40 min): three agents, one project</h4>
+
+  <p>Each group puts the project in a private repository, with a <code class="language-plaintext highlighter-rouge">README.md</code> and a ten-line <code class="language-plaintext highlighter-rouge">AGENTS.md</code>. Choose three changes that touch each other and split them among three people, each with their own agent, at the same time. Merge. Count how many changes collided, how many vanished, and how many nobody can say whether they went in. Do it again with another cut between the parts. Did it get better?</p>
+
+  <h4 id="stop-10-min-who-read-it-before-merging">Stop (10 min): who read it before merging?</h4>
+
+  <p>How many lines did the agent change, and how many did somebody read? At what point did you start trusting: at the reading, at the test, or at the tiredness?</p>
+
+  <h4 id="defend-25-min-someone-changes-groups">Defend (25 min): someone changes groups</h4>
+
+  <p><strong>The twist:</strong> one of the three people switches groups now. Those who stay explain that person’s change using only what is written. Whoever arrives hears the new project told by the repository, with nobody filling in, and says what they didn’t understand. What had to be said out loud?</p>
+
+  <h4 id="discussion-questions">Discussion questions</h4>
+
+  <ul>
+    <li>What, in your work, exists today only in someone’s head or in a chat history?</li>
+    <li>If the AI tool you use shut down tomorrow, what would you lose?</li>
+    <li>An agent makes more changes in one night than the team reads in a week. Who sets the pace?</li>
+    <li>“We don’t know; we inherited it.” Is that a good recorded decision or an excuse?</li>
+  </ul>
+
+</details>
+
+<div class="g-fontes">
+
+  <h4 id="notes">Notes</h4>
+
+  <p>The preference for creating GitHub projects even when the deliverable is not code, using AGENTS.md and docs/ folders for decisions, paths taken, and meeting notes, is the author’s account. The website and book case describes the repository structure: README.md, AGENTS.md, chapters, tools, and exclusion rules in .gitignore and _config.yml. The temp/ folder is local and private; its contents are not reproduced in this example. Git preserves recorded history for tracked files, not an automatic copy of everything in the working folder (Chacon &amp; Straub, 2014, Section 2.2).</p>
+
+  <h4 id="references">References</h4>
+
+  <ul>
+    <li><em>AGENTS.md</em>. (n.d.). <a href="https://agents.md/">https://agents.md/</a></li>
+    <li>Chacon, S., &amp; Straub, B. (2014). A short history of Git. In <em>Pro Git</em> (2nd ed.). Apress. <a href="https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git">https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git</a></li>
+    <li>Chacon, S., &amp; Straub, B. (2014). Recording changes to the repository. In <em>Pro Git</em> (2nd ed., Section 2.2). Apress. <a href="https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository">https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository</a></li>
+    <li>Maranhão Filho, É. (2025, October 7). <em>AgentKit won’t kill the iPaaS</em>. efrem.io. <a href="https://efrem.io/blog/en/agentkit-wont-kill-the-ipaas/">https://efrem.io/blog/en/agentkit-wont-kill-the-ipaas/</a></li>
+    <li>Maranhão Filho, É. (2026, August 18). <em>Recording calls to think things through with Claude</em>. efrem.io. <a href="https://efrem.io/blog/en/recording-calls-to-think-with-claude/">https://efrem.io/blog/en/recording-calls-to-think-with-claude/</a></li>
+    <li>Maranhão Filho, É. (2026, July 28). <em>Processes and guardrails for product builders and devs working together</em>. efrem.io. <a href="https://efrem.io/blog/en/processes-and-guardrails-for-product-builders-and-devs/">https://efrem.io/blog/en/processes-and-guardrails-for-product-builders-and-devs/</a></li>
+    <li>Maranhão Filho, É. (2026, November 17). <em>Coding agents are becoming a commodity</em>. efrem.io. <a href="https://efrem.io/blog/en/coding-agents-are-becoming-a-commodity/">https://efrem.io/blog/en/coding-agents-are-becoming-a-commodity/</a></li>
+    <li>Maranhão Filho, É. (n.d.). <em>efrem.io</em> [Repository for the website and AI Without the Magic guide]. GitHub. <a href="https://github.com/efremfilho/efrem.io">https://github.com/efremfilho/efrem.io</a></li>
+  </ul>
+
+</div>
+
+	
+</article>
+
+<footer class="post-footer">
+	<div class="post-nav-links">
+		
+		<a href="/efrem-io-guia-audio/previa/ai/ask-for-the-script/" class="post-nav-card">
+			<div class="post-nav-label">&larr; Previous chapter</div>
+			<div class="post-nav-title">8. Why did the same list produce two numbers?</div>
+		</a>
+		
+		
+		<a href="/efrem-io-guia-audio/previa/ai/who-looks-after-the-long-term/" class="post-nav-card" style="text-align: right;">
+			<div class="post-nav-label">Next chapter &rarr;</div>
+			<div class="post-nav-title">10. Who looks after the long term?</div>
+		</a>
+		
+	</div>
+	
+	<p class="muted small g-updated">Updated on 
+
+
+
+  December
+   25, 2026
+</p>
+	
+	
+<p class="g-credit">
+	
+	Content generated automatically and manually edited by
+	<a href="https://www.linkedin.com/in/efremfilho/" rel="author me noopener" target="_blank">@efremfilho</a>,
+	based on the training for students at
+	<a href="https://eppg.fgv.br/?ref=efremio" rel="noopener" target="_blank">FGV EPPG</a> &mdash; Bras&iacute;lia.
+	
+</p>
+
+</footer>
+
+<script src="/efrem-io-guia-audio/previa/assets/js/guia.js" defer></script>
+
+		
+		<footer>
+			<span>&copy; 2026 &Eacute;frem Maranh&atilde;o Filho &middot; Brazil</span>
+			<span><a href="https://efrem.io/feed.xml" title="Atom/RSS Feed">RSS</a> &middot; <a href="https://github.com/efremfilho" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://www.linkedin.com/in/efremfilho/" target="_blank" rel="noopener">LinkedIn</a></span>
+		</footer>
+	</main>
+</body>
+</html>
