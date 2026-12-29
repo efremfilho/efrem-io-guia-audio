@@ -70,6 +70,25 @@
 .g-audio-speeds > span { margin-right: .3rem; color: var(--muted); font-size: .82rem; }
 .g-audio-speeds button { min-width: 2.9rem; min-height: 2.1rem; padding: .2rem .5rem; border: 1px solid var(--border); border-radius: 999px; background: transparent; font-size: .82rem; font-variant-numeric: tabular-nums; }
 .g-audio-speeds button[aria-pressed="true"] { border-color: var(--accent); background: var(--g-tint); font-weight: 700; }
+.g-audio-along { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .8rem; margin: .1rem 0 .6rem; }
+.g-audio-follow { min-height: 2.1rem; padding: .2rem .8rem; border: 1px solid var(--border); border-radius: 999px; background: transparent; font-size: .82rem !important; }
+.g-audio-follow::before { content: "○ "; }
+.g-audio-follow[aria-pressed="true"] { border-color: var(--accent); background: var(--g-tint); }
+.g-audio-follow[aria-pressed="true"]::before { content: "● "; color: var(--accent); }
+/* o trecho e a frase que o áudio está lendo */
+.g-lendo { border-radius: .35rem; background: var(--g-tint); box-shadow: 0 0 0 .4rem var(--g-tint); }
+tr.g-lendo { box-shadow: none; }
+figure.g-lendo, .gw.g-lendo { box-shadow: 0 0 0 3px var(--accent); }
+::highlight(g-frase) { background-color: rgba(141, 162, 255, .38); }
+.g-mini { position: fixed; inset: auto 0 0 0; z-index: 30; display: grid; justify-items: center; gap: .5rem; padding: .5rem .6rem calc(.6rem + env(safe-area-inset-bottom)); pointer-events: none; }
+.g-mini[hidden], .g-mini [hidden] { display: none; }
+.g-mini button { font: inherit; color: var(--text); cursor: pointer; }
+.g-mini button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.g-mini-bar { display: flex; align-items: center; gap: .5rem; padding: .4rem .5rem; border: 1px solid var(--border-focus); border-radius: 999px; background: var(--bg); box-shadow: 0 8px 24px rgba(0, 0, 0, .3); pointer-events: auto; }
+.g-mini-back { padding: .55rem 1rem; border: 0; border-radius: 999px; background: var(--accent); color: var(--bg) !important; font-size: .88rem !important; font-weight: 650 !important; box-shadow: 0 6px 18px rgba(0, 0, 0, .3); pointer-events: auto; }
+.g-mini-shut { border: 0 !important; font-size: 1.3rem !important; }
+@media (prefers-color-scheme: light) { ::highlight(g-frase) { background-color: rgba(52, 71, 199, .2); } }
+@media print { .g-mini { display: none !important; } .g-lendo { background: none; box-shadow: none; } }
 .g-audio-foot { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .6rem 1rem; margin-top: .7rem; }
 .g-audio-foot .chip small { color: var(--muted); }
 .g-audio-parts { flex: 1 1 18rem; font-size: .88rem; }

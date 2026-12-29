@@ -2442,19 +2442,149 @@
 		const target = id && document.getElementById(id);
 		if (target && target.hasAttribute('data-widget')) requestAnimationFrame(() => target.scrollIntoView());
 	}
+	/* ---------- Leitura acompanhada: o trecho e a frase que o áudio está lendo ---------- */
+	// Cada trecho do áudio é ligado ao texto pelo começo dele (sem acento nem pontuação), e não pela posição na página:
+	// se o capítulo mudar, só o que mudou deixa de ser marcado. Os tempos vêm de sincronia/, no repositório dos áudios,
+	// e foram calculados com estas mesmas funções (window.guiaLeitura): mudou aqui, refaça lá.
+	const ATOM = 'figure, tr, pre, [data-widget]:not([data-widget="tabs"])';
+	const readBlocks = (scope) => Array.from(scope.querySelectorAll('h1, h2, h3, h4, h5, p, li, dt, dd, summary, .gw-panel-title, .g-cs-step > *, .g-cs-col > strong, .g-board-card > strong, ' + ATOM))
+		.filter((e) => !e.closest('.g-audio, .g-fontes, .g-print-note, .gw-head, .post-footer, nav') && !e.parentElement.closest(ATOM));
+	const readKey = (e) => (e.dataset.anchor ? '#' + e.dataset.anchor : e.textContent.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '').slice(0, 40));
+	function readTexts(e) {
+		const walk = document.createTreeWalker(e, NodeFilter.SHOW_TEXT), out = [];
+		let n, at = 0;
+		while ((n = walk.nextNode())) { out.push({ n, at }); at += n.data.length; }
+		return out;
+	}
+	// começo e fim de cada frase, em caracteres do texto do bloco
+	function readSentences(e) {
+		if (e.matches(ATOM)) return [];
+		const x = readTexts(e).map((t) => t.n.data).join(''), out = [], end = /[.!?…]["”’)\]]*\s+(?=["“‘(]?[A-ZÀ-Ý0-9])/g;
+		let from = x.search(/\S/), m;
+		if (from < 0) return [];
+		while ((m = end.exec(x))) { if (m.index - from < 12) continue; out.push([from, m.index + m[0].trimEnd().length]); from = end.lastIndex; }
+		const last = x.trimEnd().length; if (last > from) out.push([from, last]);
+		return out;
+	}
+	window.guiaLeitura = { blocks: readBlocks, key: readKey, sentences: readSentences, atom: ATOM };
+
+	function follower(box, audio, scope, seek) {
+		const t = L({
+			pt: { on: 'Acompanhar o texto', tip: 'Com o áudio tocando, escolha uma frase no texto para ouvir a partir dela.', back: 'Voltar à leitura' },
+			en: { on: 'Follow along', tip: 'While it plays, pick a sentence in the text to listen from there.', back: 'Back to the reading' }
+		});
+		let map = null, wanted = false, mine = false, at = -1, line = -1, on = store.get('audio:follow', true) !== false, away = false;
+		const toggle = h('button', { type: 'button', class: 'g-audio-follow', text: t.on, onclick: () => { on = !on; store.set('audio:follow', on); away = false; show(); paint(true); } });
+		const tip = h('span', { class: 'g-audio-note', text: t.tip });
+		const back = h('button', { type: 'button', class: 'g-mini-back', text: '⌖ ' + t.back, hidden: true, onclick: () => { away = false; show(); paint(true); reveal(true); } });
+		const show = () => { toggle.setAttribute('aria-pressed', String(on)); tip.hidden = !on; back.hidden = !(on && away); if (along.change) along.change(); };
+		const along = { row: h('div', { class: 'g-audio-along' }, [toggle, tip]), back, change: null, hold: false, away: () => on && away, resume: () => { along.hold = false; away = false; show(); paint(true); } };
+		const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+		const marks = window.CSS && CSS.highlights && typeof window.Highlight === 'function' ? CSS.highlights : null;
+
+		function load() {
+			if (wanted) return;
+			wanted = true;
+			fetch(box.dataset.sync).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+				// no livro, o fechamento do ato fica logo depois do capítulo
+				const end = scope.nextElementSibling, list = readBlocks(scope).concat(end && end.matches('.b-act-close') ? readBlocks(end) : []), keys = list.map(readKey);
+				let from = 0;
+				map = [];
+				d.forEach((p) => {
+					const k = p[1] ? keys.findIndex((x, i) => i >= from && x.startsWith(p[1])) : -1;
+					if (k >= 0) from = k + 1;
+					const el = k >= 0 ? list[k] : null;
+					// na tela, o título da aba é o botão dela
+					map.push({ t: p[0], el: el && el.matches('.gw-panel-title') ? tabOf(el) : el, more: p[2] || [], cut: null });
+				});
+				paint(true);
+			}).catch(() => { toggle.hidden = tip.hidden = true; });
+		}
+		const cuts = (p) => { if (!p.cut) { p.cut = readSentences(p.el); if (p.cut.length !== p.more.length + 1) p.cut = []; } return p.cut; };
+		function range(p, k) {
+			const c = cuts(p)[k];
+			if (!c) return null;
+			const r = document.createRange(), spot = (x, tail) => { const all = readTexts(p.el), n = all.filter((y) => (tail ? y.at < x : y.at <= x)).pop() || all[0]; return [n.n, Math.min(n.n.data.length, x - n.at)]; };
+			r.setStart(...spot(c[0])); r.setEnd(...spot(c[1], true));
+			return r;
+		}
+		function clear() {
+			if (at >= 0 && map[at].el) map[at].el.classList.remove('g-lendo');
+			if (marks) marks.delete('g-frase');
+			at = line = -1;
+		}
+		// o trecho pode estar numa aba ou num quadro fechado
+		const tabOf = (el) => { const pn = el.closest('.gw-panel'); return pn && pn.closest('.gw-tabs-wrap').querySelector('.gw-tabs').children[Array.from(pn.parentElement.children).indexOf(pn)]; };
+		function open(el) {
+			for (let d = el.closest('details'); d; d = d.parentElement.closest('details')) d.open = true;
+			if (el.closest('.gw-panel[hidden]') || (el.matches('.gw-btn') && !el.classList.contains('active'))) (tabOf(el) || el).click();
+		}
+		function reveal(force) {
+			if (at < 0 || !map[at].el) return;
+			open(map[at].el);
+			const r = (range(map[at], line) || map[at].el).getBoundingClientRect(), H = window.innerHeight;
+			if (!force && r.top > 70 && r.bottom < H - 130) return;
+			window.scrollTo({ top: window.scrollY + r.top - H * 0.28, behavior: calm.matches ? 'auto' : 'smooth' });
+		}
+		function paint(force) {
+			if (!map || !mine) return;
+			if (!on) { clear(); return; }
+			const x = audio.currentTime + 0.1;
+			let i = map.length - 1; while (i > 0 && map[i].t > x) i--;
+			const p = map[i]; let k = 0; while (k < p.more.length && p.t + p.more[k] <= x) k++;
+			if (!force && i === at && k === line) return;
+			// rolou só um pouco, e a frase que acabou ainda está na tela: continua acompanhando
+			if (away && at >= 0 && map[at].el) { const b = (range(map[at], line) || map[at].el).getBoundingClientRect(); if (b.height && b.bottom > 0 && b.top < window.innerHeight) { away = false; show(); } }
+			if (i !== at) { clear(); if (p.el) p.el.classList.add('g-lendo'); }
+			at = i; line = k;
+			if (marks && p.el) { const r = p.more.length ? range(p, k) : null; if (r) marks.set('g-frase', new window.Highlight(r)); else marks.delete('g-frase'); }
+			if (!audio.paused && !away && !along.hold) reveal(false);
+		}
+		// quem rola a página está lendo outra coisa: para de puxar de volta e oferece o caminho
+		const leave = (e) => { if (e.target.closest && e.target.closest('.g-audio, .g-mini')) return; if (on && map && !audio.paused && !away) { away = true; show(); } };
+		window.addEventListener('wheel', leave, { passive: true });
+		window.addEventListener('touchmove', leave, { passive: true });
+		window.addEventListener('keydown', (e) => { if (['PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown'].includes(e.key) && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) leave(e); });
+		scope.addEventListener('click', (e) => {
+			if (!on || !map || audio.paused || e.target.closest('a, button, input, select, textarea, label, summary, .g-audio, ' + ATOM.split(', ').pop())) return;
+			if (String(window.getSelection())) return;
+			let p = null;
+			for (let el = e.target; el && !p && el !== scope; el = el.parentElement) p = map.find((y) => y.el === el);
+			if (!p) return;
+			let k = 0;
+			for (let j = 1; j <= p.more.length; j++) {
+				const r = range(p, j);
+				if (!r) break;
+				const a = r.getClientRects()[0];
+				if (a && (e.clientY > a.bottom || (e.clientY >= a.top && e.clientX >= a.left))) k = j;
+			}
+			away = false; show();
+			seek(p.t + (k ? p.more[k - 1] : 0));
+		});
+		audio.addEventListener('play', () => { mine = true; load(); away = false; show(); paint(true); });
+		document.addEventListener('play', (e) => { if (e.target !== audio && mine) { mine = false; if (map) clear(); } }, true);
+		audio.addEventListener('timeupdate', () => paint(false));
+		audio.addEventListener('seeked', () => paint(true));
+		audio.addEventListener('ended', () => { if (map) clear(); });
+		show();
+		return along;
+	}
+
 	/* ---------- Tocador: velocidade, partes do capítulo, tela de bloqueio ---------- */
 	const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.5];
 	function player(box) {
 		const audio = box.querySelector('audio');
 		if (!audio) return;
 		const t = L({
-			pt: { play: 'Tocar', pause: 'Pausar', back: 'Voltar 15 segundos', fwd: 'Avançar 30 segundos', pos: 'Posição no áudio', speed: 'Velocidade', parts: (n) => `Partes do capítulo (${n})`, now: 'Agora:', resume: (x) => `Você parou em ${x}. O botão continua dali.`, left: (x) => `faltam ${x}`, saving: 'Baixando…', artist: 'Éfrem Maranhão Filho', album: 'IA sem mágica', of: 'de' },
-			en: { play: 'Play', pause: 'Pause', back: 'Back 15 seconds', fwd: 'Forward 30 seconds', pos: 'Position in the audio', speed: 'Speed', parts: (n) => `Parts of the chapter (${n})`, now: 'Now:', resume: (x) => `You stopped at ${x}. The button picks up from there.`, left: (x) => `${x} left`, saving: 'Downloading…', artist: 'Éfrem Maranhão Filho', album: 'AI Without the Magic', of: 'of' }
+			pt: { play: 'Tocar', pause: 'Pausar', back: 'Voltar 15 segundos', fwd: 'Avançar 30 segundos', pos: 'Posição no áudio', speed: 'Velocidade', shut: 'Pausar e fechar', parts: (n) => `Partes do capítulo (${n})`, now: 'Agora:', resume: (x) => `Você parou em ${x}. O botão continua dali.`, left: (x) => `faltam ${x}`, saving: 'Baixando…', artist: 'Éfrem Maranhão Filho', album: 'IA sem mágica', of: 'de' },
+			en: { play: 'Play', pause: 'Pause', back: 'Back 15 seconds', fwd: 'Forward 30 seconds', pos: 'Position in the audio', speed: 'Speed', shut: 'Pause and close', parts: (n) => `Parts of the chapter (${n})`, now: 'Now:', resume: (x) => `You stopped at ${x}. The button picks up from there.`, left: (x) => `${x} left`, saving: 'Downloading…', artist: 'Éfrem Maranhão Filho', album: 'AI Without the Magic', of: 'of' }
 		});
 		const data = box.querySelector('script[type="application/json"]');
 		let parts = [];
 		try { parts = JSON.parse(data.textContent) || []; } catch (e) { /* sem partes, o tocador funciona igual */ }
-		const key = 'audio:' + location.pathname;
+		// no livro, cada capítulo tem o seu tocador; a posição é a mesma da página do capítulo
+		const chapter = box.closest('[data-chapter-url]'), scope = chapter || document.querySelector('main') || document.body;
+		const key = 'audio:' + (chapter ? chapter.dataset.chapterUrl : location.pathname);
 		const clock = (x) => { x = Math.max(0, Math.round(x)); const H = Math.floor(x / 3600), m = Math.floor(x / 60) % 60, s2 = String(x % 60).padStart(2, '0'); return H ? `${H}:${String(m).padStart(2, '0')}:${s2}` : `${m}:${s2}`; };
 		const total = () => (isFinite(audio.duration) && audio.duration > 0 ? audio.duration : Number(box.dataset.seconds) || 0);
 		let speed = Number(store.get('audio:speed', 1)); if (!SPEEDS.includes(speed)) speed = 1;
@@ -2483,7 +2613,7 @@
 		}
 		const partAt = (x) => { let k = -1; parts.forEach((p, i) => { if (p[0] <= x + 0.5) k = i; }); return k; };
 		// a parte que está tocando vira um link para o mesmo título no texto
-		const anchor = (title) => { const c = (x) => x.replace(/\s+/g, ' ').trim().replace(/\.$/, ''); const hd = Array.from(document.querySelectorAll('.g-content h2[id]')).find((x) => c(x.textContent) === c(title)); return hd ? '#' + hd.id : null; };
+		const anchor = (title) => { const c = (x) => x.replace(/\s+/g, ' ').trim().replace(/\.$/, ''); const hd = Array.from(scope.querySelectorAll('.g-content h2[id]')).find((x) => c(x.textContent) === c(title)); return hd ? '#' + hd.id : null; };
 		let shown = -2;
 		function paint() {
 			const x = here(), T = total(), k = partAt(x);
@@ -2514,6 +2644,26 @@
 			set('seekbackward', (d) => seek(here() - (d.seekOffset || 15))); set('seekforward', (d) => seek(here() + (d.seekOffset || 30)));
 			set('seekto', (d) => seek(d.seekTime)); set('previoustrack', () => jump(-1)); set('nexttrack', () => jump(1));
 		}
+		// barra pequena no pé da tela, quando o áudio toca e o tocador ficou para cima
+		function mini(follow) {
+			if (!('IntersectionObserver' in window)) return;
+			let seen = true, used = false;
+			const go = h('button', { type: 'button', class: 'g-audio-play', onclick: () => play.click() });
+			const less = h('button', { type: 'button', class: 'g-audio-jump', text: '−15', onclick: () => seek(here() - 15) }); label(less, t.back);
+			const more = h('button', { type: 'button', class: 'g-audio-jump', text: '+30', onclick: () => seek(here() + 30) }); label(more, t.fwd);
+			const rate = h('button', { type: 'button', class: 'g-audio-jump', onclick: () => { const c = [1, 1.25, 1.5, 1.75, 2]; setSpeed(c[(c.indexOf(speed) + 1) % c.length]); } });
+			const shut = h('button', { type: 'button', class: 'g-audio-jump g-mini-shut', text: '×', onclick: () => { audio.pause(); used = false; place(); } }); label(shut, t.shut);
+			const bar = h('div', { class: 'g-mini', role: 'region', 'aria-label': box.dataset.title, hidden: true }, [follow && follow.back, h('div', { class: 'g-mini-bar' }, [go, less, more, rate, shut])].filter(Boolean));
+			const place = () => { bar.hidden = !(used && (!seen || (follow && follow.away()))); };
+			if (follow) follow.change = place;
+			const sync = () => { go.textContent = audio.paused ? '▶' : '❚❚'; label(go, audio.paused ? t.play : t.pause); rate.textContent = fmt(speed, speed % 1 ? (speed * 10 % 1 ? 2 : 1) : 0) + '×'; label(rate, t.speed + ': ' + rate.textContent); };
+			document.body.appendChild(bar);
+			new IntersectionObserver((e) => { seen = e[e.length - 1].isIntersecting; place(); }).observe(box);
+			audio.addEventListener('play', () => { used = true; place(); sync(); });
+			['pause', 'ratechange', 'loadedmetadata'].forEach((n) => audio.addEventListener(n, sync));
+			document.addEventListener('play', (e) => { if (e.target !== audio) { used = false; place(); } }, true);
+			sync();
+		}
 		range.addEventListener('input', () => seek(Number(range.value)));
 		audio.addEventListener('loadedmetadata', () => { if (wait) { audio.currentTime = wait; wait = 0; } audio.playbackRate = speed; paint(); });
 		audio.addEventListener('play', () => { document.querySelectorAll('audio').forEach((o) => { if (o !== audio) o.pause(); }); handlers(); session(); hint.remove(); paint(); });
@@ -2522,12 +2672,17 @@
 		let saved = 0;
 		audio.addEventListener('timeupdate', () => { if (Math.abs(audio.currentTime - saved) > 5) { saved = audio.currentTime; store.set(key, Math.round(saved)); } paint(); });
 		audio.addEventListener('error', () => { box.hidden = true; });
-		parts.forEach((p) => list.appendChild(h('li', null, [h('button', { type: 'button', onclick: () => { seek(p[0]); if (audio.paused) audio.play().catch(() => {}); } }, [h('span', { text: clock(p[0]) }), p[1]])])));
+		parts.forEach((p) => list.appendChild(h('li', null, [h('button', { type: 'button', onclick: () => { seek(p[0]); if (along) along.resume(); if (audio.paused) audio.play().catch(() => {}); } }, [h('span', { text: clock(p[0]) }), p[1]])])));
 		const hint = h('p', { class: 'g-audio-hint', text: wait ? t.resume(clock(wait)) : '' });
 		audio.controls = false; box.classList.add('on');
 		const foot = box.querySelector('.g-audio-foot');
 		box.insertBefore(h('div', { class: 'g-audio-bar' }, [play, back, fwd, range, time]), foot);
 		box.insertBefore(speeds, foot);
+		const along = box.dataset.sync && window.fetch ? follower(box, audio, scope, seek) : null;
+		if (along) box.insertBefore(along.row, foot);
+		mini(along);
+		// a página não foge enquanto a pessoa arrasta a posição; ao soltar, vai até o trecho
+		if (along) { range.addEventListener('pointerdown', () => { along.hold = true; }); ['change', 'pointerup', 'pointercancel'].forEach((n) => range.addEventListener(n, along.resume)); }
 		if (wait) box.insertBefore(hint, foot);
 		box.insertBefore(now, foot);
 		const get = foot.querySelector('a[download]');

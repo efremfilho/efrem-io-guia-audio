@@ -11,13 +11,15 @@ Os 17 capítulos do guia [IA sem mágica](https://efrem.io/ia/) em MP3, em portu
 | `dados.json` | Título, duração e partes de cada capítulo. |
 | `gerar.py` | Monta o `index.html` e, se receber um caminho, os dados do tocador do site. |
 | `roteiros/` | O texto como ele é lido em voz alta e a lista de pronúncias. |
+| `sincronia/` | O segundo em que começa cada trecho e cada frase, para a página do guia marcar o texto enquanto toca. |
 | `previa/` | Cópia do guia para teste, fora das buscas. Sai quando a versão nova for ao ar. |
 
 ## Trocar o áudio de um capítulo
 
 1. Substitua o MP3 e atualize a duração e as partes em `dados.json`.
-2. Rode `python3 gerar.py ../efrem.io/_data/guia_audio.yml`.
-3. Faça o commit aqui e no repositório do site.
+2. Refaça o arquivo do capítulo em `sincronia/`: `[segundo, começo do texto sem acento nem pontuação, [segundos das outras frases]]`.
+3. Rode `python3 gerar.py ../efrem.io/_data/guia_audio.yml`.
+4. Faça o commit aqui e no repositório do site.
 
 O histórico guarda todas as versões dos arquivos, então vale regravar só quando o texto do capítulo mudar.
 

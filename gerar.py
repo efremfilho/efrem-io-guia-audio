@@ -77,7 +77,7 @@ def tocador():
     for l in T:
         o.append(f'{l}:')
         for x in D[l]:
-            o += [f"  {x['ref']}:", f"    file: {x['arquivo']}", f"    seconds: {x['segundos']}", f'    mb: {q(mb(x, l))}', '    parts:']
+            o += [f"  {x['ref']}:", f"    file: {x['arquivo']}", f"    seconds: {x['segundos']}", f"    sync: sincronia/{l}-{x['n']:02d}.json", f'    mb: {q(mb(x, l))}', '    parts:']
             o += [f'      - [{a}, {q(b)}]' for a, b in x['partes']]
     return '\n'.join(o) + '\n'
 
